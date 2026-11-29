@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "upstreamCommit": "6875",
-  "generatedAt": "2026-11-27T14:54:41.023Z",
+  "upstreamCommit": "6883",
+  "generatedAt": "2026-11-29T04:09:03.860Z",
   "objects": {
     "weapon_base": {
       "id": "weapon_base",

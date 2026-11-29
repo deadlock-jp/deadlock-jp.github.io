@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6875",
-  "upstreamCommit": "6875",
-  "generatedAt": "2026-11-27T14:54:41.483Z",
+  "clientVersion": "6883",
+  "upstreamCommit": "6883",
+  "generatedAt": "2026-11-29T04:09:04.338Z",
   "language": "schinese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
-    "citadel_mods": 618,
-    "citadel_heroes": 3971,
+    "citadel_mods": 617,
+    "citadel_heroes": 3959,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5261
+    "citadel_main": 5253
   },
   "tokens": {
     "hero_vampire:n": {
@@ -5698,11 +5698,6 @@
       "text": "你的下一颗子弹会施加一个强力的减益效果，降低敌人的伤害输出、治疗和移动速度。还会根据目标的当前生命值造成{g:citadel_inline_attribute:'BonusSpiritDamage'}伤害。<br><br>子弹体积更大，可以穿透目标。",
       "group": "citadel_mods",
       "hash": "d6f3a6474531"
-    },
-    "upgrade_cloak_of_opportunity_desc": {
-      "text": "下一个施加<span class=\"highlight\">移动锁定、眩晕、连锁、定身或睡眠</span>的减益效果会被抵挡，并变为<span class=\"highlight\">势不可挡</span>。还会获得<span class=\"highlight\">屏障</span>和额外{g:citadel_inline_attribute:'MoveSpeed'}",
-      "group": "citadel_mods",
-      "hash": "28ec9fbbc119"
     },
     "upgrade_runed_gauntlets_desc": {
       "text": "每次你成功使出近战重击，现有技能的冷却时间都会减少。",
@@ -12889,16 +12884,6 @@
       "group": "citadel_heroes",
       "hash": "eb6aaba1a1ca"
     },
-    "citadel_ability_shiv_dash_t2_desc": {
-      "text": "<span class=\"highlight\">{s:TechArmorDamageReduction}%</span>元灵抗性<br><span class=\"highlight\">+{s:DashRange}米</span>冲刺距离",
-      "group": "citadel_heroes",
-      "hash": "5dd4c081a80d"
-    },
-    "citadel_ability_shiv_dash_t3_desc": {
-      "text": "<span class=\"highlight\">+{s:ImpactDamage}</span>冲击伤害<br>每次击中英雄<span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>冷却时间",
-      "group": "citadel_heroes",
-      "hash": "799aade43b31"
-    },
     "citadel_ability_shiv_defer_damage": {
       "text": "缓伤之法",
       "group": "citadel_heroes",
@@ -13534,11 +13519,6 @@
       "group": "citadel_heroes",
       "hash": "b27ee3068bf0"
     },
-    "mirage_teleport_desc": {
-      "text": "以小地图上的一个地点为目标。经过短暂等待后会<span class=\"highlight\">传送</span>至该地点。在等待期间受到伤害，或者被眩晕、定身、睡眠或位移类沉默都会使传送中断。<br><br>传送后会获得<span class=\"highlight\">屏障</span>。",
-      "group": "citadel_heroes",
-      "hash": "5b4a44613ae2"
-    },
     "MirageTeleportMoveSpeed_conditional": {
       "text": "传送后",
       "group": "citadel_heroes",
@@ -13764,11 +13744,6 @@
       "group": "citadel_heroes",
       "hash": "985419024574"
     },
-    "citadel_ability_tengu_stone_form_t3_desc": {
-      "text": "<span class=\"highlight\">+{s:StunDuration}秒</span>眩晕时间并提升元灵增强系数",
-      "group": "citadel_heroes",
-      "hash": "e4f506afb2b1"
-    },
     "MaxHealthRegen_label": {
       "text": "最大生命值治疗",
       "group": "citadel_heroes",
@@ -13883,16 +13858,6 @@
       "text": "<span class=\"highlight\">抓住一名友军</span>并与其<span class=\"highlight\">一起飞翔</span>。投下友军会引发爆炸，造成{g:citadel_inline_attribute:'SpiritDamage'}。你和友军在飞行结束后获得伤害输出提升。<span class=\"diminish\"><br><br>对友军使用时冷却时间减少{s:CooldownReductionPctOnOthers}%。<br>承受伤害会使本技能暂时无法使用。<br>在空中时，友军无法攻击，造成{s:AllyOutgoingDamagePercent}%伤害。</span>",
       "group": "citadel_heroes",
       "hash": "543787234154"
-    },
-    "citadel_ability_tengu_airlift_t1_desc": {
-      "text": "飞行结束时：<br>对{s:hero_name}和友军施加<span class=\"highlight\">{s:AirDropBulletShield}</span>的屏障，会根据元灵力量增强",
-      "group": "citadel_heroes",
-      "hash": "34514bd7272c"
-    },
-    "citadel_ability_tengu_airlift_t2_desc": {
-      "text": "对击中的敌人施加<span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续<span class=\"highlight\">{s:AirDropDebuffDuration}秒</span>",
-      "group": "citadel_heroes",
-      "hash": "c25bd22749f7"
     },
     "citadel_ability_tengu_airlift_t3_desc": {
       "text": "<span class=\"highlight\">沉默</span>击中的敌人，持续<span class=\"highlight\">{s:AirDropSilenceDuration}秒</span><br>提升伤害和屏障增强系数",
@@ -16508,11 +16473,6 @@
       "text": "触发时：<br><span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续{s:SlowDuration}秒",
       "group": "citadel_heroes",
       "hash": "8f9a7bb6c9cf"
-    },
-    "ability_vampirebat_lovebites_t2_desc": {
-      "text": "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span>每颗子弹元灵伤害<br><span class=\"highlight\">+{s:BonusDamage}</span>额外伤害",
-      "group": "citadel_heroes",
-      "hash": "11efe374e646"
     },
     "ability_vampirebat_lovebites_t3_desc": {
       "text": "<span class=\"highlight\">{s:PerTargetCooldown}</span>冷却时间<br>触发时：<span class=\"highlight\">+{s:BonusFireRate}%</span>射速，持续{s:BuffDuration}秒",
@@ -20924,11 +20884,6 @@
       "group": "citadel_heroes",
       "hash": "7f4133ebf489"
     },
-    "ability_fencer_riposte_desc": {
-      "text": "准备好<span class=\"highlight\">偏转</span>即将到来的攻击。在成功偏转时，暂时变得<span class=\"highlight\">无敌</span>并选定一个敌方英雄冲向他们，造成<span class=\"highlight\">定身</span>和<span class=\"highlight\">缴械</span>，阻止他们<span class=\"highlight\">格挡</span>并降低他们的<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">按{g:citadel_binding:'Ability2'}选择目标。<br>不会对士兵或中立生物触发。</span>",
-      "group": "citadel_heroes",
-      "hash": "3ba6dc1508dc"
-    },
     "RiposteChannelTime_postvalue_label": {
       "text": "偏转持续时间",
       "group": "citadel_heroes",
@@ -20989,11 +20944,6 @@
       "group": "citadel_heroes",
       "hash": "7f4133ebf489"
     },
-    "ability_fencer_riposte_attack_desc": {
-      "text": "快速向前冲刺，用武器的剑柄击中敌人将其定身并缴械，阻止他们格挡。",
-      "group": "citadel_heroes",
-      "hash": "b4d6488a1e48"
-    },
     "MeleeResistReductionDuration_label": {
       "text": "近战抗性降低持续时间",
       "group": "citadel_heroes",
@@ -21008,11 +20958,6 @@
       "text": "秒",
       "group": "citadel_heroes",
       "hash": "eb6aaba1a1ca"
-    },
-    "ability_fencer_riposte_t2_desc": {
-      "text": "<span class=\"highlight\">{s:MeleeResistReduction}%</span>近战抗性<br><span class=\"highlight\">+{s:ImmobilizeDuration}秒</span>定身时间",
-      "group": "citadel_heroes",
-      "hash": "6c0bf5e61d5b"
     },
     "ability_fencer_riposte_t3_desc": {
       "text": "对还击目标获得<span class=\"highlight\">{s:TargetLifesteal}%</span>子弹、元灵和近战吸取生命，持续{s:TargetLifestealDuration}秒",
@@ -22459,11 +22404,6 @@
       "group": "citadel_heroes",
       "hash": "9375b4592097"
     },
-    "ability_chessmaster_forkpiece_t3_desc": {
-      "text": "+{s:MaxReflectCount}次墙壁反弹<br>{s:AbilityCooldown}秒冷却时间<br>+{s:ImmobilizeDuration}秒定身持续时间",
-      "group": "citadel_heroes",
-      "hash": "3f8249dc701b"
-    },
     "ImmobilizeMinDuration_postvalue_label": {
       "text": "最短定身",
       "group": "citadel_heroes",
@@ -23223,11 +23163,6 @@
       "text": "{s:AbilityCooldown}秒冷却时间<br>+{s:MaxDrawDistance}米最大绘制距离",
       "group": "citadel_heroes",
       "hash": "d5b065ec4b9e"
-    },
-    "ability_artist_homingbrush_t3_desc": {
-      "text": "+{s:CooldownReductionPerHit}秒每次击中减少冷却<br>提升增强系数",
-      "group": "citadel_heroes",
-      "hash": "4c4b47559155"
     },
     "MaxDrawDistance_label": {
       "text": "最大绘图尺寸",
@@ -44469,11 +44404,6 @@
       "group": "citadel_main",
       "hash": "f7f8998b2cd1"
     },
-    "Citadel_JoinOrCreateParty_JoinParty": {
-      "text": "加入",
-      "group": "citadel_main",
-      "hash": "b7db442622e4"
-    },
     "Citadel_JoinOrCreateParty_CreateNewParty": {
       "text": "创建队伍",
       "group": "citadel_main",
@@ -49074,11 +49004,6 @@
       "group": "citadel_main",
       "hash": "512937a5adc2"
     },
-    "range_permanent_pickup_label": {
-      "text": "+0.25% 技能距离",
-      "group": "citadel_main",
-      "hash": "e15a59054e1a"
-    },
     "movespeed_permanent_pickup_label": {
       "text": "+0.1米 移动速度",
       "group": "citadel_main",
@@ -49114,21 +49039,6 @@
       "group": "citadel_main",
       "hash": "5febd8f3f701"
     },
-    "bulletresist_permanent_pickup_label_lv2": {
-      "text": "+0.75% 子弹抗性",
-      "group": "citadel_main",
-      "hash": "a4440ed798ee"
-    },
-    "spiritresist_permanent_pickup_label_lv2": {
-      "text": "+0.75% 元灵抗性",
-      "group": "citadel_main",
-      "hash": "551a2a90b413"
-    },
-    "range_permanent_pickup_label_lv2": {
-      "text": "+0.5% 技能距离",
-      "group": "citadel_main",
-      "hash": "f30eff9a2469"
-    },
     "movespeed_permanent_pickup_label_lv2": {
       "text": "+0.2米 移动速度",
       "group": "citadel_main",
@@ -49163,26 +49073,6 @@
       "text": "+6% 武器伤害",
       "group": "citadel_main",
       "hash": "26e1ffa5fb75"
-    },
-    "bulletresist_permanent_pickup_label_lv3": {
-      "text": "+1% 子弹抗性",
-      "group": "citadel_main",
-      "hash": "ec167e6af295"
-    },
-    "spiritresist_permanent_pickup_label_lv3": {
-      "text": "+1% 元灵抗性",
-      "group": "citadel_main",
-      "hash": "3e056ed77a1e"
-    },
-    "range_permanent_pickup_label_lv3": {
-      "text": "+0.75% 技能距离",
-      "group": "citadel_main",
-      "hash": "9ebb2de231ee"
-    },
-    "movespeed_permanent_pickup_label_lv3": {
-      "text": "+0.3米 移动速度",
-      "group": "citadel_main",
-      "hash": "6cc315828d7c"
     },
     "breakable_pickup_missing_loc": {
       "text": "拾取物不存在",
@@ -59533,6 +59423,11 @@
       "text": "近战重击拾取魂魄",
       "group": "citadel_main",
       "hash": "625704759c74"
+    },
+    "AbilityButtonHint_MeleeItem": {
+      "text": "近战重击拾取物品",
+      "group": "citadel_main",
+      "hash": "511b0a87cb9e"
     },
     "AbilityButtonHint_MeleeHeavyPunchDestroy": {
       "text": "摧毁需近战重击",

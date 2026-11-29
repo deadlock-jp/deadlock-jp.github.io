@@ -1,0 +1,80 @@
+{
+  "from": "6875",
+  "to": "6883",
+  "generatedAt": "2026-11-29T04:09:04.516Z",
+  "entries": [
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "77",
+      "path": "ability_fencer_riposte.properties.AbilityCooldown",
+      "before": 22,
+      "after": 20
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "77",
+      "path": "ability_fencer_riposte.upgrades.T2.SlowDuration",
+      "before": 1,
+      "after": 1.25
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bench_run.properties.AbilityCooldown",
+      "before": 32,
+      "after": 30
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bench_run.properties.HeavyMeleeSpiritDamage@scale",
+      "before": 0.6,
+      "after": 0.9
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bubbling_brew.properties.AbilityCooldown",
+      "before": 28,
+      "after": 26
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bubbling_brew.properties.MagicDamagePerBullet",
+      "before": 12,
+      "after": 18
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bubbling_brew.properties.MagicDamagePerBullet@scale",
+      "before": 0.26,
+      "after": 0.3
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_ultimate_2.upgrades.T1.AbilityCastRange",
+      "before": 4,
+      "after": 5
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "stat.EBulletArmorDamageReduction",
+      "before": -7,
+      "after": -4
+    }
+  ],
+  "excludedFieldCount": 26
+}

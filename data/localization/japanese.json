@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6875",
-  "upstreamCommit": "6875",
-  "generatedAt": "2026-11-27T14:54:41.370Z",
+  "clientVersion": "6883",
+  "upstreamCommit": "6883",
+  "generatedAt": "2026-11-29T04:09:04.215Z",
   "language": "japanese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3972,
+    "citadel_heroes": 3976,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5261
+    "citadel_main": 5341
   },
   "tokens": {
     "hero_vampire:n": {
@@ -5700,9 +5700,9 @@
       "hash": "e9d880983a2d"
     },
     "upgrade_cloak_of_opportunity_desc": {
-      "text": "次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠</span>のいずれかのデバフを無効化し、<span class=\"highlight\">アンストッパブル</span>状態になる。さらに、<span class=\"highlight\">バリア</span>と{g:citadel_inline_attribute:'MoveSpeed'}ボーナスを獲得する",
+      "text": "次に付与される<span class=\"highlight\">スタン、束縛、移動不能、睡眠、恐慌</span>のいずれかのデバフを無効化し、<span class=\"highlight\">アンストッパブル</span>状態になる。さらに、<span class=\"highlight\">バリア</span>と{g:citadel_inline_attribute:'MoveSpeed'}ボーナスを獲得する",
       "group": "citadel_mods",
-      "hash": "2316a2416dd2"
+      "hash": "0a6a8fbe2b02"
     },
     "upgrade_runed_gauntlets_desc": {
       "text": "近接強攻撃を命中させるたびに、クールダウンが短縮される",
@@ -8908,6 +8908,11 @@
       "text": "<span class=\"highlight\">バリア</span>を獲得し、<span class=\"highlight\">移動速度</span>が上昇する",
       "group": "citadel_heroes",
       "hash": "34f8ca4b1f38"
+    },
+    "ability_warden_high_alert_t1_desc": {
+      "text": "移動速度 <span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span>、バリア <span class=\"highlight\">+{s:CombatBarrier}</span>",
+      "group": "citadel_heroes",
+      "hash": "1f7c492368b7"
     },
     "ability_warden_high_alert_t2_desc": {
       "text": "クールダウン {s:AbilityCooldown}秒、継続時間 +{s:AbilityDuration}秒",
@@ -12895,14 +12900,14 @@
       "hash": "eb6aaba1a1ca"
     },
     "citadel_ability_shiv_dash_t2_desc": {
-      "text": "スピリット耐性<span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>ダッシュ距離<span class=\"highlight\">+{s:DashRange}m</span>",
+      "text": "衝突ダメージ <span class=\"highlight\">+{s:ImpactDamage}</span><br>ダッシュ距離 <span class=\"highlight\">+{s:DashRange}m</span>",
       "group": "citadel_heroes",
-      "hash": "3451f7c5b35b"
+      "hash": "6cd8dae31839"
     },
     "citadel_ability_shiv_dash_t3_desc": {
-      "text": "衝突ダメージ<span class=\"highlight\">+{s:ImpactDamage}</span><br>ヒットしたヒーローにつきクールダウン<span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>",
+      "text": "スピリット耐性 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>ヒットしたヒーローにつきクールダウン <span class=\"highlight\">-{s:CooldownReductionOnHit}秒</span>",
       "group": "citadel_heroes",
-      "hash": "2a8d1a9c471b"
+      "hash": "4ab20a5264d8"
     },
     "citadel_ability_shiv_defer_damage": {
       "text": "ブラッドレッティング",
@@ -13540,9 +13545,9 @@
       "hash": "a20b806d10e8"
     },
     "mirage_teleport_desc": {
-      "text": "ミニマップ上で任意の地点を指定する。短い準備時間の後、その地点に<span class=\"highlight\">テレポート</span>する。準備中にダメージを受ける、またはスタン、移動不能、睡眠、移動アビリティサイレンス状態になると、テレポートが中断される<br><br>テレポート後に<span class=\"highlight\">バリア</span>を獲得する",
+      "text": "ミニマップ上で任意の地点を指定する。短い準備時間の後、その地点に<span class=\"highlight\">テレポート</span>する。準備中にダメージを受ける、またはスタン、移動不能、睡眠、移動アビリティサイレンス状態になると、テレポートが中断される<br><br>テレポート後に<span class=\"highlight\">バリア</span>を獲得する<br><br>{g:citadel_binding:'AltCast'}で自拠点の回復エリアを指定する",
       "group": "citadel_heroes",
-      "hash": "3636784bb8b9"
+      "hash": "917fa43a35a1"
     },
     "MirageTeleportMoveSpeed_conditional": {
       "text": "テレポート後",
@@ -13770,9 +13775,9 @@
       "hash": "a05e4ad4568d"
     },
     "citadel_ability_tengu_stone_form_t3_desc": {
-      "text": "スタン継続時間 <span class=\"highlight\">+{s:StunDuration}秒間</span>、ダメージのスピリットスケーリングが上昇する",
+      "text": "クールダウン <span class=\"highlight\">{s:AbilityCooldown}秒</span>、ダメージのスピリットスケーリング上昇",
       "group": "citadel_heroes",
-      "hash": "4fc3edeb1fce"
+      "hash": "306114d0dd35"
     },
     "MaxHealthRegen_label": {
       "text": "最大HP回復",
@@ -13890,14 +13895,14 @@
       "hash": "846f02337329"
     },
     "citadel_ability_tengu_airlift_t1_desc": {
-      "text": "飛行終了時：{s:hero_name}と味方が<span class=\"highlight\">{s:AirDropBulletShield}</span>のバリアを獲得、このバリアはスピリットでスケールする",
-      "group": "citadel_heroes",
-      "hash": "c2a5e50f0349"
-    },
-    "citadel_ability_tengu_airlift_t2_desc": {
       "text": "ヒットした敵に<span class=\"highlight\">{s:AirDropDebuffDuration}秒間</span>、<span class=\"highlight\">+{s:SlowPercent}%</span>のスロウを付与",
       "group": "citadel_heroes",
       "hash": "0b310ea6ce10"
+    },
+    "citadel_ability_tengu_airlift_t2_desc": {
+      "text": "飛行終了時：{s:hero_name}と味方が<span class=\"highlight\">{s:AirDropBulletShield}</span>のバリアを獲得。このバリアはスピリットでスケールする",
+      "group": "citadel_heroes",
+      "hash": "6fe925f9c607"
     },
     "citadel_ability_tengu_airlift_t3_desc": {
       "text": "ヒットした敵に<span class=\"highlight\">{s:AirDropSilenceDuration}秒間</span>、<span class=\"highlight\">サイレンス</span>を付与<br>ダメージとバリアのスケーリングが上昇する",
@@ -16515,9 +16520,9 @@
       "hash": "d9bb71fa264c"
     },
     "ability_vampirebat_lovebites_t2_desc": {
-      "text": "弾薬ごとのスピリットダメージ <span class=\"highlight\">+{s:MagicDamagePerBullet}</span><br>追加ダメージ <span class=\"highlight\">+{s:BonusDamage}</span>",
+      "text": "弾薬ごとのスピリットダメージ <span class=\"highlight\">+{s:MagicDamagePerBullet}</span><br>追加ダメージ <span class=\"highlight\">+{s:BonusDamage}</span>&スピリットスケーリング上昇",
       "group": "citadel_heroes",
-      "hash": "f25111f96f9e"
+      "hash": "116be0bd510d"
     },
     "ability_vampirebat_lovebites_t3_desc": {
       "text": "クールダウン <span class=\"highlight\">{s:PerTargetCooldown}秒</span><br>プロック時：{s:BuffDuration}秒間、発射速度 <span class=\"highlight\">+{s:BonusFireRate}%</span>",
@@ -20929,11 +20934,6 @@
       "group": "citadel_heroes",
       "hash": "fec6fcffe109"
     },
-    "ability_fencer_riposte_desc": {
-      "text": "次の攻撃を<span class=\"highlight\">受け流す</span>準備をする。受け流しに成功すると、短時間<span class=\"highlight\">無敵状態</span>となる。その後、指定した敵ヒーローに向かって素早くダッシュして<span class=\"highlight\">パリィ</span>を封じながら<span class=\"highlight\">移動不能</span>と<span class=\"highlight\">ディスアーム</span>状態にし、<span class=\"highlight\">近接攻撃耐性</span>を低下させる<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'}で対象を選択する<br>トルーパーや中立モンスターのダメージでは発動しない</span>",
-      "group": "citadel_heroes",
-      "hash": "1f6177c14d5b"
-    },
     "RiposteChannelTime_postvalue_label": {
       "text": "受け流し 継続時間",
       "group": "citadel_heroes",
@@ -20995,9 +20995,9 @@
       "hash": "fec6fcffe109"
     },
     "ability_fencer_riposte_attack_desc": {
-      "text": "前方に素早くダッシュして武器の柄頭で敵を突き、パリィを封じながら移動不能とディスアーム状態にする",
+      "text": "攻撃を受け流した敵ヒーローに向かって素早くダッシュし、武器の柄頭で攻撃して相手をノックバックさせ、さらにスロウを付与してスタミナ使用を封じる",
       "group": "citadel_heroes",
-      "hash": "f90725e4a1a0"
+      "hash": "1239517c7336"
     },
     "MeleeResistReductionDuration_label": {
       "text": "近接攻撃耐性低下 継続時間",
@@ -21015,9 +21015,9 @@
       "hash": "eb6aaba1a1ca"
     },
     "ability_fencer_riposte_t2_desc": {
-      "text": "近接攻撃耐性 <span class=\"highlight\">{s:MeleeResistReduction}%</span>、移動不能継続時間 <span class=\"highlight\">+{s:ImmobilizeDuration}秒</span>",
+      "text": "ダメージ <span class=\"highlight\">+{s:Damage}</span><br>デバフ継続時間 <span class=\"highlight\">+{s:SlowDuration}秒</span>",
       "group": "citadel_heroes",
-      "hash": "ac178103f47f"
+      "hash": "5603cbd5343e"
     },
     "ability_fencer_riposte_t3_desc": {
       "text": "{s:TargetLifestealDuration}秒間、リポストした対象への弾薬、スピリット、近接ライフスティールを<span class=\"highlight\">{s:TargetLifesteal}%</span>獲得する",
@@ -23230,9 +23230,9 @@
       "hash": "d7a08084099e"
     },
     "ability_artist_homingbrush_t3_desc": {
-      "text": "クールダウン短縮 +{s:CooldownReductionPerHit}秒／ヒット<br>スケーリングが上昇する",
+      "text": "弾薬ダメージ +{s:BulletDamageMultiplier}%<br>クールダウン短縮 +{s:CooldownReductionPerHit}秒／ヒット<br>スピリットダメージのスケーリング上昇",
       "group": "citadel_heroes",
-      "hash": "e95608711263"
+      "hash": "4ced35232c10"
     },
     "MaxDrawDistance_label": {
       "text": "最大描画距離",
@@ -24493,6 +24493,26 @@
       "text": "弾薬を飛ばさずに連続ビームを放つ",
       "group": "citadel_heroes",
       "hash": "daa0ac8a5d2a"
+    },
+    "citadel_weapon_shiv_set_alt_desc": {
+      "text": "弾薬を多めに消費して強力な散弾を放つ",
+      "group": "citadel_heroes",
+      "hash": "ebb9eb7740ff"
+    },
+    "citadel_weapon_yamato_set_alt_desc": {
+      "text": "弾薬を多めに消費して、爆発する小さな矢を放つ",
+      "group": "citadel_heroes",
+      "hash": "7aa6a9e0d043"
+    },
+    "citadel_weapon_viscous_set_alt_desc": {
+      "text": "弾薬を多めに消費して、着弾時に爆発する粘液の球を放つ",
+      "group": "citadel_heroes",
+      "hash": "f7f632ecf93f"
+    },
+    "citadel_weapon_deadpack_set_alt_desc": {
+      "text": "長押しでチャージして強力な一撃を放つ",
+      "group": "citadel_heroes",
+      "hash": "019678a1da39"
     },
     "citadel_weapon_nano_set": {
       "text": "甘い嘘",
@@ -37404,6 +37424,16 @@
       "group": "citadel_main",
       "hash": "74673445e964"
     },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip": {
+      "text": "リジュベネータークレジット使用可能:",
+      "group": "citadel_main",
+      "hash": "46db2dfb39e6"
+    },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip_None": {
+      "text": "リジュベネータークレジットを使用できる生存中のプレイヤーがいません。",
+      "group": "citadel_main",
+      "hash": "f63522323430"
+    },
     "Citadel_Scoreboard_BrawlRoundTitle": {
       "text": "ラウンド {i:sb_round}",
       "group": "citadel_main",
@@ -38224,6 +38254,11 @@
       "group": "citadel_main",
       "hash": "3dfc456ecded"
     },
+    "Citadel_Hud_LockOn_NoLineOfSight": {
+      "text": "射線なし",
+      "group": "citadel_main",
+      "hash": "0cd38d588b0d"
+    },
     "Citadel_Notification_Paused_Title": {
       "text": "ポーズ中",
       "group": "citadel_main",
@@ -38338,6 +38373,11 @@
       "text": "Assassinate!",
       "group": "citadel_main",
       "hash": "2270c9cbd23d"
+    },
+    "Citadel_Hud_LowHealth": {
+      "text": "低HP",
+      "group": "citadel_main",
+      "hash": "78f2b9a758cf"
     },
     "Citadel_Hud_HealthWarning": {
       "text": "HPが少ない",
@@ -39124,6 +39164,16 @@
       "group": "citadel_main",
       "hash": "3e2f92e1c4fd"
     },
+    "Citadel_Player_Level_SecondaryFire": {
+      "text": "サブ射撃ダメージ",
+      "group": "citadel_main",
+      "hash": "64ed9ecdbc90"
+    },
+    "Citadel_Player_Level_ChargedShot": {
+      "text": "チャージショットダメージ",
+      "group": "citadel_main",
+      "hash": "295ae92d0a1c"
+    },
     "Citadel_Player_Level_BaseMelee": {
       "text": "基礎近接ダメージ",
       "group": "citadel_main",
@@ -39493,6 +39543,16 @@
       "text": "所有者：",
       "group": "citadel_main",
       "hash": "20b14fbd3817"
+    },
+    "Citadel_ItemDisablesEnemyAbilities": {
+      "text": "無効化できる移動アビリティ",
+      "group": "citadel_main",
+      "hash": "ab3da1f206de"
+    },
+    "Citadel_ItemDisablesEnemyFlyingAbilities": {
+      "text": "中断できる飛行アビリティ",
+      "group": "citadel_main",
+      "hash": "cd3e2272f1da"
     },
     "Citadel_ItemModifies": {
       "text": "増減",
@@ -41694,6 +41754,21 @@
       "group": "citadel_main",
       "hash": "9e9337d50c4e"
     },
+    "Citael_PrivateLobbyModal_CreateNewDesc": {
+      "text": "プライベートマッチを作成してフレンドを招待する",
+      "group": "citadel_main",
+      "hash": "ffc736c05488"
+    },
+    "Citael_PrivateLobbyModal_CreateButton": {
+      "text": "マッチ作成",
+      "group": "citadel_main",
+      "hash": "5050e88b86fd"
+    },
+    "Citael_PrivateLobbyModal_JoinCodeDesc": {
+      "text": "コードを入力して既存のカスタムマッチに参加する",
+      "group": "citadel_main",
+      "hash": "609caef608f4"
+    },
     "Citadel_BotMatchModal_PrivateBrawl": {
       "text": "プライベートブロウルマッチをプレイする",
       "group": "citadel_main",
@@ -42303,6 +42378,26 @@
       "text": "裂け目へと向かいその力を手に入れよう",
       "group": "citadel_main",
       "hash": "64ce93db12c9"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
+      "text": "自身の劣勢時ボーナス",
+      "group": "citadel_main",
+      "hash": "c07c7acf4f80"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
+      "text": "敵の劣勢時ボーナス",
+      "group": "citadel_main",
+      "hash": "c3764355558d"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
+      "text": "劣勢チームボーナス",
+      "group": "citadel_main",
+      "hash": "fbac900f0ece"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Resists": {
+      "text": "耐性",
+      "group": "citadel_main",
+      "hash": "116611cf8c5c"
     },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "ブローカーが店を開いた…",
@@ -44475,9 +44570,9 @@
       "hash": "c3fb90da9edd"
     },
     "Citadel_JoinOrCreateParty_JoinParty": {
-      "text": "参加",
+      "text": "マッチに参加",
       "group": "citadel_main",
-      "hash": "53f1cbf3fe7d"
+      "hash": "837125f203f0"
     },
     "Citadel_JoinOrCreateParty_CreateNewParty": {
       "text": "パーティーを作成",
@@ -45749,6 +45844,21 @@
       "group": "citadel_main",
       "hash": "772ac413dc1a"
     },
+    "Citadel_GraphType_MitigationBySource": {
+      "text": "ダメージ源ごとの軽減量",
+      "group": "citadel_main",
+      "hash": "116444e46c36"
+    },
+    "Citadel_GraphType_CrowdControlDealt": {
+      "text": "与えた行動阻害",
+      "group": "citadel_main",
+      "hash": "6823e62c97c5"
+    },
+    "Citadel_GraphType_CrowdControlReceived": {
+      "text": "受けた行動阻害",
+      "group": "citadel_main",
+      "hash": "51e29ec78f33"
+    },
     "Citadel_ProfileCard_StatTitle_Wins": {
       "text": "勝利",
       "group": "citadel_main",
@@ -46103,6 +46213,91 @@
       "text": "ホーント",
       "group": "citadel_main",
       "hash": "ac4a47eb1857"
+    },
+    "Citadel_Graph_Value_Seconds": {
+      "text": "{s:value}秒",
+      "group": "citadel_main",
+      "hash": "b06d3b98889d"
+    },
+    "Citadel_Graph_CrowdControl_Stun": {
+      "text": "スタン",
+      "group": "citadel_main",
+      "hash": "f1be44ed2ea6"
+    },
+    "Citadel_Graph_CrowdControl_Sleep": {
+      "text": "睡眠",
+      "group": "citadel_main",
+      "hash": "ca5f735b7036"
+    },
+    "Citadel_Graph_CrowdControl_Fear": {
+      "text": "恐慌",
+      "group": "citadel_main",
+      "hash": "7056a21a514a"
+    },
+    "Citadel_Graph_CrowdControl_Root": {
+      "text": "移動不能",
+      "group": "citadel_main",
+      "hash": "72cc2faa39bf"
+    },
+    "Citadel_Graph_CrowdControl_Tether": {
+      "text": "テザー",
+      "group": "citadel_main",
+      "hash": "516b370d8650"
+    },
+    "Citadel_Graph_CrowdControl_Silence": {
+      "text": "サイレンス",
+      "group": "citadel_main",
+      "hash": "c7d3604231b2"
+    },
+    "Citadel_Graph_CrowdControl_Disarm": {
+      "text": "ディスアーム",
+      "group": "citadel_main",
+      "hash": "fb8ba0243bcc"
+    },
+    "Citadel_Graph_CrowdControl_Slow": {
+      "text": "スロウ",
+      "group": "citadel_main",
+      "hash": "7ed2cd424c21"
+    },
+    "Citadel_Graph_Mitigation_BulletResist": {
+      "text": "弾薬耐性",
+      "group": "citadel_main",
+      "hash": "6b392433606d"
+    },
+    "Citadel_Graph_Mitigation_SpiritResist": {
+      "text": "スピリット耐性",
+      "group": "citadel_main",
+      "hash": "4244747c7864"
+    },
+    "Citadel_Graph_Mitigation_MeleeResist": {
+      "text": "近接攻撃耐性",
+      "group": "citadel_main",
+      "hash": "de80f9172a41"
+    },
+    "Citadel_Graph_Mitigation_Barrier": {
+      "text": "バリア",
+      "group": "citadel_main",
+      "hash": "d24ae1732aeb"
+    },
+    "Citadel_Graph_Mitigation_DamageReduction": {
+      "text": "ダメージ軽減",
+      "group": "citadel_main",
+      "hash": "49db49851b1c"
+    },
+    "Citadel_Graph_Mitigation_Immunity": {
+      "text": "無効",
+      "group": "citadel_main",
+      "hash": "7a2074030369"
+    },
+    "Citadel_Graph_Mitigation_Evasion": {
+      "text": "回避",
+      "group": "citadel_main",
+      "hash": "efd950dc9635"
+    },
+    "Citadel_Graph_Mitigation_ItemsAndAbilities": {
+      "text": "その他のアイテムとアビリティ",
+      "group": "citadel_main",
+      "hash": "9b95c590969c"
     },
     "Citadel_LaneStats_Kills": {
       "text": "キル",
@@ -46508,6 +46703,46 @@
       "text": "なし",
       "group": "citadel_main",
       "hash": "1a2e920ba7c6"
+    },
+    "CitadelHeroStats_Weapon_SecondaryFire": {
+      "text": "サブ射撃",
+      "group": "citadel_main",
+      "hash": "875722ce1a18"
+    },
+    "CitadelHeroStats_Weapon_ChargedShot": {
+      "text": "チャージショット",
+      "group": "citadel_main",
+      "hash": "16664134ca40"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postvalue_label": {
+      "text": "チャージ時間",
+      "group": "citadel_main",
+      "hash": "8c230f7f15f5"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postfix": {
+      "text": "秒",
+      "group": "citadel_main",
+      "hash": "eb6aaba1a1ca"
+    },
+    "CitadelHeroStats_Weapon_Pellets_postvalue_label": {
+      "text": "ペレット／発",
+      "group": "citadel_main",
+      "hash": "964fa5a9e4bd"
+    },
+    "CitadelHeroStats_AltFire_AmmoPerShot_postvalue_label": {
+      "text": "弾数／発",
+      "group": "citadel_main",
+      "hash": "047753ee2bf9"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postvalue_label": {
+      "text": "爆発範囲",
+      "group": "citadel_main",
+      "hash": "dcff284a48ed"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postfix": {
+      "text": "m",
+      "group": "citadel_main",
+      "hash": "6b0d31c0d563"
     },
     "Citadel_Shop_Sort_Tooltip_Categories": {
       "text": "カテゴリー別に並べ替え",
@@ -49080,9 +49315,9 @@
       "hash": "bb8d02aeac29"
     },
     "range_permanent_pickup_label": {
-      "text": "アビリティ範囲 +0.25%",
+      "text": "アビリティ範囲 +0.5%",
       "group": "citadel_main",
-      "hash": "7bcf0a622c61"
+      "hash": "5aa0849d62ac"
     },
     "movespeed_permanent_pickup_label": {
       "text": "移動速度 +0.1m／秒",
@@ -49120,19 +49355,19 @@
       "hash": "7b186b492909"
     },
     "bulletresist_permanent_pickup_label_lv2": {
-      "text": "弾薬耐性 +0.75%",
+      "text": "弾薬耐性 +1%",
       "group": "citadel_main",
-      "hash": "01a333417c18"
+      "hash": "9388dba7b69f"
     },
     "spiritresist_permanent_pickup_label_lv2": {
-      "text": "スピリット耐性 +0.75%",
+      "text": "スピリット耐性 +1%",
       "group": "citadel_main",
-      "hash": "b8e6c21e85fb"
+      "hash": "bfedcca6a319"
     },
     "range_permanent_pickup_label_lv2": {
-      "text": "アビリティ範囲 +0.5%",
+      "text": "アビリティ範囲 +0.75%",
       "group": "citadel_main",
-      "hash": "5aa0849d62ac"
+      "hash": "e87f9059950c"
     },
     "movespeed_permanent_pickup_label_lv2": {
       "text": "移動速度 +0.2m／秒",
@@ -49170,24 +49405,24 @@
       "hash": "9e5683aad3e1"
     },
     "bulletresist_permanent_pickup_label_lv3": {
-      "text": "弾薬耐性 +1%",
+      "text": "弾薬耐性 +1.5%",
       "group": "citadel_main",
-      "hash": "9388dba7b69f"
+      "hash": "e43534160e28"
     },
     "spiritresist_permanent_pickup_label_lv3": {
-      "text": "スピリット耐性 +1%",
+      "text": "スピリット耐性 +1.5%",
       "group": "citadel_main",
-      "hash": "bfedcca6a319"
+      "hash": "06c3917ba713"
     },
     "range_permanent_pickup_label_lv3": {
-      "text": "アビリティ範囲 +0.75%",
+      "text": "アビリティ範囲 +1%",
       "group": "citadel_main",
-      "hash": "e87f9059950c"
+      "hash": "09b913b34c62"
     },
     "movespeed_permanent_pickup_label_lv3": {
-      "text": "移動速度 +0.3m／秒",
+      "text": "移動速度 +0.4m／秒",
       "group": "citadel_main",
-      "hash": "6955ffb4cf48"
+      "hash": "d010254dafc5"
     },
     "breakable_pickup_missing_loc": {
       "text": "PICKUP MISSING LOC NAME",
@@ -57829,6 +58064,101 @@
       "group": "citadel_main",
       "hash": "71a1e2668502"
     },
+    "HeroTesting_BotDrillSection": {
+      "text": "CPUの反復動作",
+      "group": "citadel_main",
+      "hash": "65026fe05bb8"
+    },
+    "HeroTesting_BotDrillSelect": {
+      "text": "反復動作を選択",
+      "group": "citadel_main",
+      "hash": "87545705d024"
+    },
+    "HeroTesting_BotDrillNone": {
+      "text": "反復動作なし",
+      "group": "citadel_main",
+      "hash": "9d8b3ad8889d"
+    },
+    "HeroTesting_BotDrillDiveDanny": {
+      "text": "デッドマン・ダニー - ダイブボム",
+      "group": "citadel_main",
+      "hash": "bf9865df7706"
+    },
+    "HeroTesting_BotDrillFlyVindicta": {
+      "text": "ヴィンディクタ - スカイストレイフ",
+      "group": "citadel_main",
+      "hash": "aa652321ffb1"
+    },
+    "HeroTesting_BotDrillAbrams": {
+      "text": "エイブラムス - ブルラッシュ",
+      "group": "citadel_main",
+      "hash": "132e1d5a5dc9"
+    },
+    "HeroTesting_BotDrillGreyTalon": {
+      "text": "グレイタロン - エアレイド",
+      "group": "citadel_main",
+      "hash": "290fd38034c5"
+    },
+    "HeroTesting_BotDrillParadox": {
+      "text": "パラドックス - カービンスワップ",
+      "group": "citadel_main",
+      "hash": "d71a36905b63"
+    },
+    "HeroTesting_BotDrillViscousGooBall": {
+      "text": "ヴィスカス - ローリングスライム",
+      "group": "citadel_main",
+      "hash": "d1b08ed1e08a"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch": {
+      "text": "ヴィスカス - サプライズパンチ",
+      "group": "citadel_main",
+      "hash": "5eab8bae4e7d"
+    },
+    "HeroTesting_BotDrillBebopHook": {
+      "text": "ビバップ - フックドッジ",
+      "group": "citadel_main",
+      "hash": "f32d0bc7f06b"
+    },
+    "HeroTesting_BotDrillGravesTombstone": {
+      "text": "グレイブス - パリィベイト",
+      "group": "citadel_main",
+      "hash": "c933b03079b2"
+    },
+    "HeroTesting_BotDrillBabaThreadsap": {
+      "text": "バーバ - スレッドサップチェイス",
+      "group": "citadel_main",
+      "hash": "c737c75b156f"
+    },
+    "HeroTesting_BotDrillBilly": {
+      "text": "ビリー - チェーンビートダウン",
+      "group": "citadel_main",
+      "hash": "e3631e6a0d7d"
+    },
+    "HeroTesting_BotDrillBabaLongLegs": {
+      "text": "バーバ - グラニーランペイジ",
+      "group": "citadel_main",
+      "hash": "85047fb91bbc"
+    },
+    "HeroTesting_BotDrillLashCombo": {
+      "text": "ラッシュ - スカイスラム",
+      "group": "citadel_main",
+      "hash": "c10baf796df7"
+    },
+    "HeroTesting_BotDrillSilver": {
+      "text": "シルバー - ウルフハント",
+      "group": "citadel_main",
+      "hash": "454ad99f4419"
+    },
+    "HeroTesting_BotDrillHolliday": {
+      "text": "ホリデイ - ケグドロップ",
+      "group": "citadel_main",
+      "hash": "1b72af66397b"
+    },
+    "HeroTesting_BotDrillMcGinnis": {
+      "text": "マクギニス - ウォールバラージ",
+      "group": "citadel_main",
+      "hash": "b2c4572edc07"
+    },
     "HeroTesting_BotRecording": {
       "text": "CPUレコード",
       "group": "citadel_main",
@@ -58428,6 +58758,91 @@
       "text": "オンになっている間、数秒ごとにキャストを繰り返します",
       "group": "citadel_main",
       "hash": "663b891b75e8"
+    },
+    "HeroTesting_BotDrill_Desc": {
+      "text": "選択した動作を敵CPUが繰り返します。「反復動作なし」を選択すると停止します",
+      "group": "citadel_main",
+      "hash": "d2e3a8b57473"
+    },
+    "HeroTesting_BotDrillDiveDanny_Desc": {
+      "text": "敵のデッドマン・ダニーが目の前で飛行を開始し、オーバーヒートしてこちらに向かってダイブしてくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "e1eb72a2f9ef"
+    },
+    "HeroTesting_BotDrillFlyVindicta_Desc": {
+      "text": "敵のヴィンディクタが目の前で浮き上がり、左右に平行移動する",
+      "group": "citadel_main",
+      "hash": "ac1bd0797ebf"
+    },
+    "HeroTesting_BotDrillAbrams_Desc": {
+      "text": "エクステンダーIIを所持した敵のエイブラムスがこちらに向かってショルダーチャージを発動し、近接弱攻撃と近接強攻撃を放ってくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "9e9801f0746a"
+    },
+    "HeroTesting_BotDrillGreyTalon_Desc": {
+      "text": "敵のグレイタロンがレインアローを発動して空中に浮きあがり、チャージショットを織り交ぜながらこちらを射撃してくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "a75bca229030"
+    },
+    "HeroTesting_BotDrillParadox_Desc": {
+      "text": "敵のパラドックスが周囲をジャンプしながら動き回ると同時に、数秒おきにキネティックカービンをチャージしてこちらに放ち、パラドックススワップを発動してくる",
+      "group": "citadel_main",
+      "hash": "e20b15c013e4"
+    },
+    "HeroTesting_BotDrillViscousGooBall_Desc": {
+      "text": "敵のヴィスカスが周囲をジャンプしながら動き回り、スライムボールを発動してこちらを追いかけてくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "d6924f8d786d"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch_Desc": {
+      "text": "敵のヴィスカスが周囲をジャンプしながら動き回ると同時に、ランダムな間隔でこちらの足下を狙ってパドルパンチを発動してくる",
+      "group": "citadel_main",
+      "hash": "ee80f2102c79"
+    },
+    "HeroTesting_BotDrillBebopHook_Desc": {
+      "text": "敵のビバップが周囲をジャンプしながら動き回ると同時に、数秒おきにこちらに向かってグラップルアームを発動してくる",
+      "group": "citadel_main",
+      "hash": "7770ce07db8a"
+    },
+    "HeroTesting_BotDrillGravesTombstone_Desc": {
+      "text": "プロテストを所持した敵のグレイブスが屍鬼累々を発動して墓石を召喚し、墓石に重なるように立ってパリィを狙ってくる。パリィを誘発し、近接強攻撃で墓石を破壊しましょう",
+      "group": "citadel_main",
+      "hash": "6cf7a4bf5166"
+    },
+    "HeroTesting_BotDrillBabaThreadsap_Desc": {
+      "text": "敵のバーバが周囲をジャンプしながら動き回ると同時に、数秒おきにこちらに向かってスレッドサップを発動してくる",
+      "group": "citadel_main",
+      "hash": "4adc3bd80fb3"
+    },
+    "HeroTesting_BotDrillBilly_Desc": {
+      "text": "メレーチャージを所持した敵のビリーがこちらに接近して、チェーンギャング→バッシュダウン→ライジング・ラムの順に発動し、さらに近接弱攻撃と近接強攻撃を放ってくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "bc7fc835559a"
+    },
+    "HeroTesting_BotDrillBabaLongLegs_Desc": {
+      "text": "敵のバーバがあしながおばあちゃんを発動した状態でこちらを追いかけて来て、左右に動きながら近接弱攻撃と近接強攻撃をランダムに放ってくる",
+      "group": "citadel_main",
+      "hash": "9170abbf4771"
+    },
+    "HeroTesting_BotDrillLashCombo_Desc": {
+      "text": "スタミナマスタリーを所持した敵のラッシュがグラップルを発動してこちらの頭上高くにジャンプした後、デススラム→グラウンドストライクの順に発動してくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "fbac41dd877f"
+    },
+    "HeroTesting_BotDrillSilver_Desc": {
+      "text": "敵のシルバーが人狼の呪いで変身し、こちらを追いかけながら近接攻撃、マウリングリープ、ブラッディファング、テイルスマッシュを放ってくる",
+      "group": "citadel_main",
+      "hash": "7296f58d8db5"
+    },
+    "HeroTesting_BotDrillHolliday_Desc": {
+      "text": "グレーターエクスパンダーを所持した敵のホリデイがバウンスパッドを設置し、パッドに乗って飛び上がり、空中からこちらにパウダーケグを投げてくる。その後、この動作を繰り返す",
+      "group": "citadel_main",
+      "hash": "94397defeeac"
+    },
+    "HeroTesting_BotDrillMcGinnis_Desc": {
+      "text": "敵のマクギニスがスペクトラル・ウォールを発動し、こちらの背後に壁を展開してヘビーバラージを放ってくる。その後、この動作を繰り返す。マクギニスの10m以内に近づくとダッシュで離れていく",
+      "group": "citadel_main",
+      "hash": "2e8b96c1e222"
     },
     "HeroTesting_InfiniteMoney_Desc": {
       "text": "ソウルを消費せずにアイテムを購入できるようになります",
@@ -59538,6 +59953,11 @@
       "text": "近接強攻撃でソウルを獲得",
       "group": "citadel_main",
       "hash": "ba77f18e8648"
+    },
+    "AbilityButtonHint_MeleeItem": {
+      "text": "近接強攻撃でアイテムを獲得",
+      "group": "citadel_main",
+      "hash": "e2f8c1e8243b"
     },
     "AbilityButtonHint_MeleeHeavyPunchDestroy": {
       "text": "近接強攻撃で破壊",

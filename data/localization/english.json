@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6875",
-  "upstreamCommit": "6875",
-  "generatedAt": "2026-11-27T14:54:41.406Z",
+  "clientVersion": "6883",
+  "upstreamCommit": "6883",
+  "generatedAt": "2026-11-29T04:09:04.251Z",
   "language": "English",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -20995,9 +20995,9 @@
       "hash": "b12208363c40"
     },
     "ability_fencer_riposte_desc": {
-      "text": "Prepare to <span class=\"highlight\">deflect</span> all incoming <span class=\"highlight\">ability</span> damage. On a successful deflection, briefly become <span class=\"highlight\">invulnerable</span> and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals {g:citadel_inline_attribute:'SpiritDamage'}, knocks them back, applies {g:citadel_inline_attribute:'Slow'} and prevents <span class=\"highlight\">stamina usage</span>.<br><br>While deflecting, <span class=\"highlight\">bullets</span> are reflected back at the attacker.<br><br><span class=\"diminish\">Press {g:citadel_binding:'Ability2'} to counter attack.<br>Reflected bullets do not trigger the counter attack.</span>",
+      "text": "Prepare to <span class=\"highlight\">deflect</span> all incoming <span class=\"highlight\">ability</span> and <span class=\"highlight\">melee</span> damage. On a successful deflection, briefly become <span class=\"highlight\">invulnerable</span> and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals {g:citadel_inline_attribute:'SpiritDamage'}, knocks them back, applies {g:citadel_inline_attribute:'Slow'} and prevents <span class=\"highlight\">stamina usage</span>.<br><br>While deflecting, <span class=\"highlight\">bullets</span> are reflected back at the attacker.<br><br><span class=\"diminish\">Press {g:citadel_binding:'Ability2'} to counter attack.<br>Reflected bullets do not trigger the counter attack.</span>",
       "group": "citadel_heroes",
-      "hash": "938b45b7f2fc"
+      "hash": "889c6d3aa71d"
     },
     "RiposteChannelTime_postvalue_label": {
       "text": "Deflect Duration",

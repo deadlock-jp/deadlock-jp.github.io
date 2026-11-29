@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6875",
-  "upstreamCommit": "6875",
-  "generatedAt": "2026-11-27T14:54:41.449Z",
+  "clientVersion": "6883",
+  "upstreamCommit": "6883",
+  "generatedAt": "2026-11-29T04:09:04.301Z",
   "language": "koreana",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3972,
+    "citadel_heroes": 3976,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5262
+    "citadel_main": 5342
   },
   "tokens": {
     "hero_vampire:n": {
@@ -5700,9 +5700,9 @@
       "hash": "9865ecd1e0d7"
     },
     "upgrade_cloak_of_opportunity_desc": {
-      "text": "<span class=\"highlight\">이동 제한, 기절, 속박, 이동 불가, 또는 수면</span> 상태를 부여하는 다음 약화 효과를 막고, <span class=\"highlight\">절대 저항</span> 상태가 됩니다. 또한 <span class=\"highlight\">방벽</span>과 보너스 {g:citadel_inline_attribute:'MoveSpeed'}를 얻습니다.",
+      "text": "<span class=\"highlight\">이동 제한, 기절, 속박, 이동 불가, 수면 또는 공포</span> 상태를 부여하는 다음 약화 효과를 막고, <span class=\"highlight\">절대 저항</span> 상태가 됩니다. 또한 <span class=\"highlight\">방벽</span>과 보너스 {g:citadel_inline_attribute:'MoveSpeed'}를 얻습니다.",
       "group": "citadel_mods",
-      "hash": "0751cb5b330c"
+      "hash": "ea7b1fc8f651"
     },
     "upgrade_runed_gauntlets_desc": {
       "text": "강한 근거리 공격을 적중시킬 때마다, 적용 중인 쿨다운이 감소합니다.",
@@ -8908,6 +8908,11 @@
       "text": "<span class=\"highlight\">방벽</span>과 <span class=\"highlight\">보너스 이동 속도</span>를 얻습니다.",
       "group": "citadel_heroes",
       "hash": "8175b89da2a5"
+    },
+    "ability_warden_high_alert_t1_desc": {
+      "text": "이동 속도 <span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span> 및 방벽 <span class=\"highlight\">+{s:CombatBarrier}</span> 증가",
+      "group": "citadel_heroes",
+      "hash": "57a219b5cd85"
     },
     "ability_warden_high_alert_t2_desc": {
       "text": "쿨다운 {s:AbilityCooldown}초 감소 및 지속 시간 +{s:AbilityDuration}초 증가",
@@ -12895,14 +12900,14 @@
       "hash": "3845248e2861"
     },
     "citadel_ability_shiv_dash_t2_desc": {
-      "text": "마법 저항 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>대시 거리 <span class=\"highlight\">+{s:DashRange}m</span> 증가",
+      "text": "충돌 피해 <span class=\"highlight\">+{s:ImpactDamage}</span> 증가<br>대시 거리 <span class=\"highlight\">+{s:DashRange}m</span> 증가",
       "group": "citadel_heroes",
-      "hash": "2ea95e81da8c"
+      "hash": "fa3d0440cc45"
     },
     "citadel_ability_shiv_dash_t3_desc": {
-      "text": "충돌 피해 <span class=\"highlight\">+{s:ImpactDamage}</span> 증가<br>적중한 영웅 하나당 쿨다운 <span class=\"highlight\">-{s:CooldownReductionOnHit}초</span> 감소",
+      "text": "마법 저항 <span class=\"highlight\">{s:TechArmorDamageReduction}%</span><br>적중한 영웅 하나당 쿨다운 <span class=\"highlight\">-{s:CooldownReductionOnHit}초</span> 감소",
       "group": "citadel_heroes",
-      "hash": "a811e2f6f943"
+      "hash": "c824a271034b"
     },
     "citadel_ability_shiv_defer_damage": {
       "text": "유혈",
@@ -13540,9 +13545,9 @@
       "hash": "6b914baa2351"
     },
     "mirage_teleport_desc": {
-      "text": "미니맵에서 위치를 지정합니다. 잠시 후 해당 위치로 <span class=\"highlight\">순간이동</span>합니다. 대기 중 피해를 입거나 기절, 이동 불가, 수면 상태가 되거나 이동 능력 사용이 차단되면 순간이동이 중단됩니다.<br><br>순간이동 후 <span class=\"highlight\">방벽</span>을 얻습니다.",
+      "text": "미니맵에서 위치를 지정합니다. 잠시 후 해당 위치로 <span class=\"highlight\">순간이동</span>합니다. 대기 중 피해를 입거나 기절, 이동 불가, 수면 상태가 되거나 이동 능력 사용이 차단되면 순간이동이 중단됩니다.<br><br>순간이동 후 <span class=\"highlight\">방벽</span>을 얻습니다.<br><br>{g:citadel_binding:'AltCast'} 키를 누르면 아군 기지의 치유 구역을 대상으로 지정합니다.",
       "group": "citadel_heroes",
-      "hash": "b4ecb605d1b6"
+      "hash": "54f4fca1bae3"
     },
     "MirageTeleportMoveSpeed_conditional": {
       "text": "순간이동 이후",
@@ -13770,9 +13775,9 @@
       "hash": "1a7145c5029b"
     },
     "citadel_ability_tengu_stone_form_t3_desc": {
-      "text": "기절 지속 시간 <span class=\"highlight\">+{s:StunDuration}초</span> 및 피해 마력 배수 증가",
+      "text": "쿨다운 <span class=\"highlight\">{s:AbilityCooldown}초</span> 감소 및 피해 마력 배수 증가",
       "group": "citadel_heroes",
-      "hash": "1b6e100d8bb7"
+      "hash": "ec7f6d241eaa"
     },
     "MaxHealthRegen_label": {
       "text": "최대 체력 치유",
@@ -13890,14 +13895,14 @@
       "hash": "2e91e4d49e00"
     },
     "citadel_ability_tengu_airlift_t1_desc": {
-      "text": "비행 종료 시: {s:hero_name}와 아군에게 마력에 비례하는 방벽 <span class=\"highlight\">{s:AirDropBulletShield}</span> 부여",
-      "group": "citadel_heroes",
-      "hash": "2ed8a6e12378"
-    },
-    "citadel_ability_tengu_airlift_t2_desc": {
       "text": "적군 적중 시 <span class=\"highlight\">{s:AirDropDebuffDuration}초</span> 동안 둔화 <span class=\"highlight\">+{s:SlowPercent}%</span>",
       "group": "citadel_heroes",
       "hash": "f888ca54edfa"
+    },
+    "citadel_ability_tengu_airlift_t2_desc": {
+      "text": "비행 종료 시: {s:hero_name}와 아군에게 마력에 비례하는 방벽 <span class=\"highlight\">{s:AirDropBulletShield}</span> 부여",
+      "group": "citadel_heroes",
+      "hash": "2ed8a6e12378"
     },
     "citadel_ability_tengu_airlift_t3_desc": {
       "text": "적군 적중 시 <span class=\"highlight\">{s:AirDropSilenceDuration}초</span> 동안 <span class=\"highlight\">침묵</span> 적용<br>피해와 방벽 배수 증가",
@@ -16515,9 +16520,9 @@
       "hash": "fa4090404f99"
     },
     "ability_vampirebat_lovebites_t2_desc": {
-      "text": "총탄당 마법 피해 <span class=\"highlight\">+{s:MagicDamagePerBullet}</span> 및 보너스 피해 <span class=\"highlight\">+{s:BonusDamage}</span> 증가",
+      "text": "총탄당 마법 피해 <span class=\"highlight\">+{s:MagicDamagePerBullet}</span> 증가<br>보너스 피해 <span class=\"highlight\">+{s:BonusDamage}</span> 및 마력 배수 증가",
       "group": "citadel_heroes",
-      "hash": "f9b3a853630b"
+      "hash": "cbbc70af8786"
     },
     "ability_vampirebat_lovebites_t3_desc": {
       "text": "쿨다운 <span class=\"highlight\">{s:PerTargetCooldown}초</span> 감소<br>발동 시: {s:BuffDuration}초 동안 연사 속도 <span class=\"highlight\">+{s:BonusFireRate}%</span> 증가",
@@ -20929,11 +20934,6 @@
       "group": "citadel_heroes",
       "hash": "097e5edfdc85"
     },
-    "ability_fencer_riposte_desc": {
-      "text": "다음 공격을 <span class=\"highlight\">튕겨낼</span> 준비를 합니다. 튕겨내기에 성공하면 잠시 동안 <span class=\"highlight\">무적</span> 상태가 되며, 적군 영웅을 지정해 대상에게 돌진합니다. 해당 적군 영웅은 <span class=\"highlight\">이동 불가</span> 및 <span class=\"highlight\">무장 해제</span> 상태가 되고 <span class=\"highlight\">방어</span>할 수 없으며 <span class=\"highlight\">근거리 공격 저항</span>이 감소합니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} 키를 눌러 대상을 선택합니다.<br>트루퍼 및 중립 유닛의 피해에는 발동하지 않습니다.</span>",
-      "group": "citadel_heroes",
-      "hash": "2bf0942d9886"
-    },
     "RiposteChannelTime_postvalue_label": {
       "text": "튕겨내기 지속 시간",
       "group": "citadel_heroes",
@@ -20995,9 +20995,9 @@
       "hash": "097e5edfdc85"
     },
     "ability_fencer_riposte_attack_desc": {
-      "text": "전방으로 빠르게 대시하여 무기 손잡이 끝으로 적군을 가격해 이동 불가 및 무장 해제 상태로 만들고, 방어하지 못하게 합니다.",
+      "text": "튕겨낸 공격을 가한 적군 영웅 중 지정한 대상에게 빠르게 대시하여 무기 손잡이 끝으로 가격해 피해를 입히고, 대상을 밀쳐내며 둔화시키고 활력 사용을 차단합니다.",
       "group": "citadel_heroes",
-      "hash": "a91063213725"
+      "hash": "a20b842cc22f"
     },
     "MeleeResistReductionDuration_label": {
       "text": "근거리 공격 저항 감소 지속 시간",
@@ -21015,9 +21015,9 @@
       "hash": "3845248e2861"
     },
     "ability_fencer_riposte_t2_desc": {
-      "text": "근거리 공격 저항 <span class=\"highlight\">{s:MeleeResistReduction}%</span> 감소 및 이동 불가 지속 시간 <span class=\"highlight\">+{s:ImmobilizeDuration}초</span> 증가",
+      "text": "피해 <span class=\"highlight\">+{s:Damage}</span> 증가<br>약화 지속 시간 <span class=\"highlight\">+{s:SlowDuration}초</span> 증가",
       "group": "citadel_heroes",
-      "hash": "455585254111"
+      "hash": "cae3b35322ba"
     },
     "ability_fencer_riposte_t3_desc": {
       "text": "{s:TargetLifestealDuration}초 동안 반격 대상을 상대로 총탄, 마법, 근거리 공격 체력 흡수 <span class=\"highlight\">{s:TargetLifesteal}%</span> 획득",
@@ -23230,9 +23230,9 @@
       "hash": "9501618d320d"
     },
     "ability_artist_homingbrush_t3_desc": {
-      "text": "적중당 쿨다운 감소 +{s:CooldownReductionPerHit}초<br>배수 증가",
+      "text": "총탄 피해 +{s:BulletDamageMultiplier}% 증가<br>적중당 쿨다운 +{s:CooldownReductionPerHit}초 감소<br>마법 피해 마력 배수 증가",
       "group": "citadel_heroes",
-      "hash": "daee483d137e"
+      "hash": "82c0dcd12971"
     },
     "MaxDrawDistance_label": {
       "text": "최대 그리기 거리",
@@ -24493,6 +24493,26 @@
       "text": "총탄 대신 광선을 연속적으로 발사합니다.",
       "group": "citadel_heroes",
       "hash": "8f3431131504"
+    },
+    "citadel_weapon_shiv_set_alt_desc": {
+      "text": "탄약을 추가로 소모하여 강력한 산탄을 발사합니다.",
+      "group": "citadel_heroes",
+      "hash": "5dc2046a8821"
+    },
+    "citadel_weapon_yamato_set_alt_desc": {
+      "text": "탄약을 추가로 소모하여 폭발성 다트를 발사합니다.",
+      "group": "citadel_heroes",
+      "hash": "32bd599afa6d"
+    },
+    "citadel_weapon_viscous_set_alt_desc": {
+      "text": "탄약을 추가로 소모하여 충돌 시 폭발하는 끈적이 공을 던집니다.",
+      "group": "citadel_heroes",
+      "hash": "ca66472f7a3a"
+    },
+    "citadel_weapon_deadpack_set_alt_desc": {
+      "text": "발사 버튼을 길게 눌러 강력한 단발 사격을 충전합니다.",
+      "group": "citadel_heroes",
+      "hash": "9419cba5e55d"
     },
     "citadel_weapon_nano_set": {
       "text": "달콤한 거짓말",
@@ -37404,6 +37424,16 @@
       "group": "citadel_main",
       "hash": "6d11f52bc48b"
     },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip": {
+      "text": "소생 기회를 사용할 수 있는 플레이어:",
+      "group": "citadel_main",
+      "hash": "3ee68d861bba"
+    },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip_None": {
+      "text": "이 소생 기회를 사용할 수 있는 생존한 플레이어가 없습니다.",
+      "group": "citadel_main",
+      "hash": "f6972a9b0912"
+    },
     "Citadel_Scoreboard_BrawlRoundTitle": {
       "text": "{i:sb_round} 라운드",
       "group": "citadel_main",
@@ -38224,6 +38254,11 @@
       "group": "citadel_main",
       "hash": "e0b7bbfc0ef7"
     },
+    "Citadel_Hud_LockOn_NoLineOfSight": {
+      "text": "시야 확보 불가",
+      "group": "citadel_main",
+      "hash": "0d5993431b25"
+    },
     "Citadel_Notification_Paused_Title": {
       "text": "일시 정지됨",
       "group": "citadel_main",
@@ -38338,6 +38373,11 @@
       "text": "암살!",
       "group": "citadel_main",
       "hash": "4f7554265640"
+    },
+    "Citadel_Hud_LowHealth": {
+      "text": "체력 부족",
+      "group": "citadel_main",
+      "hash": "c277f45e1dce"
     },
     "Citadel_Hud_HealthWarning": {
       "text": "체력 경고",
@@ -39124,6 +39164,16 @@
       "group": "citadel_main",
       "hash": "92eb95f8b056"
     },
+    "Citadel_Player_Level_SecondaryFire": {
+      "text": "보조 사격 피해",
+      "group": "citadel_main",
+      "hash": "0f29e488cbc1"
+    },
+    "Citadel_Player_Level_ChargedShot": {
+      "text": "충전 사격 피해",
+      "group": "citadel_main",
+      "hash": "e5a00eb4ac56"
+    },
     "Citadel_Player_Level_BaseMelee": {
       "text": "기본 근거리 공격 피해",
       "group": "citadel_main",
@@ -39493,6 +39543,16 @@
       "text": "소유한 영웅:",
       "group": "citadel_main",
       "hash": "3648792f14f3"
+    },
+    "Citadel_ItemDisablesEnemyAbilities": {
+      "text": "사용이 차단되는 이동 능력:",
+      "group": "citadel_main",
+      "hash": "dfa39878685c"
+    },
+    "Citadel_ItemDisablesEnemyFlyingAbilities": {
+      "text": "중단되는 비행 능력:",
+      "group": "citadel_main",
+      "hash": "a12bde7d8fb5"
     },
     "Citadel_ItemModifies": {
       "text": "능력치 변경",
@@ -41694,6 +41754,21 @@
       "group": "citadel_main",
       "hash": "019604a78642"
     },
+    "Citael_PrivateLobbyModal_CreateNewDesc": {
+      "text": "비공개 매치를 만들고 친구를 초대하세요.",
+      "group": "citadel_main",
+      "hash": "ad6219f49c9f"
+    },
+    "Citael_PrivateLobbyModal_CreateButton": {
+      "text": "매치 만들기",
+      "group": "citadel_main",
+      "hash": "03547ab882a3"
+    },
+    "Citael_PrivateLobbyModal_JoinCodeDesc": {
+      "text": "코드를 입력하여 기존 맞춤 매치에 참가하세요.",
+      "group": "citadel_main",
+      "hash": "1c8e44491ffe"
+    },
     "Citadel_BotMatchModal_PrivateBrawl": {
       "text": "비공개 난투 매치 플레이",
       "group": "citadel_main",
@@ -42303,6 +42378,26 @@
       "text": "균열로 이동해 힘을 손에 넣으세요",
       "group": "citadel_main",
       "hash": "6b3145e11199"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
+      "text": "아군 열세 보너스",
+      "group": "citadel_main",
+      "hash": "7b48d71ca1ff"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
+      "text": "적군 열세 보너스",
+      "group": "citadel_main",
+      "hash": "527900e2cfa7"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
+      "text": "열세 팀 보너스",
+      "group": "citadel_main",
+      "hash": "16139b4fde09"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Resists": {
+      "text": "저항",
+      "group": "citadel_main",
+      "hash": "d930e039f39f"
     },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "브로커가 상점을 열었습니다...",
@@ -44475,9 +44570,9 @@
       "hash": "5f1cd3dcf702"
     },
     "Citadel_JoinOrCreateParty_JoinParty": {
-      "text": "참가",
+      "text": "매치 참가",
       "group": "citadel_main",
-      "hash": "e123ef1cee19"
+      "hash": "8b0b149ba9e9"
     },
     "Citadel_JoinOrCreateParty_CreateNewParty": {
       "text": "파티 만들기",
@@ -45749,6 +45844,21 @@
       "group": "citadel_main",
       "hash": "cb3285b6d55f"
     },
+    "Citadel_GraphType_MitigationBySource": {
+      "text": "피해 경감 유형",
+      "group": "citadel_main",
+      "hash": "3cbc3c78b68b"
+    },
+    "Citadel_GraphType_CrowdControlDealt": {
+      "text": "가한 군중 제어",
+      "group": "citadel_main",
+      "hash": "1b9a09b048ac"
+    },
+    "Citadel_GraphType_CrowdControlReceived": {
+      "text": "받은 군중 제어",
+      "group": "citadel_main",
+      "hash": "1635af80c765"
+    },
     "Citadel_ProfileCard_StatTitle_Wins": {
       "text": "승리",
       "group": "citadel_main",
@@ -46103,6 +46213,91 @@
       "text": "괴이체",
       "group": "citadel_main",
       "hash": "610ea5d90d71"
+    },
+    "Citadel_Graph_Value_Seconds": {
+      "text": "{s:value}초",
+      "group": "citadel_main",
+      "hash": "c118b655bc40"
+    },
+    "Citadel_Graph_CrowdControl_Stun": {
+      "text": "기절",
+      "group": "citadel_main",
+      "hash": "8d7ad8b7839d"
+    },
+    "Citadel_Graph_CrowdControl_Sleep": {
+      "text": "수면",
+      "group": "citadel_main",
+      "hash": "56d47db4267b"
+    },
+    "Citadel_Graph_CrowdControl_Fear": {
+      "text": "공포",
+      "group": "citadel_main",
+      "hash": "904b7f38255f"
+    },
+    "Citadel_Graph_CrowdControl_Root": {
+      "text": "이동 불가",
+      "group": "citadel_main",
+      "hash": "34c5e9c83359"
+    },
+    "Citadel_Graph_CrowdControl_Tether": {
+      "text": "결박",
+      "group": "citadel_main",
+      "hash": "ca01d1c29fe0"
+    },
+    "Citadel_Graph_CrowdControl_Silence": {
+      "text": "침묵",
+      "group": "citadel_main",
+      "hash": "b5acb398d5b7"
+    },
+    "Citadel_Graph_CrowdControl_Disarm": {
+      "text": "무장 해제",
+      "group": "citadel_main",
+      "hash": "ec93a5cf5e3b"
+    },
+    "Citadel_Graph_CrowdControl_Slow": {
+      "text": "이동 속도 둔화",
+      "group": "citadel_main",
+      "hash": "dbd0099959f8"
+    },
+    "Citadel_Graph_Mitigation_BulletResist": {
+      "text": "총탄 저항",
+      "group": "citadel_main",
+      "hash": "9ee183353968"
+    },
+    "Citadel_Graph_Mitigation_SpiritResist": {
+      "text": "마법 저항",
+      "group": "citadel_main",
+      "hash": "4e875a3ebbbe"
+    },
+    "Citadel_Graph_Mitigation_MeleeResist": {
+      "text": "근거리 공격 저항",
+      "group": "citadel_main",
+      "hash": "82afce11167a"
+    },
+    "Citadel_Graph_Mitigation_Barrier": {
+      "text": "방벽",
+      "group": "citadel_main",
+      "hash": "f53a3a3394c5"
+    },
+    "Citadel_Graph_Mitigation_DamageReduction": {
+      "text": "피해 감소",
+      "group": "citadel_main",
+      "hash": "667895a28267"
+    },
+    "Citadel_Graph_Mitigation_Immunity": {
+      "text": "면역",
+      "group": "citadel_main",
+      "hash": "8ec597b84597"
+    },
+    "Citadel_Graph_Mitigation_Evasion": {
+      "text": "회피",
+      "group": "citadel_main",
+      "hash": "13eff97fe63c"
+    },
+    "Citadel_Graph_Mitigation_ItemsAndAbilities": {
+      "text": "기타 아이템 및 능력",
+      "group": "citadel_main",
+      "hash": "eb7ace0758c6"
     },
     "Citadel_LaneStats_Kills": {
       "text": "처치",
@@ -46508,6 +46703,46 @@
       "text": "해당 없음",
       "group": "citadel_main",
       "hash": "f1a3a907697d"
+    },
+    "CitadelHeroStats_Weapon_SecondaryFire": {
+      "text": "보조 사격",
+      "group": "citadel_main",
+      "hash": "c17fbe3a8896"
+    },
+    "CitadelHeroStats_Weapon_ChargedShot": {
+      "text": "충전 사격",
+      "group": "citadel_main",
+      "hash": "f84b56c80353"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postvalue_label": {
+      "text": "충전 시간",
+      "group": "citadel_main",
+      "hash": "fbb05a9b6e7a"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postfix": {
+      "text": "초",
+      "group": "citadel_main",
+      "hash": "3845248e2861"
+    },
+    "CitadelHeroStats_Weapon_Pellets_postvalue_label": {
+      "text": "사격당 총탄 수",
+      "group": "citadel_main",
+      "hash": "e65ed3d85268"
+    },
+    "CitadelHeroStats_AltFire_AmmoPerShot_postvalue_label": {
+      "text": "사격당 탄약 소모량",
+      "group": "citadel_main",
+      "hash": "3735a3cc9d37"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postvalue_label": {
+      "text": "폭발 반경",
+      "group": "citadel_main",
+      "hash": "2607c1a7b9e4"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postfix": {
+      "text": "m",
+      "group": "citadel_main",
+      "hash": "6b0d31c0d563"
     },
     "Citadel_Shop_Sort_Tooltip_Categories": {
       "text": "카테고리별 정렬",
@@ -49080,9 +49315,9 @@
       "hash": "2e28b0ff456a"
     },
     "range_permanent_pickup_label": {
-      "text": "능력 범위 +0.25%",
+      "text": "능력 범위 +0.5%",
       "group": "citadel_main",
-      "hash": "1257023ce3a6"
+      "hash": "dc7f8901764c"
     },
     "movespeed_permanent_pickup_label": {
       "text": "이동 속도 +0.1m",
@@ -49120,19 +49355,19 @@
       "hash": "bf33e432d9a5"
     },
     "bulletresist_permanent_pickup_label_lv2": {
-      "text": "총탄 저항 +0.75%",
+      "text": "총탄 저항 +1%",
       "group": "citadel_main",
-      "hash": "1d44f1ffa2ae"
+      "hash": "ecaf73ab5ade"
     },
     "spiritresist_permanent_pickup_label_lv2": {
-      "text": "마법 저항 +0.75%",
+      "text": "마법 저항 +1%",
       "group": "citadel_main",
-      "hash": "426e88fbe90e"
+      "hash": "18896759e5c6"
     },
     "range_permanent_pickup_label_lv2": {
-      "text": "능력 범위 +0.5%",
+      "text": "능력 범위 +0.75%",
       "group": "citadel_main",
-      "hash": "dc7f8901764c"
+      "hash": "32d4732a2a51"
     },
     "movespeed_permanent_pickup_label_lv2": {
       "text": "이동 속도 +0.2m",
@@ -49170,24 +49405,24 @@
       "hash": "68d2780bd9a1"
     },
     "bulletresist_permanent_pickup_label_lv3": {
-      "text": "총탄 저항 +1%",
+      "text": "총탄 저항 +1.5%",
       "group": "citadel_main",
-      "hash": "ecaf73ab5ade"
+      "hash": "e48df1d06e6e"
     },
     "spiritresist_permanent_pickup_label_lv3": {
-      "text": "마법 저항 +1%",
+      "text": "마법 저항 +1.5%",
       "group": "citadel_main",
-      "hash": "18896759e5c6"
+      "hash": "e56db2c61a26"
     },
     "range_permanent_pickup_label_lv3": {
-      "text": "능력 범위 +0.75%",
+      "text": "능력 범위 +1%",
       "group": "citadel_main",
-      "hash": "32d4732a2a51"
+      "hash": "a38d0f0895cf"
     },
     "movespeed_permanent_pickup_label_lv3": {
-      "text": "이동 속도 +0.3m",
+      "text": "이동 속도 +0.4m",
       "group": "citadel_main",
-      "hash": "46301f37f770"
+      "hash": "fdbc8f784eb3"
     },
     "breakable_pickup_missing_loc": {
       "text": "현지화되지 않은 획득 문구",
@@ -57829,10 +58064,105 @@
       "group": "citadel_main",
       "hash": "7ab954b05c9c"
     },
-    "HeroTesting_BotRecording": {
-      "text": "봇 기록",
+    "HeroTesting_BotDrillSection": {
+      "text": "봇 훈련",
       "group": "citadel_main",
-      "hash": "1bb5919c60b0"
+      "hash": "aa0c5a090694"
+    },
+    "HeroTesting_BotDrillSelect": {
+      "text": "훈련 선택",
+      "group": "citadel_main",
+      "hash": "a092b912d056"
+    },
+    "HeroTesting_BotDrillNone": {
+      "text": "훈련 없음",
+      "group": "citadel_main",
+      "hash": "66c6b06cb0ed"
+    },
+    "HeroTesting_BotDrillDiveDanny": {
+      "text": "대니 - 급강하 폭격",
+      "group": "citadel_main",
+      "hash": "7a39d3fcd3b0"
+    },
+    "HeroTesting_BotDrillFlyVindicta": {
+      "text": "빈딕타 - 공중 좌우 이동",
+      "group": "citadel_main",
+      "hash": "eb85a638874d"
+    },
+    "HeroTesting_BotDrillAbrams": {
+      "text": "에이브럼스 - 황소 돌격",
+      "group": "citadel_main",
+      "hash": "d0a969e67140"
+    },
+    "HeroTesting_BotDrillGreyTalon": {
+      "text": "그레이 탈론 - 공습",
+      "group": "citadel_main",
+      "hash": "c684abdbbc54"
+    },
+    "HeroTesting_BotDrillParadox": {
+      "text": "패러독스 - 카빈과 역설 전환",
+      "group": "citadel_main",
+      "hash": "f982d27cd60f"
+    },
+    "HeroTesting_BotDrillViscousGooBall": {
+      "text": "비스쿠스 - 구르는 끈적이 공",
+      "group": "citadel_main",
+      "hash": "372639ecad2f"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch": {
+      "text": "비스쿠스 - 기습 펀치",
+      "group": "citadel_main",
+      "hash": "c8bc67e7b4bd"
+    },
+    "HeroTesting_BotDrillBebopHook": {
+      "text": "비밥 - 갈고리 회피",
+      "group": "citadel_main",
+      "hash": "518bf89bd268"
+    },
+    "HeroTesting_BotDrillGravesTombstone": {
+      "text": "그레이브즈 - 방어 유도",
+      "group": "citadel_main",
+      "hash": "b5bffd6cae68"
+    },
+    "HeroTesting_BotDrillBabaThreadsap": {
+      "text": "바바 - 실타래 술래잡기",
+      "group": "citadel_main",
+      "hash": "9019495a34ee"
+    },
+    "HeroTesting_BotDrillBilly": {
+      "text": "빌리 - 사슬 난타",
+      "group": "citadel_main",
+      "hash": "901551826b4a"
+    },
+    "HeroTesting_BotDrillBabaLongLegs": {
+      "text": "바바 - 키다리 할머니의 난동",
+      "group": "citadel_main",
+      "hash": "8851f70a1973"
+    },
+    "HeroTesting_BotDrillLashCombo": {
+      "text": "래쉬 - 공중 강타",
+      "group": "citadel_main",
+      "hash": "ce625bd4fb57"
+    },
+    "HeroTesting_BotDrillSilver": {
+      "text": "실버 - 늑대의 사냥",
+      "group": "citadel_main",
+      "hash": "707ba123c9e4"
+    },
+    "HeroTesting_BotDrillHolliday": {
+      "text": "홀리데이 - 화약통 투하",
+      "group": "citadel_main",
+      "hash": "10c65c113d78"
+    },
+    "HeroTesting_BotDrillMcGinnis": {
+      "text": "맥기니스 - 장벽 폭격",
+      "group": "citadel_main",
+      "hash": "cdcfd0157788"
+    },
+    "HeroTesting_BotRecording": {
+      "text": "봇 행동 기록",
+      "group": "citadel_main",
+      "hash": "0296b7c86d15"
     },
     "HeroTesting_BotRecordTarget_Desc": {
       "text": "조준선 아래의 봇을 직접 조종하고 기록 중지를 누를 때까지 봇의 행동을 기록합니다.\n(키 지정 권장)",
@@ -57840,9 +58170,9 @@
       "hash": "6ae73f03a4c8"
     },
     "HeroTesting_BotRecordStop_Desc": {
-      "text": "봇 기록 또는 재생을 중지합니다.\n(키 지정 권장)",
+      "text": "봇 행동 기록 또는 재생을 중지합니다.\n(키 지정 권장)",
       "group": "citadel_main",
-      "hash": "0a4b54f12723"
+      "hash": "083dc6b34353"
     },
     "HeroTesting_BotPlayback_Desc": {
       "text": "기록된 명령을 재생합니다.\n(키 지정 권장)",
@@ -58428,6 +58758,91 @@
       "text": "켜면 몇 초마다 반복해서 시전합니다.",
       "group": "citadel_main",
       "hash": "30a70f9ab82e"
+    },
+    "HeroTesting_BotDrill_Desc": {
+      "text": "적군 봇이 눈앞에서 수행할 훈련을 선택합니다. 훈련을 중단하려면 '훈련 없음'을 선택하세요.",
+      "group": "citadel_main",
+      "hash": "760deeb18fd8"
+    },
+    "HeroTesting_BotDrillDiveDanny_Desc": {
+      "text": "적군 대니가 눈앞에서 이륙해 과열 상태가 된 뒤 플레이어를 향해 급강하합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "bb5d8611b7ed"
+    },
+    "HeroTesting_BotDrillFlyVindicta_Desc": {
+      "text": "적군 빈딕타가 눈앞에서 활공을 사용해 좌우로 이동합니다.",
+      "group": "citadel_main",
+      "hash": "0b5b975f1cec"
+    },
+    "HeroTesting_BotDrillAbrams_Desc": {
+      "text": "절대 지속 아이템을 장착한 적군 에이브럼스가 플레이어를 향해 어깨 돌격을 사용한 뒤 약한 근거리 공격과 강한 근거리 공격을 가합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "4120d65170fe"
+    },
+    "HeroTesting_BotDrillGreyTalon_Desc": {
+      "text": "적군 그레이 탈론이 화살 세례로 공중에 뛰어올라 플레이어를 향해 사격하며, 간혹 위력의 화살을 발사합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "2d409c4d408d"
+    },
+    "HeroTesting_BotDrillParadox_Desc": {
+      "text": "적군 패러독스가 이리저리 이동하고 점프하면서 키네틱 카빈을 충전합니다. 몇 초마다 키네틱 카빈으로 플레이어를 사격한 뒤 역설 전환을 적중시킵니다.",
+      "group": "citadel_main",
+      "hash": "2147be5681fc"
+    },
+    "HeroTesting_BotDrillViscousGooBall_Desc": {
+      "text": "적군 비스쿠스가 이리저리 이동하고 점프하다가 끈적이 공으로 변신해 굴러오며 플레이어를 추격합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "47803305f668"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch_Desc": {
+      "text": "적군 비스쿠스가 이리저리 이동하고 점프하면서 불규칙한 간격으로 플레이어의 발밑에 끈적이 펀치를 사용합니다.",
+      "group": "citadel_main",
+      "hash": "11646b8b9ad1"
+    },
+    "HeroTesting_BotDrillBebopHook_Desc": {
+      "text": "적군 비밥이 이리저리 이동하고 점프하면서 몇 초마다 플레이어를 향해 갈고리팔을 발사합니다.",
+      "group": "citadel_main",
+      "hash": "6fe11bd91bdd"
+    },
+    "HeroTesting_BotDrillGravesTombstone_Desc": {
+      "text": "반격 아이템을 장착한 적군 그레이브즈가 빌려온 칙령으로 묘비를 소환하고 묘비 안에서 방어를 준비합니다. 그레이브즈가 방어를 사용하도록 유도한 뒤 강한 근거리 공격으로 묘비를 파괴하세요.",
+      "group": "citadel_main",
+      "hash": "6f7a4ab6d4a6"
+    },
+    "HeroTesting_BotDrillBabaThreadsap_Desc": {
+      "text": "적군 바바가 이리저리 이동하고 점프하면서 몇 초마다 플레이어에게 마력 강탈 실타래를 사용합니다.",
+      "group": "citadel_main",
+      "hash": "652038191b6d"
+    },
+    "HeroTesting_BotDrillBilly_Desc": {
+      "text": "근거리 돌격 아이템을 장착한 적군 빌리가 플레이어에게 접근해 사슬 포획을 사용한 뒤 내려찍기와 들이받기를 연달아 사용합니다. 이어서 약한 근거리 공격과 강한 근거리 공격을 가합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "0d8e150df275"
+    },
+    "HeroTesting_BotDrillBabaLongLegs_Desc": {
+      "text": "적군 바바가 키다리 할머니 형태로 플레이어를 추격하며, 좌우로 이동하면서 무작위로 약한 근거리 공격과 강한 근거리 공격을 가합니다.",
+      "group": "citadel_main",
+      "hash": "4d52406e8657"
+    },
+    "HeroTesting_BotDrillLashCombo_Desc": {
+      "text": "활력의 대가 아이템을 장착한 적군 래쉬가 추격 채찍과 공중 점프를 사용해 플레이어의 머리 위로 높이 올라갑니다. 플레이어에게 죽음의 강타를 사용한 뒤 지면 타격을 가합니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "c120500076f3"
+    },
+    "HeroTesting_BotDrillSilver_Desc": {
+      "text": "적군 실버가 늑대의 저주로 변신해 플레이어를 추격하며, 발톱으로 공격하고 난도질 도약, 숨통 끊기, 꼬리 후려치기를 사용합니다.",
+      "group": "citadel_main",
+      "hash": "d3594bea0c5b"
+    },
+    "HeroTesting_BotDrillHolliday_Desc": {
+      "text": "대확장 아이템을 장착한 적군 홀리데이가 바운스 패드를 설치한 뒤 이를 타고 공중으로 뛰어올라 플레이어를 향해 화약통을 던집니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "a2213db637b1"
+    },
+    "HeroTesting_BotDrillMcGinnis_Desc": {
+      "text": "적군 맥기니스가 영혼의 장벽을 발사해 플레이어 뒤에 펼친 뒤 집중 폭격을 가합니다. 플레이어가 10m 이내로 접근하면 대시로 거리를 벌립니다. 이후 같은 행동을 반복합니다.",
+      "group": "citadel_main",
+      "hash": "285c1d6b38d6"
     },
     "HeroTesting_InfiniteMoney_Desc": {
       "text": "영혼을 소모하지 않고 아이템을 구매합니다.",
@@ -59538,6 +59953,11 @@
       "text": "강한 근거리 공격으로 영혼 획득",
       "group": "citadel_main",
       "hash": "8101dd9bb168"
+    },
+    "AbilityButtonHint_MeleeItem": {
+      "text": "강한 근거리 공격으로 아이템 획득",
+      "group": "citadel_main",
+      "hash": "ea21169ba4d4"
     },
     "AbilityButtonHint_MeleeHeavyPunchDestroy": {
       "text": "강한 근거리 공격으로 파괴",
