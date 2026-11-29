@@ -4,6 +4,1900 @@
   "upstreamRepo": "https://github.com/SteamDatabase/GameTracking-Deadlock",
   "entries": [
     {
+      "date": "2026-11-27",
+      "upstreamCommit": null,
+      "title": "Minor Update - 11-27-2026",
+      "fromVersion": "6875",
+      "toVersion": "6883",
+      "changes": [
+        "ヒーロー・アイテムの数値差分から自動生成 (バフ 2 / ナーフ 0 / 混在 0、変更項目 9)"
+      ],
+      "adjustments": [
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_baba",
+          "note": "クールダウン 32→30 / 近接強攻撃 ダメージ 0.6→0.9 / クールダウン 28→26 ほか",
+          "changes": [
+            {
+              "path": "ability_baba_bench_run.properties.AbilityCooldown",
+              "from": 32,
+              "to": 30,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bench_run.properties.HeavyMeleeSpiritDamage@scale",
+              "from": 0.6,
+              "to": 0.9,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bubbling_brew.properties.AbilityCooldown",
+              "from": 28,
+              "to": 26,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bubbling_brew.properties.MagicDamagePerBullet",
+              "from": 12,
+              "to": 18,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bubbling_brew.properties.MagicDamagePerBullet@scale",
+              "from": 0.26,
+              "to": 0.3,
+              "good": true
+            },
+            {
+              "path": "ability_baba_ultimate_2.upgrades.T1.AbilityCastRange",
+              "from": 4,
+              "to": 5,
+              "good": true
+            },
+            {
+              "path": "stat.EBulletArmorDamageReduction",
+              "from": -7,
+              "to": -4,
+              "good": null
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_fencer",
+          "note": "クールダウン 22→20 / T2強化 スロウ継続時間 1→1.25",
+          "changes": [
+            {
+              "path": "ability_fencer_riposte.properties.AbilityCooldown",
+              "from": 22,
+              "to": 20,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T2.SlowDuration",
+              "from": 1,
+              "to": 1.25,
+              "good": true
+            }
+          ]
+        }
+      ],
+      "sourceTitle": "Minor Update - 11-27-2026",
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678033231"
+    },
+    {
+      "date": "2026-11-26",
+      "upstreamCommit": null,
+      "title": "Minor Update - 11-26-2026",
+      "fromVersion": "6868",
+      "toVersion": "6875",
+      "changes": [
+        "ヒーロー・アイテムの数値差分から自動生成 (バフ 1 / ナーフ 6 / 混在 44、変更項目 230)"
+      ],
+      "adjustments": [
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_artist",
+          "note": "T3強化 弾薬ダメージ 30→45 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.55→0.578 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 34→36 ほか",
+          "changes": [
+            {
+              "path": "ability_artist_homingbrush.upgrades.T3.BulletDamageMultiplier",
+              "from": 30,
+              "to": 45,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.55,
+              "to": 0.578,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 34,
+              "to": 36,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 710,
+              "to": 650,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_astro",
+          "note": "ダメージ 1.116→0.9 / clipSize 10→8 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 1.144→1.05 ほか",
+          "changes": [
+            {
+              "path": "ability_crackshot.properties.Damage@scale",
+              "from": 1.116,
+              "to": 0.9,
+              "good": false
+            },
+            {
+              "path": "citadel_weapon_astro_set.weapon.clipSize",
+              "from": 10,
+              "to": 8,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 1.144,
+              "to": 1.05,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 43,
+              "to": 45,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_atlas",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.1→0.105 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 49→51 / EMaxHealth 800→735",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.1,
+              "to": 0.105,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 49,
+              "to": 51,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 800,
+              "to": 735,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_baba",
+          "note": "デバフ継続時間 16→10 / スピリットダメージ／弾薬 8→12 / T2強化 デバフ継続時間 8→6 ほか",
+          "changes": [
+            {
+              "path": "ability_baba_bubbling_brew.properties.DebuffDuration",
+              "from": 16,
+              "to": 10,
+              "good": false
+            },
+            {
+              "path": "ability_baba_bubbling_brew.properties.MagicDamagePerBullet",
+              "from": 8,
+              "to": 12,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bubbling_brew.upgrades.T2.DebuffDuration",
+              "from": 8,
+              "to": 6,
+              "good": false
+            },
+            {
+              "path": "ability_baba_ultimate_2.properties.AbilityCastRange",
+              "from": 18,
+              "to": 20,
+              "good": true
+            },
+            {
+              "path": "ability_baba_ultimate_2.properties.BarrageMaxDamage",
+              "from": 450,
+              "to": 650,
+              "good": true
+            },
+            {
+              "path": "ability_baba_ultimate_2.properties.TimeToMaxStacks",
+              "from": 3.5,
+              "to": 4,
+              "good": true
+            },
+            {
+              "path": "citadel_weapon_baba_set.weapon.bulletRadius",
+              "from": 7,
+              "to": 8.5,
+              "good": true
+            },
+            {
+              "path": "citadel_weapon_baba_set.weapon.spread",
+              "from": 0,
+              "to": 0.25,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.41,
+              "to": 0.431,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 47,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxMoveSpeed",
+              "from": 6.5,
+              "to": 6.4,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_bebop",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.115→0.121 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 52→55 / EMaxHealth 880→805",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.115,
+              "to": 0.121,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 52,
+              "to": 55,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 880,
+              "to": 805,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_bookworm",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.61→0.641 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 31→33 / EMaxHealth 680→625",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.61,
+              "to": 0.641,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 31,
+              "to": 33,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 680,
+              "to": 625,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_chessmaster",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.4→0.42 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 40→42 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.4,
+              "to": 0.42,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 40,
+              "to": 42,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_chrono",
+          "note": "最大ダメージ 125→110 / T3強化 最大ダメージ 55→40 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.26→0.273 ほか",
+          "changes": [
+            {
+              "path": "citadel_ability_chrono_kinetic_carbine.properties.MaxBonusBulletDamage@scale",
+              "from": 125,
+              "to": 110,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_chrono_kinetic_carbine.upgrades.T3.MaxBonusBulletDamage",
+              "from": 55,
+              "to": 40,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.26,
+              "to": 0.273,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 46,
+              "to": 48,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_deadpack",
+          "note": "クールダウン 25→26 / ダメージ 0.681→0.62 / 範囲 8→6.5 ほか",
+          "changes": [
+            {
+              "path": "ability_deadpack_chargeblast.properties.AbilityCooldown",
+              "from": 25,
+              "to": 26,
+              "good": false
+            },
+            {
+              "path": "ability_deadpack_chargeblast.properties.Damage@scale",
+              "from": 0.681,
+              "to": 0.62,
+              "good": false
+            },
+            {
+              "path": "ability_deadpack_rocketeer.properties.Radius",
+              "from": 8,
+              "to": 6.5,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.42,
+              "to": 0.441,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 1.6,
+              "to": 1.68,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 39,
+              "to": 41,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_doorman",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 1.25→1.313 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 42→44 / EMaxHealth 755→690",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 1.25,
+              "to": 1.313,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 42,
+              "to": 44,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 755,
+              "to": 690,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_drifter",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.49→0.515 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 41→43 / EMaxHealth 755→690",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.49,
+              "to": 0.515,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 41,
+              "to": 43,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 755,
+              "to": 690,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_dynamo",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.5→0.525 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 61→64 / EMaxHealth 880→805",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.5,
+              "to": 0.525,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 61,
+              "to": 64,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 880,
+              "to": 805,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_familiar",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.34→0.357 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 28→30 / EMaxHealth 680→625",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.34,
+              "to": 0.357,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 28,
+              "to": 30,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 680,
+              "to": 625,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_fencer",
+          "note": "クールダウン 26→30 / キャスト範囲 0→35 / ダメージ 100 を追加 ほか",
+          "changes": [
+            {
+              "path": "ability_fencer_lunge.properties.AbilityCooldown",
+              "from": 26,
+              "to": 30,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_riposte.properties.AbilityCastRange",
+              "from": 0,
+              "to": 35,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.Damage",
+              "from": null,
+              "to": 100,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.Damage@scale",
+              "from": null,
+              "to": 1.5,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.DashGraceWindow",
+              "from": 1.3,
+              "to": 1.8,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.DashRange",
+              "from": 35,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_riposte.properties.MeleeResistReduction",
+              "from": -25,
+              "to": null,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.MeleeResistReductionDuration",
+              "from": 3,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_riposte.properties.SlowDuration",
+              "from": 4,
+              "to": 2,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_riposte.properties.SlowPercent",
+              "from": 40,
+              "to": 50,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.properties.StunDuration",
+              "from": 1.5,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T1.AbilityCooldown",
+              "from": -8,
+              "to": -9,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T2.Damage",
+              "from": null,
+              "to": 100,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T2.MeleeResistReduction",
+              "from": -25,
+              "to": null,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T2.SlowDuration",
+              "from": null,
+              "to": 1,
+              "good": true
+            },
+            {
+              "path": "ability_fencer_riposte.upgrades.T2.StunDuration",
+              "from": 0.7,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "ability_fencer_throwblade.properties.AbilityCooldown",
+              "from": 12,
+              "to": 11,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.825,
+              "to": 0.866,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 0.5,
+              "to": 0.525,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 47,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 770,
+              "to": 705,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_forge",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.171→0.18 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 52→54 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.171,
+              "to": 0.18,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 52,
+              "to": 54,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_frank",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.26→0.273 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 34→36 / EMaxHealth 800→735",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.26,
+              "to": 0.273,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 34,
+              "to": 36,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 800,
+              "to": 735,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_ghost",
+          "note": "武装持続時間 0.65→0.8 / ダメージ 90→85 / ダメージ 1.35→1.3 ほか",
+          "changes": [
+            {
+              "path": "ability_blood_bomb.properties.ArmingDuration",
+              "from": 0.65,
+              "to": 0.8,
+              "good": true
+            },
+            {
+              "path": "ability_blood_bomb.properties.Damage",
+              "from": 90,
+              "to": 85,
+              "good": false
+            },
+            {
+              "path": "ability_blood_bomb.properties.Damage@scale",
+              "from": 1.35,
+              "to": 1.3,
+              "good": false
+            },
+            {
+              "path": "ability_blood_bomb.properties.SelfDamagePct",
+              "from": 30,
+              "to": 50,
+              "good": true
+            },
+            {
+              "path": "ability_blood_bomb.upgrades.T2.Damage",
+              "from": 50,
+              "to": 45,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 1,
+              "to": 1.05,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 51,
+              "to": 54,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 880,
+              "to": 805,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_gigawatt",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.24→0.252 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 41→43 / EMaxHealth 730→670",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.24,
+              "to": 0.252,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 41,
+              "to": 43,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_haze",
+          "note": "MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 33→35 / EMaxHealth 730→670",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 33,
+              "to": 35,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_hornet",
+          "note": "MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 28→30 / EMaxHealth 755→690",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 28,
+              "to": 30,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 755,
+              "to": 690,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_inferno",
+          "note": "GrowthPerMeter 0.5→0.475 / InitialWidth 1→1.5 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.088→0.092 ほか",
+          "changes": [
+            {
+              "path": "ability_incendiary_projectile.properties.GrowthPerMeter",
+              "from": 0.5,
+              "to": 0.475,
+              "good": false
+            },
+            {
+              "path": "ability_incendiary_projectile.properties.InitialWidth",
+              "from": 1,
+              "to": 1.5,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.088,
+              "to": 0.092,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 39,
+              "to": 41,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 830,
+              "to": 760,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_kelvin",
+          "note": "クールダウン 28→29 / ダメージ／秒 0.38→0.32 / 最大デバフまでの時間 2→2.5 ほか",
+          "changes": [
+            {
+              "path": "ability_icebeam.properties.AbilityCooldown",
+              "from": 28,
+              "to": 29,
+              "good": false
+            },
+            {
+              "path": "ability_icebeam.properties.DPS@scale",
+              "from": 0.38,
+              "to": 0.32,
+              "good": false
+            },
+            {
+              "path": "ability_icebeam.properties.MaxSlowTime",
+              "from": 2,
+              "to": 2.5,
+              "good": true
+            },
+            {
+              "path": "ability_icebeam.upgrades.T2.DPS#2",
+              "from": 0.6,
+              "to": 0.5,
+              "good": false
+            },
+            {
+              "path": "ability_icepath.upgrades.T3.BonusSpiritPct",
+              "from": 35,
+              "to": 30,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.418,
+              "to": 0.439,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 60,
+              "to": 63,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 880,
+              "to": 805,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_krill",
+          "note": "clipSize 20→25 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.088→0.093 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 65→68 ほか",
+          "changes": [
+            {
+              "path": "citadel_weapon_digger_set.weapon.clipSize",
+              "from": 20,
+              "to": 25,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.0881,
+              "to": 0.0925,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 65,
+              "to": 68,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 930,
+              "to": 855,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_lash",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.31→0.326 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 50→52 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.31,
+              "to": 0.326,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 50,
+              "to": 52,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_magician",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.55→0.578 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE 0.55→0.578 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 38→40 ほか",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.55,
+              "to": 0.578,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 0.55,
+              "to": 0.578,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 38,
+              "to": 40,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_mirage",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.3→0.315 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 45→47 / EMaxHealth 730→670",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.3,
+              "to": 0.315,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 47,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_nano",
+          "note": "T3強化 クールダウン回復 50→60 / T3強化 衝突ダメージ 90→100 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.043→0.045 ほか",
+          "changes": [
+            {
+              "path": "ability_nano_dash.upgrades.T3.CooldownRefundPercent",
+              "from": 50,
+              "to": 60,
+              "good": false
+            },
+            {
+              "path": "ability_nano_dash.upgrades.T3.ImpactDamage",
+              "from": 90,
+              "to": 100,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.043,
+              "to": 0.045,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 37,
+              "to": 39,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_necro",
+          "note": "cycleTime 0.102→0.108 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.052→0.055 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 35→37 ほか",
+          "changes": [
+            {
+              "path": "citadel_weapon_necro_set.weapon.cycleTime",
+              "from": 0.102,
+              "to": 0.1075,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.052,
+              "to": 0.055,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 35,
+              "to": 37,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxMoveSpeed",
+              "from": 6.7,
+              "to": 6.5,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_nurse",
+          "note": "bulletSpeed 20000→14000 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.374→0.393 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 32→34 ほか",
+          "changes": [
+            {
+              "path": "citadel_weapon_nurse_set.weapon.bulletSpeed",
+              "from": 20000,
+              "to": 14000,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.37436,
+              "to": 0.39308,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 32,
+              "to": 34,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_orion",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.85→0.893 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 38→40 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.85,
+              "to": 0.893,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 38,
+              "to": 40,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_priest",
+          "note": "クールダウン 23→20 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 43→45 / EMaxHealth 820→750",
+          "changes": [
+            {
+              "path": "ability_priest_knockback.properties.AbilityCooldown",
+              "from": 23,
+              "to": 20,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 43,
+              "to": 45,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 820,
+              "to": 750,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_punkgoat",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.127→0.133 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 53→55 / EMaxHealth 820→750",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.127,
+              "to": 0.133,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 53,
+              "to": 55,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 820,
+              "to": 750,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_ratking",
+          "note": "T2強化 弾薬反射確率 15→20 / 移動速度 4→5 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.144→0.151 ほか",
+          "changes": [
+            {
+              "path": "ability_ratking_ratarmor.upgrades.T2.ReturnFireChance",
+              "from": 15,
+              "to": 20,
+              "good": true
+            },
+            {
+              "path": "ability_ratking_standard_bearer.properties.BonusMoveSpeed",
+              "from": 4,
+              "to": 5,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.144,
+              "to": 0.151,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 50,
+              "to": 52,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 800,
+              "to": 735,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_shiv",
+          "note": "T2強化 衝突ダメージ 50 を追加 / T2強化 スピリット耐性 を削除 / T3強化 衝突ダメージ を削除 ほか",
+          "changes": [
+            {
+              "path": "citadel_ability_shiv_dash.upgrades.T2.ImpactDamage",
+              "from": null,
+              "to": 50,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_shiv_dash.upgrades.T2.TechArmorDamageReduction",
+              "from": -4,
+              "to": null,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_shiv_dash.upgrades.T3.ImpactDamage",
+              "from": 50,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_shiv_dash.upgrades.T3.TechArmorDamageReduction",
+              "from": null,
+              "to": -4,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_shiv_killing_blow.upgrades.T3.EnemyHealthPercent",
+              "from": 10,
+              "to": 8,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.165,
+              "to": 0.173,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 0.228,
+              "to": 0.239,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 46,
+              "to": 48,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 830,
+              "to": 760,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_synth",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.14→0.147 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 36→38 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.14,
+              "to": 0.147,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 36,
+              "to": 38,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_tengu",
+          "note": "T1強化 バリア を削除 / T1強化 バリア を削除 / T1強化 デバフ継続時間 3 を追加 ほか",
+          "changes": [
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T1.AirDropBulletShield",
+              "from": 300,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T1.AirDropBulletShield#2",
+              "from": 0.7,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T1.DebuffDuration",
+              "from": null,
+              "to": 3,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T1.SlowPercent",
+              "from": null,
+              "to": 32,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T2.AirDropBulletShield",
+              "from": null,
+              "to": 300,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T2.AirDropBulletShield#2",
+              "from": null,
+              "to": 0.7,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T2.DebuffDuration",
+              "from": 3,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_airlift.upgrades.T2.SlowPercent",
+              "from": 32,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_stone_form.upgrades.T2.AbilityCooldown",
+              "from": -25,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_stone_form.upgrades.T2.StunDuration",
+              "from": null,
+              "to": 0.75,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_stone_form.upgrades.T3.AbilityCooldown",
+              "from": null,
+              "to": -25,
+              "good": true
+            },
+            {
+              "path": "citadel_ability_tengu_stone_form.upgrades.T3.Damage",
+              "from": 1.5,
+              "to": 1.2,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_tengu_stone_form.upgrades.T3.StunDuration",
+              "from": 0.75,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.08,
+              "to": 0.084,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 44,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 755,
+              "to": 690,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_unicorn",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.82→0.861 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 33→35 / EMaxHealth 690→630",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.82,
+              "to": 0.861,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 33,
+              "to": 35,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 690,
+              "to": 630,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_vampirebat",
+          "note": "T3強化 キャスト範囲 4→3 / 追加ダメージ 1.85→1.5 / T2強化 追加ダメージ 0.35 を追加 ほか",
+          "changes": [
+            {
+              "path": "ability_vampirebat_batblink.upgrades.T3.AbilityCastRange",
+              "from": 4,
+              "to": 3,
+              "good": false
+            },
+            {
+              "path": "ability_vampirebat_lovebites.properties.BonusDamage@scale",
+              "from": 1.85,
+              "to": 1.5,
+              "good": false
+            },
+            {
+              "path": "ability_vampirebat_lovebites.upgrades.T2.BonusDamage#2",
+              "from": null,
+              "to": 0.35,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.275,
+              "to": 0.289,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 27,
+              "to": 29,
+              "good": true
+            },
+            {
+              "path": "stat.EBaseHealthRegen",
+              "from": 2,
+              "to": 1.5,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 660,
+              "to": 605,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_viper",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.178→0.187 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 35→37 / EMaxHealth 780→715",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.178,
+              "to": 0.187,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 35,
+              "to": 37,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_viscous",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.36→0.378 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE 1.512→1.588 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 45→47 ほか",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.36,
+              "to": 0.378,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 1.512,
+              "to": 1.588,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 47,
+              "good": true
+            },
+            {
+              "path": "stat.ECritDamageReceivedScale",
+              "from": 1,
+              "to": 0.9,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 780,
+              "to": 715,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_warden",
+          "note": "T1強化 バリア 50 を追加 / 非ヒーローライフスティール 10→15 / ヒーローライフスティール 75→90 ほか",
+          "changes": [
+            {
+              "path": "ability_warden_high_alert.upgrades.T1.CombatBarrier",
+              "from": null,
+              "to": 50,
+              "good": true
+            },
+            {
+              "path": "ability_warden_riot_protocol.properties.HealthStealPct",
+              "from": 10,
+              "to": 15,
+              "good": true
+            },
+            {
+              "path": "ability_warden_riot_protocol.properties.HealthStealPctHero",
+              "from": 75,
+              "to": 90,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 60,
+              "to": 67,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 805,
+              "to": 740,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_werewolf",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.117→0.123 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE 0.774→0.812 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 31→33 ほか",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.117,
+              "to": 0.123,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 0.7735,
+              "to": 0.8122,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 31,
+              "to": 33,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 830,
+              "to": 760,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_wraith",
+          "note": "カード生成効率 85→68 / T3強化 スピリットダメージ／弾薬 0.045→0.03 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 35→37 ほか",
+          "changes": [
+            {
+              "path": "citadel_ability_card_toss.properties.CardResourceGenPctScale",
+              "from": 85,
+              "to": 68,
+              "good": false
+            },
+            {
+              "path": "citadel_ability_wraith_rapidfire.upgrades.T3.MagicDamagePerBullet",
+              "from": 0.045,
+              "to": 0.03,
+              "good": false
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 35,
+              "to": 37,
+              "good": true
+            },
+            {
+              "path": "stat.EBaseHealthRegen",
+              "from": 2,
+              "to": 1,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxMoveSpeed",
+              "from": 7.2,
+              "to": 6.8,
+              "good": false
+            },
+            {
+              "path": "stat.ESprintSpeed",
+              "from": 1.6,
+              "to": 1.2,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_yamato",
+          "note": "MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL 0.154→0.162 / MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE 0.7→0.735 / MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL 45→47 ほか",
+          "changes": [
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL",
+              "from": 0.154,
+              "to": 0.162,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_BULLET_DAMAGE_FROM_LEVEL_ALT_FIRE",
+              "from": 0.7,
+              "to": 0.735,
+              "good": true
+            },
+            {
+              "path": "growth.MODIFIER_VALUE_BASE_HEALTH_FROM_LEVEL",
+              "from": 45,
+              "to": 47,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 730,
+              "to": 670,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_capacitor",
+          "note": "連鎖時ダメージ 43→37 / 感電ダメージ 43→37",
+          "changes": [
+            {
+              "path": "properties.BonusPerChain",
+              "from": 43,
+              "to": 37,
+              "good": false
+            },
+            {
+              "path": "properties.DamagePerChain",
+              "from": 43,
+              "to": 37,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_cheat_death",
+          "note": "クールダウン 90→105",
+          "changes": [
+            {
+              "path": "properties.AbilityCooldown",
+              "from": 90,
+              "to": 105,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_express_shot",
+          "note": "ProcBaseAttackDamagePercentAltFire 1.24→1.12",
+          "changes": [
+            {
+              "path": "properties.ProcBaseAttackDamagePercentAltFire@scale",
+              "from": 1.24,
+              "to": 1.12,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "item",
+          "key": "upgrade_health_nova",
+          "note": "合計HPリジェネ 1.1→1.25",
+          "changes": [
+            {
+              "path": "properties.TotalHealthRegen@scale",
+              "from": 1.1,
+              "to": 1.25,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_reduce_debuff_duration",
+          "note": "クールダウン 45→52",
+          "changes": [
+            {
+              "path": "properties.AbilityCooldown",
+              "from": 45,
+              "to": 52,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_sharpshooter",
+          "note": "武器ダメージ減衰距離 20→18",
+          "changes": [
+            {
+              "path": "properties.BonusAttackRangePercent",
+              "from": 20,
+              "to": 18,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "nerf",
+          "target": "item",
+          "key": "upgrade_spirit_burn",
+          "note": "デバフ継続時間 8→7",
+          "changes": [
+            {
+              "path": "properties.DebuffDuration",
+              "from": 8,
+              "to": 7,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "neutral",
+          "target": "system",
+          "key": "economy",
+          "note": "破壊可能オブジェクトのソウル 23→18 / 破壊可能オブジェクトのソウル増加（1分ごと） 1.8→2",
+          "changes": [
+            {
+              "path": "breakableGold.goldAmount",
+              "from": 23,
+              "to": 18,
+              "good": null
+            },
+            {
+              "path": "breakableGold.goldPerMinute",
+              "from": 1.8,
+              "to": 2,
+              "good": null
+            }
+          ]
+        }
+      ],
+      "sourceTitle": "Minor Update - 11-26-2026",
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678032838"
+    },
+    {
       "date": "2026-11-04",
       "upstreamCommit": null,
       "title": "マイナー アップデート - 2026年11月04日",
