@@ -1,0 +1,752 @@
+{
+  "from": "6883",
+  "to": "6889",
+  "generatedAt": "2026-11-30T02:55:36.638Z",
+  "entries": [
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "1",
+      "path": "citadel_weapon_inferno_set.weapon.bulletDamage",
+      "before": 5.5,
+      "after": 5.72
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "1",
+      "path": "stat.EMaxHealth",
+      "before": 760,
+      "after": 785
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "10",
+      "path": "citadel_weapon_chrono_set.weapon.bulletDamage",
+      "before": 6.8,
+      "after": 7.07
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "10",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "11",
+      "path": "citadel_weapon_sumo_set.weapon.bulletDamage",
+      "before": 12.6,
+      "after": 13.1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "11",
+      "path": "stat.EMaxHealth",
+      "before": 805,
+      "after": 830
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "12",
+      "path": "ability_icebeam.properties.MinEffectivenessPercent",
+      "before": null,
+      "after": 25
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "12",
+      "path": "ability_icebeam.properties.MinSlowPercent",
+      "before": 24,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "12",
+      "path": "stat.EMaxHealth",
+      "before": 805,
+      "after": 830
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "12",
+      "path": "stat.EMaxMoveSpeed",
+      "before": 6.7,
+      "after": 6.5
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "13",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "14",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "15",
+      "path": "citadel_weapon_bebop_set.weapon.bulletDamage",
+      "before": 4.98,
+      "after": 5.18
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "15",
+      "path": "stat.EMaxHealth",
+      "before": 805,
+      "after": 830
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "16",
+      "path": "citadel_weapon_nano_set.weapon.bulletDamage",
+      "before": 1.84,
+      "after": 1.91
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "16",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "17",
+      "path": "citadel_weapon_archer_set.weapon.bulletDamage",
+      "before": 23.51,
+      "after": 24.45
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "17",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "18",
+      "path": "citadel_weapon_digger_set.weapon.bulletDamage",
+      "before": 2.82,
+      "after": 2.93
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "18",
+      "path": "stat.EMaxHealth",
+      "before": 855,
+      "after": 880
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "19",
+      "path": "citadel_weapon_shiv_set.weapon.bulletDamage",
+      "before": 4.8,
+      "after": 4.99
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "19",
+      "path": "stat.EMaxHealth",
+      "before": 760,
+      "after": 785
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "2",
+      "path": "citadel_weapon_gigawatt_set.weapon.bulletDamage",
+      "before": 10.8,
+      "after": 11.23
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "2",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "20",
+      "path": "citadel_weapon_tengu_set.weapon.bulletDamage",
+      "before": 4.45,
+      "after": 4.63
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "20",
+      "path": "stat.EMaxHealth",
+      "before": 690,
+      "after": 715
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_riot_protocol.properties.HealthStealPctHero",
+      "before": 90,
+      "after": 70
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_riot_protocol.properties.PulseDPS",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_riot_protocol.properties.Radius",
+      "before": 12,
+      "after": 11
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_riot_protocol.upgrades.T2.HealthStealPctHero",
+      "before": null,
+      "after": 20
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_riot_protocol.upgrades.T2.PulseDPS",
+      "before": 50,
+      "after": 40
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "stat.EMaxHealth",
+      "before": 740,
+      "after": 765
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "stat.EStaminaRegenPerSecond",
+      "before": 0.222222,
+      "after": 0.190476
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "27",
+      "path": "citadel_weapon_yamato_set.weapon.bulletDamage",
+      "before": 5.31,
+      "after": 5.52
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "27",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "3",
+      "path": "stat.EMaxHealth",
+      "before": 690,
+      "after": 715
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "31",
+      "path": "citadel_weapon_lash_set.weapon.bulletDamage",
+      "before": 8.46,
+      "after": 8.8
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "31",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "35",
+      "path": "citadel_weapon_viscous_set.weapon.bulletDamage",
+      "before": 10.34,
+      "after": 10.75
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "35",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "4",
+      "path": "stat.EMaxHealth",
+      "before": 805,
+      "after": 830
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "50",
+      "path": "citadel_weapon_synth_set.weapon.bulletDamage",
+      "before": 4.28,
+      "after": 4.45
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "50",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "52",
+      "path": "citadel_weapon_mirage_set.weapon.bulletDamage",
+      "before": 14.8,
+      "after": 15.39
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "52",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "58",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "6",
+      "path": "stat.EMaxHealth",
+      "before": 735,
+      "after": 760
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "60",
+      "path": "citadel_weapon_magician_set.weapon.bulletDamage",
+      "before": 16.5,
+      "after": 17.16
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "60",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "63",
+      "path": "citadel_weapon_vampirebat_set.weapon.bulletDamage",
+      "before": 7.31,
+      "after": 7.6
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "63",
+      "path": "stat.EMaxHealth",
+      "before": 605,
+      "after": 630
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "64",
+      "path": "citadel_weapon_drifter_set.weapon.bulletDamage",
+      "before": 20.1,
+      "after": 20.9
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "64",
+      "path": "stat.EMaxHealth",
+      "before": 690,
+      "after": 715
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "65",
+      "path": "stat.EMaxHealth",
+      "before": 750,
+      "after": 775
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "66",
+      "path": "citadel_weapon_frank_set2.weapon.bulletDamage",
+      "before": 12,
+      "after": 12.48
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "66",
+      "path": "stat.EMaxHealth",
+      "before": 735,
+      "after": 760
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "67",
+      "path": "citadel_weapon_bookworm_set2.weapon.bulletDamage",
+      "before": 32,
+      "after": 33.28
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "67",
+      "path": "stat.EMaxHealth",
+      "before": 625,
+      "after": 650
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "69",
+      "path": "citadel_weapon_doorman_set.weapon.bulletDamage",
+      "before": 24,
+      "after": 24.96
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "69",
+      "path": "stat.EMaxHealth",
+      "before": 690,
+      "after": 715
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "7",
+      "path": "citadel_ability_card_toss.upgrades.T3.CardResourceGenPctScale",
+      "before": null,
+      "after": 8
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "7",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "72",
+      "path": "citadel_weapon_punkgoat_set.weapon.bulletDamage",
+      "before": 6.3,
+      "after": 6.55
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "72",
+      "path": "stat.EMaxHealth",
+      "before": 750,
+      "after": 775
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "76",
+      "path": "citadel_weapon_necro_set.weapon.bulletDamage",
+      "before": 3.6,
+      "after": 3.74
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "76",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "77",
+      "path": "citadel_weapon_fencer_set.weapon.bulletDamage",
+      "before": 18.5,
+      "after": 19.24
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "77",
+      "path": "stat.EMaxHealth",
+      "before": 705,
+      "after": 730
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "78",
+      "path": "ability_deadpack_primary_weapon_charge.weapon.bulletDamage",
+      "before": 15,
+      "after": 15.6
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "78",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "79",
+      "path": "ability_familiar_primary_weapon_bubblegun.weapon.bulletDamage",
+      "before": 16,
+      "after": 16.64
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "79",
+      "path": "stat.EMaxHealth",
+      "before": 625,
+      "after": 650
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "8",
+      "path": "citadel_weapon_engineer_set.weapon.bulletDamage",
+      "before": 6.08,
+      "after": 6.32
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "8",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "80",
+      "path": "citadel_weapon_werewolf_rifle.weapon.bulletDamage",
+      "before": 5.1,
+      "after": 5.3
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "80",
+      "path": "stat.EMaxHealth",
+      "before": 760,
+      "after": 785
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "81",
+      "path": "citadel_weapon_unicorn_set.weapon.bulletDamage",
+      "before": 18,
+      "after": 18.72
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "81",
+      "path": "stat.EMaxHealth",
+      "before": 630,
+      "after": 655
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "84",
+      "path": "stat.EMaxHealth",
+      "before": 735,
+      "after": 760
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "85",
+      "path": "citadel_weapon_chessmaster_shotgun.weapon.bulletDamage",
+      "before": 25,
+      "after": 26
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "85",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "86",
+      "path": "citadel_weapon_artist_set.weapon.bulletDamage",
+      "before": 30,
+      "after": 31.2
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "86",
+      "path": "stat.EMaxHealth",
+      "before": 650,
+      "after": 675
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "87",
+      "path": "citadel_weapon_nurse_set.weapon.bulletDamage",
+      "before": 14.442,
+      "after": 15.02
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "87",
+      "path": "stat.EMaxHealth",
+      "before": 670,
+      "after": 695
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bench_run.properties.MeleeSpiritDamage",
+      "before": 0,
+      "after": 26
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "ability_baba_bench_run.properties.MeleeSpiritDamage@scale",
+      "before": 0,
+      "after": 0.32
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "citadel_weapon_baba_set.weapon.bulletDamage",
+      "before": 8.8,
+      "after": 9.15
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "88",
+      "path": "stat.EMaxHealth",
+      "before": 715,
+      "after": 740
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "breakableSpawnTimes.1.respawnInterval",
+      "before": 180,
+      "after": 165
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "breakableSpawnTimes.3.respawnInterval",
+      "before": 180,
+      "after": 165
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "breakableSpawnTimes.4.respawnInterval",
+      "before": 180,
+      "after": 165
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "objectiveGoldNearPlayerSplitPct",
+      "before": 25,
+      "after": 40
+    }
+  ],
+  "excludedFieldCount": 26
+}

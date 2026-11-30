@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6883",
-  "upstreamCommit": "6883",
-  "generatedAt": "2026-11-29T04:09:04.251Z",
+  "clientVersion": "6889",
+  "upstreamCommit": "6889",
+  "generatedAt": "2026-11-30T02:55:36.401Z",
   "language": "English",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -11,7 +11,7 @@
     "citadel_heroes": 3987,
     "citadel_attributes": 2023,
     "citadel_gc": 221,
-    "citadel_main": 5362
+    "citadel_main": 5363
   },
   "tokens": {
     "hero_vampire:n": {
@@ -6970,9 +6970,9 @@
       "hash": "0ecc67d5a1cd"
     },
     "citadel_ability_card_toss_t3_desc": {
-      "text": "All suits are improved and higher chance for <span class=\"highlight\">Jokers</span>",
+      "text": "All suits are improved and higher chance for <span class=\"highlight\">Jokers</span><br>+{s:CardResourceGenPctScale}% Card Summon Rate",
       "group": "citadel_heroes",
-      "hash": "f2e5f7797787"
+      "hash": "8608f5de84da"
     },
     "CardResourceGenPctScale_label": {
       "text": "Card Summon Rate",
@@ -9080,9 +9080,9 @@
       "hash": "585fcde37095"
     },
     "ability_warden_riot_protocol_t2_desc": {
-      "text": "+{s:PulseDPS} DPS<br>{s:AbilityCooldown}s Cooldown",
+      "text": "+{s:PulseDPS} DPS<br>{s:AbilityCooldown}s Cooldown<br>+{s:HealthStealPctHero}% Hero Lifesteal",
       "group": "citadel_heroes",
-      "hash": "d18cfa3552be"
+      "hash": "002ce5364585"
     },
     "ability_warden_riot_protocol_t3_desc": {
       "text": "+{s:AbilityDuration}s Duration<br>Unstoppable and +{s:BulletResist}%  Resists while channeling",
@@ -9970,9 +9970,9 @@
       "hash": "ee8b88252bdb"
     },
     "ability_icebeam_desc": {
-      "text": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
+      "text": "Shoot freezing cold energy out in front of you, <span class=\"highlight\">damaging targets</span> and progressively increasing your damage and reducing their <span class=\"highlight\">movement and fire rate</span> the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
       "group": "citadel_heroes",
-      "hash": "427169c03279"
+      "hash": "2484c00dd42e"
     },
     "ability_icebeam_t1_desc": {
       "text": "<span class=\"highlight\">-{s:MaxSlowPercent}%</span> to Fire Rate and Move Speed",
@@ -21780,9 +21780,9 @@
       "hash": "a3380042fcec"
     },
     "ability_baba_bench_run_desc": {
-      "text": "Your bench's legs extend, granting {g:citadel_inline_attribute:'BonusMoveSpeed'}, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'}, and deals {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Hold {g:citadel_binding:'Crouch'} to charge a high jump, release to jump.</span>",
+      "text": "Your bench's legs extend, granting {g:citadel_inline_attribute:'BonusMoveSpeed'}, higher jumps, <span class=\"highlight\">Debuff Resistance</span> and <span class=\"highlight\">Melee Resistance</span>.<br><br><span class=\"diminish\">Light Melee:</span> Perform a <span class=\"highlight\">kick</span> that knocks enemies back and deals {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Heavy Melee:</span> Perform a <span class=\"highlight\">ground pound</span> that applies {g:citadel_inline_attribute:'KnockUp'}, {g:citadel_inline_attribute:'Slow'}, and deals {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Hold {g:citadel_binding:'Crouch'} to charge a high jump, release to jump.</span>",
       "group": "citadel_heroes",
-      "hash": "44b97253713a"
+      "hash": "6314fa68b7af"
     },
     "ability_baba_bench_run_t1_desc": {
       "text": "+{s:BonusMoveSpeed}m Move Speed",
@@ -43023,6 +43023,11 @@
       "text": "Out of Range",
       "group": "citadel_main",
       "hash": "856614c66d92"
+    },
+    "Objective_Message_MidBoss_RoarThreshold": {
+      "text": "Roar",
+      "group": "citadel_main",
+      "hash": "893f80e0a5d4"
     },
     "Objective_Message_Protected": {
       "text": "Protected",
