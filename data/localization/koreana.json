@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6889",
-  "upstreamCommit": "6889",
-  "generatedAt": "2026-11-30T02:55:36.442Z",
+  "clientVersion": "6891",
+  "upstreamCommit": "6891",
+  "generatedAt": "2026-12-01T02:08:33.679Z",
   "language": "koreana",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3976,
+    "citadel_heroes": 3977,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5342
+    "citadel_main": 5343
   },
   "tokens": {
     "hero_vampire:n": {
@@ -6945,9 +6945,9 @@
       "hash": "8966521ecba7"
     },
     "citadel_ability_card_toss_t3_desc": {
-      "text": "모든 무늬 개선 및 <span class=\"highlight\">조커</span> 등장 확률 증가",
+      "text": "모든 카드 무늬 효과 강화 및 <span class=\"highlight\">조커</span> 등장 확률 증가<br>+{s:CardResourceGenPctScale}% 카드 충전 속도",
       "group": "citadel_heroes",
-      "hash": "0099f0de6bf3"
+      "hash": "508a155ce180"
     },
     "CardResourceGenPctScale_label": {
       "text": "카드 충전 속도",
@@ -9030,9 +9030,9 @@
       "hash": "e9cbd58dbdff"
     },
     "ability_warden_riot_protocol_t2_desc": {
-      "text": "초당 피해 +{s:PulseDPS}<br>쿨다운 {s:AbilityCooldown}초",
+      "text": "초당 피해 +{s:PulseDPS}<br>쿨다운 {s:AbilityCooldown}초 감소<br>영웅 체력 흡수 +{s:HealthStealPctHero}%",
       "group": "citadel_heroes",
-      "hash": "8c62c0a40e8d"
+      "hash": "87297aa7dd1e"
     },
     "ability_warden_riot_protocol_t3_desc": {
       "text": "지속 시간 +{s:AbilityDuration}초<br>능력 집중 중 절대 저항 및 저항 +{s:BulletResist}%",
@@ -9920,9 +9920,9 @@
       "hash": "7f2273167996"
     },
     "ability_icebeam_desc": {
-      "text": "전방에 얼어붙을 정도로 차가운 에너지를 발사하여 <span class=\"highlight\">대상에 피해</span>를 입히고 <span class=\"highlight\">이동 속도와 연사 속도를 점차적으로 둔화</span>시킵니다. 대상이 광선을 오래 맞을수록 둔화 효과가 증가합니다. 극지 광선을 발사하는 동안에는 자신의 이동 속도가 감소합니다. 광선으로도 영혼을 획득할 수 있습니다.",
+      "text": "전방에 얼어붙을 정도로 차가운 에너지를 발사하여 <span class=\"highlight\">대상에 피해</span>를 입히고 <span class=\"highlight\">이동 속도와 연사 속도를 점차적으로 둔화</span>시킵니다. 대상이 광선을 오래 맞을수록 피해량과 둔화 효과가 증가합니다. 극지 광선을 발사하는 동안에는 자신의 이동 속도가 감소합니다. 광선으로도 영혼을 획득할 수 있습니다.",
       "group": "citadel_heroes",
-      "hash": "80b91abc3636"
+      "hash": "9f3be992a6b4"
     },
     "ability_icebeam_t1_desc": {
       "text": "대상의 발사 속도 및 이동 속도 <span class=\"highlight\">-{s:MaxSlowPercent}%</span> 감소",
@@ -20934,6 +20934,11 @@
       "group": "citadel_heroes",
       "hash": "097e5edfdc85"
     },
+    "ability_fencer_riposte_desc": {
+      "text": "받는 모든 <span class=\"highlight\">능력</span> 피해와 <span class=\"highlight\">근거리 공격</span> 피해를 <span class=\"highlight\">튕겨낼</span> 준비를 합니다. 튕겨내기에 성공하면 잠시 동안 <span class=\"highlight\">무적</span> 상태가 되며, 해당 공격을 가한 적군 영웅에게 대시할 수 있습니다. 대상에게 적중하면 {g:citadel_inline_attribute:'SpiritDamage'}를 입히고 대상을 밀쳐내며, {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 <span class=\"highlight\">활력 사용</span>을 차단합니다.<br><br>튕겨내기 상태에서는 <span class=\"highlight\">총탄</span>을 공격자에게 반사합니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Ability2'} 키를 눌러 반격합니다.<br>반사한 총탄으로는 반격이 발동하지 않습니다.</span>",
+      "group": "citadel_heroes",
+      "hash": "67171e3c586f"
+    },
     "RiposteChannelTime_postvalue_label": {
       "text": "튕겨내기 지속 시간",
       "group": "citadel_heroes",
@@ -21715,9 +21720,9 @@
       "hash": "284ac0d11179"
     },
     "ability_baba_bench_run_desc": {
-      "text": "벤치 다리가 길어져 {g:citadel_inline_attribute:'BonusMoveSpeed'}를 얻고 더 높이 점프할 수 있습니다. <span class=\"highlight\">약화 효과 저항</span>과 <span class=\"highlight\">근거리 공격 저항</span>이 증가합니다.<br><br><span class=\"diminish\">약한 근거리 공격:</span> 적군을 밀쳐내는 <span class=\"highlight\">발차기</span>를 합니다.<br><span class=\"diminish\">강한 근거리 공격:</span> 지면을 <span class=\"highlight\">내려찍어</span> {g:citadel_inline_attribute:'KnockUp'} 및 {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} 키를 길게 눌러 힘을 모으고, 키에서 손을 떼면 높이 점프합니다.</span>",
+      "text": "벤치 다리가 길어져 {g:citadel_inline_attribute:'BonusMoveSpeed'}를 얻고 더 높이 점프할 수 있습니다. <span class=\"highlight\">약화 효과 저항</span>과 <span class=\"highlight\">근거리 공격 저항</span>이 증가합니다.<br><br><span class=\"diminish\">약한 근거리 공격:</span> 적군을 밀쳐내며 {g:citadel_inline_attribute:'SpiritDamage'}를 입히는 <span class=\"highlight\">발차기</span>를 합니다.<br><span class=\"diminish\">강한 근거리 공격:</span> 지면을 <span class=\"highlight\">내려찍어</span> {g:citadel_inline_attribute:'KnockUp'} 및 {g:citadel_inline_attribute:'Slow'} 효과를 적용하고 {g:citadel_inline_attribute:'SpiritDamage'}를 입힙니다.<br><br><span class=\"diminish\">{g:citadel_binding:'Crouch'} 키를 길게 눌러 힘을 모으고, 키에서 손을 떼면 높이 점프합니다.</span>",
       "group": "citadel_heroes",
-      "hash": "46d828559271"
+      "hash": "765acc284956"
     },
     "ability_baba_bench_run_t1_desc": {
       "text": "이동 속도 +{s:BonusMoveSpeed}m 증가",
@@ -42773,6 +42778,11 @@
       "text": "범위를 벗어남",
       "group": "citadel_main",
       "hash": "0921015c2d6a"
+    },
+    "Objective_Message_MidBoss_RoarThreshold": {
+      "text": "포효",
+      "group": "citadel_main",
+      "hash": "85c91eeb63e5"
     },
     "Objective_Message_Protected": {
       "text": "보호 상태",

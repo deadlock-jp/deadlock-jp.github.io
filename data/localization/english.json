@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6889",
-  "upstreamCommit": "6889",
-  "generatedAt": "2026-11-30T02:55:36.401Z",
+  "clientVersion": "6891",
+  "upstreamCommit": "6891",
+  "generatedAt": "2026-12-01T02:08:33.639Z",
   "language": "English",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -41309,6 +41309,11 @@
       "group": "citadel_main",
       "hash": "5e76ddd8ea36"
     },
+    "Citadel_ServerRegion_6": {
+      "text": "Dubai",
+      "group": "citadel_main",
+      "hash": "91310be76f85"
+    },
     "Citadel_ServerRegion_7": {
       "text": "Australia",
       "group": "citadel_main",
@@ -42643,11 +42648,6 @@
       "text": "Trailing Team Bonus",
       "group": "citadel_main",
       "hash": "f208993c1e4a"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Resists": {
-      "text": "Resists",
-      "group": "citadel_main",
-      "hash": "50adc6dc3435"
     },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "The Broker has opened shop...",

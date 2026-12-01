@@ -1,0 +1,32 @@
+{
+  "from": "6889",
+  "to": "6891",
+  "generatedAt": "2026-12-01T02:08:33.967Z",
+  "entries": [
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "riftComeback.resistMaxAtStart",
+      "before": 10,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "riftComeback.resistMaxCap",
+      "before": 40,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "system",
+      "id": "economy",
+      "path": "riftComeback.resistMaxPerMinute",
+      "before": 1,
+      "after": null
+    }
+  ],
+  "excludedFieldCount": 26
+}

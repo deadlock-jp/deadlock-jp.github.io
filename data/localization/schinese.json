@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6889",
-  "upstreamCommit": "6889",
-  "generatedAt": "2026-11-30T02:55:36.473Z",
+  "clientVersion": "6891",
+  "upstreamCommit": "6891",
+  "generatedAt": "2026-12-01T02:08:33.712Z",
   "language": "schinese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
