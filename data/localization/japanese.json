@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6891",
-  "upstreamCommit": "6891",
-  "generatedAt": "2026-12-01T02:08:33.606Z",
+  "clientVersion": "6894",
+  "upstreamCommit": "6894",
+  "generatedAt": "2026-12-02T02:32:18.958Z",
   "language": "japanese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -41074,6 +41074,11 @@
       "group": "citadel_main",
       "hash": "7d7122439d18"
     },
+    "Citadel_ServerRegion_6": {
+      "text": "ドバイ",
+      "group": "citadel_main",
+      "hash": "8dca77a25162"
+    },
     "Citadel_ServerRegion_7": {
       "text": "オーストラリア",
       "group": "citadel_main",
@@ -42398,11 +42403,6 @@
       "text": "劣勢チームボーナス",
       "group": "citadel_main",
       "hash": "fbac900f0ece"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Resists": {
-      "text": "耐性",
-      "group": "citadel_main",
-      "hash": "116611cf8c5c"
     },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "ブローカーが店を開いた…",

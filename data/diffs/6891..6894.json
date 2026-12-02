@@ -1,0 +1,144 @@
+{
+  "from": "6891",
+  "to": "6894",
+  "generatedAt": "2026-12-02T02:32:19.231Z",
+  "entries": [
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "1",
+      "path": "ability_flame_dash.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 14
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "1",
+      "path": "ability_flame_dash.upgrades.T3.AbilityCooldownBetweenCharge",
+      "before": 14,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "10",
+      "path": "citadel_ability_chrono_time_wall.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 2
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "10",
+      "path": "citadel_ability_chrono_time_wall.upgrades.T3.AbilityCooldownBetweenCharge",
+      "before": 2,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "13",
+      "path": "ability_smoke_bomb.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 7
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "13",
+      "path": "ability_smoke_bomb.upgrades.T2.AbilityCooldownBetweenCharge",
+      "before": 7,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "25",
+      "path": "ability_warden_lock_down.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": -1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "27",
+      "path": "citadel_ability_flying_strike.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 5
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "27",
+      "path": "citadel_ability_flying_strike.upgrades.T3.AbilityCooldownBetweenCharge",
+      "before": 5,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "4",
+      "path": "ability_life_drain.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 0.1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "4",
+      "path": "ability_life_drain.upgrades.T3.AbilityCooldownBetweenCharge",
+      "before": 0.1,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "65",
+      "path": "ability_priest_flashbang.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": 3
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "65",
+      "path": "ability_priest_flashbang.upgrades.T3.AbilityCooldownBetweenCharge",
+      "before": 3,
+      "after": null
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "67",
+      "path": "ability_bookworm_knightbarrier.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": -1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "76",
+      "path": "ability_necro_gravestone.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": -1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "84",
+      "path": "ability_ratking_scrap_grenade.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": -1
+    },
+    {
+      "kind": "changed",
+      "type": "hero",
+      "id": "87",
+      "path": "ability_nurse_leech_therapy.properties.AbilityCooldownBetweenCharge",
+      "before": 0,
+      "after": -1
+    }
+  ],
+  "excludedFieldCount": 26
+}

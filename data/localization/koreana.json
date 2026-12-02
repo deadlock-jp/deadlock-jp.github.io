@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6891",
-  "upstreamCommit": "6891",
-  "generatedAt": "2026-12-01T02:08:33.679Z",
+  "clientVersion": "6894",
+  "upstreamCommit": "6894",
+  "generatedAt": "2026-12-02T02:32:19.034Z",
   "language": "koreana",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -41074,6 +41074,11 @@
       "group": "citadel_main",
       "hash": "d1fadc77dc57"
     },
+    "Citadel_ServerRegion_6": {
+      "text": "두바이",
+      "group": "citadel_main",
+      "hash": "eebf52815a25"
+    },
     "Citadel_ServerRegion_7": {
       "text": "호주",
       "group": "citadel_main",
@@ -42398,11 +42403,6 @@
       "text": "열세 팀 보너스",
       "group": "citadel_main",
       "hash": "16139b4fde09"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Resists": {
-      "text": "저항",
-      "group": "citadel_main",
-      "hash": "d930e039f39f"
     },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "브로커가 상점을 열었습니다...",

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6891",
-  "upstreamCommit": "6891",
-  "generatedAt": "2026-12-01T02:08:33.712Z",
+  "clientVersion": "6894",
+  "upstreamCommit": "6894",
+  "generatedAt": "2026-12-02T02:32:19.070Z",
   "language": "schinese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 617,
-    "citadel_heroes": 3959,
+    "citadel_heroes": 3955,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
     "citadel_main": 5253
@@ -6939,11 +6939,6 @@
       "group": "citadel_heroes",
       "hash": "d16b048da0b2"
     },
-    "citadel_ability_card_toss_t3_desc": {
-      "text": "所有花色都得到增强<br>更高几率出现<span class=\"highlight\">小丑</span>",
-      "group": "citadel_heroes",
-      "hash": "d3270d0adc08"
-    },
     "CardResourceGenPctScale_label": {
       "text": "卡牌召唤速率",
       "group": "citadel_heroes",
@@ -9014,11 +9009,6 @@
       "group": "citadel_heroes",
       "hash": "42ae69015c2f"
     },
-    "ability_warden_riot_protocol_t2_desc": {
-      "text": "+{s:PulseDPS}每秒伤害<br>{s:AbilityCooldown}秒冷却时间",
-      "group": "citadel_heroes",
-      "hash": "767360f8667f"
-    },
     "ability_warden_riot_protocol_t3_desc": {
       "text": "+{s:AbilityDuration}秒持续时间<br>持续施法期间势不可挡且+{s:BulletResist}%抗性",
       "group": "citadel_heroes",
@@ -9903,11 +9893,6 @@
       "text": "施加不断提高的减速效果",
       "group": "citadel_heroes",
       "hash": "f7c56d878fa6"
-    },
-    "ability_icebeam_desc": {
-      "text": "向前方射出冰冷的冻结能量，<span class=\"highlight\">对目标造成伤害</span> ，并在持续照射目标时逐渐降低其<span class=\"highlight\">移动速度和射速</span>。使用极寒光束时，自身移动速度会降低。该光束还可获取魂魄。",
-      "group": "citadel_heroes",
-      "hash": "318bf05a1b2b"
     },
     "ability_icebeam_t1_desc": {
       "text": "<span class=\"highlight\">-{s:MaxSlowPercent}%</span>射速和移动速度",
@@ -21653,11 +21638,6 @@
       "text": "长腿老妪：高高跳起再用充满灵力的腿踢飞附近的任何人。",
       "group": "citadel_heroes",
       "hash": "c4fd97a4ed36"
-    },
-    "ability_baba_bench_run_desc": {
-      "text": "你的长凳伸展双腿，获得{g:citadel_inline_attribute:'BonusMoveSpeed'}、更高的跳跃、<span class=\"highlight\">减益抗性</span>和<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">近战轻击：</span>发动<span class=\"highlight\">踢腿</span>将敌人击退。<br><span class=\"diminish\">近战重击：</span>发动<span class=\"highlight\">地面重击</span>，施加{g:citadel_inline_attribute:'KnockUp'}、{g:citadel_inline_attribute:'Slow'}，并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><br><span class=\"diminish\">按住{g:citadel_binding:'Crouch'}为高跳蓄力，然后释放进行跳跃。</span>",
-      "group": "citadel_heroes",
-      "hash": "75184157ae7a"
     },
     "ability_baba_bench_run_t1_desc": {
       "text": "+{s:BonusMoveSpeed}米移动速度",
