@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6895",
-  "upstreamCommit": "6895",
-  "generatedAt": "2026-12-03T02:28:15.821Z",
+  "clientVersion": "6897",
+  "upstreamCommit": "6897",
+  "generatedAt": "2026-12-05T15:35:00.196Z",
   "language": "schinese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
-    "citadel_mods": 617,
-    "citadel_heroes": 3955,
+    "citadel_mods": 618,
+    "citadel_heroes": 3976,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5253
+    "citadel_main": 5342
   },
   "tokens": {
     "hero_vampire:n": {
@@ -5699,6 +5699,11 @@
       "group": "citadel_mods",
       "hash": "d6f3a6474531"
     },
+    "upgrade_cloak_of_opportunity_desc": {
+      "text": "下一个施加<span class=\"highlight\">移动锁定、眩晕、连锁、定身、睡眠或恐惧</span>的减益效果会被抵挡，并变为<span class=\"highlight\">势不可挡</span>。还会获得<span class=\"highlight\">屏障</span>和额外{g:citadel_inline_attribute:'MoveSpeed'}",
+      "group": "citadel_mods",
+      "hash": "dfec36b785c5"
+    },
     "upgrade_runed_gauntlets_desc": {
       "text": "每次你成功使出近战重击，现有技能的冷却时间都会减少。",
       "group": "citadel_mods",
@@ -6938,6 +6943,11 @@
       "text": "+{s:Damage}伤害<br>提升元灵增强系数",
       "group": "citadel_heroes",
       "hash": "d16b048da0b2"
+    },
+    "citadel_ability_card_toss_t3_desc": {
+      "text": "所有花色均得到强化，<span class=\"highlight\">小丑牌</span>的几率更高<br>+{s:CardResourceGenPctScale}% 卡牌召唤速率",
+      "group": "citadel_heroes",
+      "hash": "1e23701799c4"
     },
     "CardResourceGenPctScale_label": {
       "text": "卡牌召唤速率",
@@ -8894,6 +8904,11 @@
       "group": "citadel_heroes",
       "hash": "8f07e5f5594d"
     },
+    "ability_warden_high_alert_t1_desc": {
+      "text": "<span class=\"highlight\">+{s:MoveSpeedBonusPct}%</span>移动速度<br><span class=\"highlight\">+{s:CombatBarrier}</span>屏障",
+      "group": "citadel_heroes",
+      "hash": "3bf9bbc272e0"
+    },
     "ability_warden_high_alert_t2_desc": {
       "text": "{s:AbilityCooldown}秒冷却时间<br>+{s:AbilityDuration}秒持续时间",
       "group": "citadel_heroes",
@@ -9008,6 +9023,11 @@
       "text": "充能{s:AbilityCastDelay}秒后，<span class=\"highlight\">发出脉冲，对敌人造成伤害，并基于造成的伤害治疗自身</span>。<br>施放“屹立不倒”期间，<span class=\"highlight\">子弹抗性和元灵抗性</span>会极大提高。<br><br><span class=\"small_diminish\">屹立不倒生效时免疫恐惧。</span>",
       "group": "citadel_heroes",
       "hash": "42ae69015c2f"
+    },
+    "ability_warden_riot_protocol_t2_desc": {
+      "text": "+{s:PulseDPS} 每秒伤害<br>{s:AbilityCooldown}秒 冷却时间<br>+{s:HealthStealPctHero}% 英雄吸血",
+      "group": "citadel_heroes",
+      "hash": "1a2802d010b9"
     },
     "ability_warden_riot_protocol_t3_desc": {
       "text": "+{s:AbilityDuration}秒持续时间<br>持续施法期间势不可挡且+{s:BulletResist}%抗性",
@@ -9893,6 +9913,11 @@
       "text": "施加不断提高的减速效果",
       "group": "citadel_heroes",
       "hash": "f7c56d878fa6"
+    },
+    "ability_icebeam_desc": {
+      "text": "向前方射出冰冷的冻结能量，<span class=\"highlight\">对目标造成伤害</span> ，并在持续照射目标时逐渐提升自身伤害，并逐渐降低其<span class=\"highlight\">移动速度和射速</span>。使用极寒光束时，自身移动速度会降低。该光束还可获取魂魄。",
+      "group": "citadel_heroes",
+      "hash": "dc751baebe04"
     },
     "ability_icebeam_t1_desc": {
       "text": "<span class=\"highlight\">-{s:MaxSlowPercent}%</span>射速和移动速度",
@@ -12869,6 +12894,16 @@
       "group": "citadel_heroes",
       "hash": "eb6aaba1a1ca"
     },
+    "citadel_ability_shiv_dash_t2_desc": {
+      "text": "<span class=\"highlight\">+{s:ImpactDamage}</span>撞击伤害<br><span class=\"highlight\">+{s:DashRange}米</span>冲刺距离",
+      "group": "citadel_heroes",
+      "hash": "daeac2370453"
+    },
+    "citadel_ability_shiv_dash_t3_desc": {
+      "text": "<span class=\"highlight\">{s:TechArmorDamageReduction}%</span>元灵抗性<br>每次击中英雄<span class=\"highlight\">-{s:CooldownReductionOnHit}s</span>冷却",
+      "group": "citadel_heroes",
+      "hash": "ea3606f89942"
+    },
     "citadel_ability_shiv_defer_damage": {
       "text": "缓伤之法",
       "group": "citadel_heroes",
@@ -13504,6 +13539,11 @@
       "group": "citadel_heroes",
       "hash": "b27ee3068bf0"
     },
+    "mirage_teleport_desc": {
+      "text": "以小地图上的一个地点为目标。经过短暂等待后会<span class=\"highlight\">传送</span>至该地点。在等待期间受到伤害，或者被眩晕、定身、睡眠或位移类沉默都会使传送中断。<br><br>传送后会获得<span class=\"highlight\">屏障</span>。<br><br>{g:citadel_binding:'AltCast'}能以己方基地的治疗区域为目标。",
+      "group": "citadel_heroes",
+      "hash": "384ca75d05cb"
+    },
     "MirageTeleportMoveSpeed_conditional": {
       "text": "传送后",
       "group": "citadel_heroes",
@@ -13729,6 +13769,11 @@
       "group": "citadel_heroes",
       "hash": "985419024574"
     },
+    "citadel_ability_tengu_stone_form_t3_desc": {
+      "text": "<span class=\"highlight\">{s:AbilityCooldown}秒</span>冷却时间<br>提升伤害元灵增强系数",
+      "group": "citadel_heroes",
+      "hash": "6851cda6b9e6"
+    },
     "MaxHealthRegen_label": {
       "text": "最大生命值治疗",
       "group": "citadel_heroes",
@@ -13843,6 +13888,16 @@
       "text": "<span class=\"highlight\">抓住一名友军</span>并与其<span class=\"highlight\">一起飞翔</span>。投下友军会引发爆炸，造成{g:citadel_inline_attribute:'SpiritDamage'}。你和友军在飞行结束后获得伤害输出提升。<span class=\"diminish\"><br><br>对友军使用时冷却时间减少{s:CooldownReductionPctOnOthers}%。<br>承受伤害会使本技能暂时无法使用。<br>在空中时，友军无法攻击，造成{s:AllyOutgoingDamagePercent}%伤害。</span>",
       "group": "citadel_heroes",
       "hash": "543787234154"
+    },
+    "citadel_ability_tengu_airlift_t1_desc": {
+      "text": "对击中的敌人施加<span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续<span class=\"highlight\">{s:AirDropDebuffDuration}秒</span>",
+      "group": "citadel_heroes",
+      "hash": "c25bd22749f7"
+    },
+    "citadel_ability_tengu_airlift_t2_desc": {
+      "text": "飞行结束时：<br>对{s:hero_name}和友军施加<span class=\"highlight\">{s:AirDropBulletShield}</span>的屏障，会根据元灵力量增强",
+      "group": "citadel_heroes",
+      "hash": "34514bd7272c"
     },
     "citadel_ability_tengu_airlift_t3_desc": {
       "text": "<span class=\"highlight\">沉默</span>击中的敌人，持续<span class=\"highlight\">{s:AirDropSilenceDuration}秒</span><br>提升伤害和屏障增强系数",
@@ -16458,6 +16513,11 @@
       "text": "触发时：<br><span class=\"highlight\">+{s:SlowPercent}%</span>减速，持续{s:SlowDuration}秒",
       "group": "citadel_heroes",
       "hash": "8f9a7bb6c9cf"
+    },
+    "ability_vampirebat_lovebites_t2_desc": {
+      "text": "<span class=\"highlight\">+{s:MagicDamagePerBullet}</span>每颗子弹元灵伤害<br><span class=\"highlight\">+{s:BonusDamage}</span>额外伤害，元灵增强系数提升",
+      "group": "citadel_heroes",
+      "hash": "65c8e2fc9ffd"
     },
     "ability_vampirebat_lovebites_t3_desc": {
       "text": "<span class=\"highlight\">{s:PerTargetCooldown}</span>冷却时间<br>触发时：<span class=\"highlight\">+{s:BonusFireRate}%</span>射速，持续{s:BuffDuration}秒",
@@ -20869,6 +20929,11 @@
       "group": "citadel_heroes",
       "hash": "7f4133ebf489"
     },
+    "ability_fencer_riposte_desc": {
+      "text": "准备<span class=\"highlight\">偏转</span>所有受到的<span class=\"highlight\">技能</span>和<span class=\"highlight\">近战</span>伤害。成功偏转后，你会短暂<span class=\"highlight\">无敌</span>，并获得向被你偏转了攻击的敌方英雄<span class=\"highlight\">冲刺</span>的能力。击中目标会造成{g:citadel_inline_attribute:'SpiritDamage'}，将其击退，施加{g:citadel_inline_attribute:'Slow'}，并使其无法<span class=\"highlight\">使用耐力</span>。<br><br>偏转期间，<span class=\"highlight\">子弹</span>会被反弹给攻击者。<br><br><span class=\"diminish\">按下{g:citadel_binding:'Ability2'}进行反击。<br>被反弹的子弹不会触发反击。</span>",
+      "group": "citadel_heroes",
+      "hash": "07b3bbcd854e"
+    },
     "RiposteChannelTime_postvalue_label": {
       "text": "偏转持续时间",
       "group": "citadel_heroes",
@@ -20929,6 +20994,11 @@
       "group": "citadel_heroes",
       "hash": "7f4133ebf489"
     },
+    "ability_fencer_riposte_attack_desc": {
+      "text": "对你偏了转攻击的目标敌方英雄进行快速冲刺，用武器的剑柄伤害他们，将他们击退，减慢他们的速度并阻止使用耐力。",
+      "group": "citadel_heroes",
+      "hash": "097bf5210a4f"
+    },
     "MeleeResistReductionDuration_label": {
       "text": "近战抗性降低持续时间",
       "group": "citadel_heroes",
@@ -20943,6 +21013,11 @@
       "text": "秒",
       "group": "citadel_heroes",
       "hash": "eb6aaba1a1ca"
+    },
+    "ability_fencer_riposte_t2_desc": {
+      "text": "<span class=\"highlight\">+{s:Damage}</span>伤害<br><span class=\"highlight\">+{s:SlowDuration}秒</span>减益持续时间",
+      "group": "citadel_heroes",
+      "hash": "e38abcaffc76"
     },
     "ability_fencer_riposte_t3_desc": {
       "text": "对还击目标获得<span class=\"highlight\">{s:TargetLifesteal}%</span>子弹、元灵和近战吸取生命，持续{s:TargetLifestealDuration}秒",
@@ -21638,6 +21713,11 @@
       "text": "长腿老妪：高高跳起再用充满灵力的腿踢飞附近的任何人。",
       "group": "citadel_heroes",
       "hash": "c4fd97a4ed36"
+    },
+    "ability_baba_bench_run_desc": {
+      "text": "你的长凳伸展双腿，获得{g:citadel_inline_attribute:'BonusMoveSpeed'}、更高的跳跃、<span class=\"highlight\">减益抗性</span>和<span class=\"highlight\">近战抗性</span>。<br><br><span class=\"diminish\">近战轻击：</span>发动<span class=\"highlight\">踢腿</span>将敌人击退并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><span class=\"diminish\">近战重击：</span>发动<span class=\"highlight\">地面重击</span>，施加{g:citadel_inline_attribute:'KnockUp'}、{g:citadel_inline_attribute:'Slow'}，并造成{g:citadel_inline_attribute:'SpiritDamage'}。<br><br><span class=\"diminish\">按住{g:citadel_binding:'Crouch'}为高跳蓄力，然后释放进行跳跃。</span>",
+      "group": "citadel_heroes",
+      "hash": "9f604b102f24"
     },
     "ability_baba_bench_run_t1_desc": {
       "text": "+{s:BonusMoveSpeed}米移动速度",
@@ -22383,6 +22463,11 @@
       "text": "击中时：<br>造成{s:CurrentHealthPercent}%当前生命值的伤害",
       "group": "citadel_heroes",
       "hash": "9375b4592097"
+    },
+    "ability_chessmaster_forkpiece_t3_desc": {
+      "text": "+{s:MaxReflectCount}次墙壁反弹<br>{s:AbilityCooldown}秒冷却时间<br>+{s:ImmobilizeDuration}秒定身持续时间",
+      "group": "citadel_heroes",
+      "hash": "3f8249dc701b"
     },
     "ImmobilizeMinDuration_postvalue_label": {
       "text": "最短定身",
@@ -23143,6 +23228,11 @@
       "text": "{s:AbilityCooldown}秒冷却时间<br>+{s:MaxDrawDistance}米最大绘制距离",
       "group": "citadel_heroes",
       "hash": "d5b065ec4b9e"
+    },
+    "ability_artist_homingbrush_t3_desc": {
+      "text": "+{s:BulletDamageMultiplier}%子弹伤害<br>+{s:CooldownReductionPerHit}秒每次击中冷却时间减少<br>提升元灵伤害增强系数",
+      "group": "citadel_heroes",
+      "hash": "70087bbcaeec"
     },
     "MaxDrawDistance_label": {
       "text": "最大绘图尺寸",
@@ -24403,6 +24493,26 @@
       "text": "发射连续的激光束，没有子弹飞出",
       "group": "citadel_heroes",
       "hash": "fdd573d2dbb9"
+    },
+    "citadel_weapon_shiv_set_alt_desc": {
+      "text": "发射一团强力的霰弹，会消耗额外弹药",
+      "group": "citadel_heroes",
+      "hash": "525e37797439"
+    },
+    "citadel_weapon_yamato_set_alt_desc": {
+      "text": "发射一枚爆炸飞镖，会消耗额外弹药",
+      "group": "citadel_heroes",
+      "hash": "068240e41580"
+    },
+    "citadel_weapon_viscous_set_alt_desc": {
+      "text": "投掷一团撞击后会爆炸的粘液球，并消耗额外弹药",
+      "group": "citadel_heroes",
+      "hash": "dbecfb07a011"
+    },
+    "citadel_weapon_deadpack_set_alt_desc": {
+      "text": "按住开火键可蓄力发射一发重弹",
+      "group": "citadel_heroes",
+      "hash": "320e0f28819f"
     },
     "citadel_weapon_nano_set": {
       "text": "至甜谎言",
@@ -37314,6 +37424,16 @@
       "group": "citadel_main",
       "hash": "a68cd1b0891d"
     },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip": {
+      "text": "复生点数可用于：",
+      "group": "citadel_main",
+      "hash": "f24d0f787582"
+    },
+    "Citadel_Scoreboard_RejuvCredit_Tooltip_None": {
+      "text": "存活的玩家都不能使用这个复生点数。",
+      "group": "citadel_main",
+      "hash": "a5476d91bfd9"
+    },
     "Citadel_Scoreboard_BrawlRoundTitle": {
       "text": "第 {i:sb_round} 回合",
       "group": "citadel_main",
@@ -38134,6 +38254,11 @@
       "group": "citadel_main",
       "hash": "4d6df72d0c4e"
     },
+    "Citadel_Hud_LockOn_NoLineOfSight": {
+      "text": "无视线",
+      "group": "citadel_main",
+      "hash": "d47612c8e2b5"
+    },
     "Citadel_Notification_Paused_Title": {
       "text": "已暂停",
       "group": "citadel_main",
@@ -38248,6 +38373,11 @@
       "text": "狙击！",
       "group": "citadel_main",
       "hash": "3b2545f810de"
+    },
+    "Citadel_Hud_LowHealth": {
+      "text": "生命值过低",
+      "group": "citadel_main",
+      "hash": "30f78018926a"
     },
     "Citadel_Hud_HealthWarning": {
       "text": "生命值低",
@@ -39034,6 +39164,16 @@
       "group": "citadel_main",
       "hash": "d6da3d72e7ee"
     },
+    "Citadel_Player_Level_SecondaryFire": {
+      "text": "副武器伤害",
+      "group": "citadel_main",
+      "hash": "370e0d229ed2"
+    },
+    "Citadel_Player_Level_ChargedShot": {
+      "text": "蓄力射击伤害",
+      "group": "citadel_main",
+      "hash": "1e88ed5aed1f"
+    },
     "Citadel_Player_Level_BaseMelee": {
       "text": "基础近战伤害",
       "group": "citadel_main",
@@ -39403,6 +39543,16 @@
       "text": "拥有者：",
       "group": "citadel_main",
       "hash": "8395b51c57e2"
+    },
+    "Citadel_ItemDisablesEnemyAbilities": {
+      "text": "位移技能已禁用：",
+      "group": "citadel_main",
+      "hash": "290d36e0d65f"
+    },
+    "Citadel_ItemDisablesEnemyFlyingAbilities": {
+      "text": "飞行技能被打断：",
+      "group": "citadel_main",
+      "hash": "87c63f46068d"
     },
     "Citadel_ItemModifies": {
       "text": "调整",
@@ -40919,6 +41069,11 @@
       "group": "citadel_main",
       "hash": "68ed041b3321"
     },
+    "Citadel_ServerRegion_6": {
+      "text": "迪拜",
+      "group": "citadel_main",
+      "hash": "592a4366403c"
+    },
     "Citadel_ServerRegion_7": {
       "text": "澳大利亚",
       "group": "citadel_main",
@@ -41604,6 +41759,21 @@
       "group": "citadel_main",
       "hash": "2d41a1ef4726"
     },
+    "Citael_PrivateLobbyModal_CreateNewDesc": {
+      "text": "创建私人比赛并邀请你的好友",
+      "group": "citadel_main",
+      "hash": "81c9ff3b675e"
+    },
+    "Citael_PrivateLobbyModal_CreateButton": {
+      "text": "创建比赛",
+      "group": "citadel_main",
+      "hash": "e05c0ead3b8d"
+    },
+    "Citael_PrivateLobbyModal_JoinCodeDesc": {
+      "text": "输入代码来加入已有的自定义比赛",
+      "group": "citadel_main",
+      "hash": "7340e9ac4f5b"
+    },
     "Citadel_BotMatchModal_PrivateBrawl": {
       "text": "玩私人乱斗比赛",
       "group": "citadel_main",
@@ -42214,6 +42384,21 @@
       "group": "citadel_main",
       "hash": "5aea6eba81b5"
     },
+    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
+      "text": "我方的落后加成",
+      "group": "citadel_main",
+      "hash": "0f27136d4e33"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
+      "text": "敌方的落后加成",
+      "group": "citadel_main",
+      "hash": "92a74ff272e2"
+    },
+    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
+      "text": "落后方的加成",
+      "group": "citadel_main",
+      "hash": "2f51f2ed10ae"
+    },
     "Citadel_HUD_CorruptedItemShopSpawn": {
       "text": "经纪商已开张营业……",
       "group": "citadel_main",
@@ -42588,6 +42773,11 @@
       "text": "超出射程",
       "group": "citadel_main",
       "hash": "2a1d5cf09f5f"
+    },
+    "Objective_Message_MidBoss_RoarThreshold": {
+      "text": "咆哮",
+      "group": "citadel_main",
+      "hash": "7e7266d7e5be"
     },
     "Objective_Message_Protected": {
       "text": "受到保护",
@@ -44384,6 +44574,11 @@
       "group": "citadel_main",
       "hash": "f7f8998b2cd1"
     },
+    "Citadel_JoinOrCreateParty_JoinParty": {
+      "text": "加入比赛",
+      "group": "citadel_main",
+      "hash": "e2214acd44be"
+    },
     "Citadel_JoinOrCreateParty_CreateNewParty": {
       "text": "创建队伍",
       "group": "citadel_main",
@@ -45654,6 +45849,21 @@
       "group": "citadel_main",
       "hash": "3596fffe4d88"
     },
+    "Citadel_GraphType_MitigationBySource": {
+      "text": "按来源统计的减免伤害",
+      "group": "citadel_main",
+      "hash": "1c097ae7845d"
+    },
+    "Citadel_GraphType_CrowdControlDealt": {
+      "text": "造成的连控效果",
+      "group": "citadel_main",
+      "hash": "5310d5cb4545"
+    },
+    "Citadel_GraphType_CrowdControlReceived": {
+      "text": "受到的连控效果",
+      "group": "citadel_main",
+      "hash": "c1bc7106d5b9"
+    },
     "Citadel_ProfileCard_StatTitle_Wins": {
       "text": "获胜次数",
       "group": "citadel_main",
@@ -46008,6 +46218,91 @@
       "text": "魂灵",
       "group": "citadel_main",
       "hash": "c3887bbd6457"
+    },
+    "Citadel_Graph_Value_Seconds": {
+      "text": "{s:value}秒",
+      "group": "citadel_main",
+      "hash": "b06d3b98889d"
+    },
+    "Citadel_Graph_CrowdControl_Stun": {
+      "text": "眩晕",
+      "group": "citadel_main",
+      "hash": "361fdff98915"
+    },
+    "Citadel_Graph_CrowdControl_Sleep": {
+      "text": "睡眠",
+      "group": "citadel_main",
+      "hash": "ca5f735b7036"
+    },
+    "Citadel_Graph_CrowdControl_Fear": {
+      "text": "恐惧",
+      "group": "citadel_main",
+      "hash": "b026d89cdd27"
+    },
+    "Citadel_Graph_CrowdControl_Root": {
+      "text": "定身",
+      "group": "citadel_main",
+      "hash": "9f307fe8879d"
+    },
+    "Citadel_Graph_CrowdControl_Tether": {
+      "text": "束缚",
+      "group": "citadel_main",
+      "hash": "e8124836b2d7"
+    },
+    "Citadel_Graph_CrowdControl_Silence": {
+      "text": "沉默",
+      "group": "citadel_main",
+      "hash": "359d79ff7c84"
+    },
+    "Citadel_Graph_CrowdControl_Disarm": {
+      "text": "缴械",
+      "group": "citadel_main",
+      "hash": "b4eeb12b853e"
+    },
+    "Citadel_Graph_CrowdControl_Slow": {
+      "text": "移动减速",
+      "group": "citadel_main",
+      "hash": "98b6fed6e0f7"
+    },
+    "Citadel_Graph_Mitigation_BulletResist": {
+      "text": "子弹抗性",
+      "group": "citadel_main",
+      "hash": "79bf84281a5e"
+    },
+    "Citadel_Graph_Mitigation_SpiritResist": {
+      "text": "元灵抗性",
+      "group": "citadel_main",
+      "hash": "00247db29f7a"
+    },
+    "Citadel_Graph_Mitigation_MeleeResist": {
+      "text": "近战抗性",
+      "group": "citadel_main",
+      "hash": "1c8159c42b28"
+    },
+    "Citadel_Graph_Mitigation_Barrier": {
+      "text": "屏障",
+      "group": "citadel_main",
+      "hash": "f12b439ff0ba"
+    },
+    "Citadel_Graph_Mitigation_DamageReduction": {
+      "text": "伤害降低",
+      "group": "citadel_main",
+      "hash": "29d5a9b24029"
+    },
+    "Citadel_Graph_Mitigation_Immunity": {
+      "text": "免疫",
+      "group": "citadel_main",
+      "hash": "79027b18c8eb"
+    },
+    "Citadel_Graph_Mitigation_Evasion": {
+      "text": "闪避",
+      "group": "citadel_main",
+      "hash": "44dfb0ea348b"
+    },
+    "Citadel_Graph_Mitigation_ItemsAndAbilities": {
+      "text": "其他物品和技能",
+      "group": "citadel_main",
+      "hash": "024368f6587e"
     },
     "Citadel_LaneStats_Kills": {
       "text": "击败次数",
@@ -46413,6 +46708,46 @@
       "text": "无",
       "group": "citadel_main",
       "hash": "72077749f794"
+    },
+    "CitadelHeroStats_Weapon_SecondaryFire": {
+      "text": "副武器射击",
+      "group": "citadel_main",
+      "hash": "d4efa8480f29"
+    },
+    "CitadelHeroStats_Weapon_ChargedShot": {
+      "text": "蓄力射击",
+      "group": "citadel_main",
+      "hash": "985e29d47c4a"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postvalue_label": {
+      "text": "充能时间",
+      "group": "citadel_main",
+      "hash": "453b0d4cb49c"
+    },
+    "CitadelHeroStats_AltFire_ChargeTime_postfix": {
+      "text": "秒",
+      "group": "citadel_main",
+      "hash": "eb6aaba1a1ca"
+    },
+    "CitadelHeroStats_Weapon_Pellets_postvalue_label": {
+      "text": "每发子弹数",
+      "group": "citadel_main",
+      "hash": "3e6a951fd907"
+    },
+    "CitadelHeroStats_AltFire_AmmoPerShot_postvalue_label": {
+      "text": "每次射击弹药",
+      "group": "citadel_main",
+      "hash": "c776ac85fb63"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postvalue_label": {
+      "text": "爆炸半径",
+      "group": "citadel_main",
+      "hash": "f3a557b02726"
+    },
+    "CitadelHeroStats_AltFire_ExplosionRadius_postfix": {
+      "text": "米",
+      "group": "citadel_main",
+      "hash": "ee7f305751a5"
     },
     "Citadel_Shop_Sort_Tooltip_Categories": {
       "text": "按类别排序物品",
@@ -48984,6 +49319,11 @@
       "group": "citadel_main",
       "hash": "512937a5adc2"
     },
+    "range_permanent_pickup_label": {
+      "text": "+0.5% 技能距离",
+      "group": "citadel_main",
+      "hash": "f30eff9a2469"
+    },
     "movespeed_permanent_pickup_label": {
       "text": "+0.1米 移动速度",
       "group": "citadel_main",
@@ -49019,6 +49359,21 @@
       "group": "citadel_main",
       "hash": "5febd8f3f701"
     },
+    "bulletresist_permanent_pickup_label_lv2": {
+      "text": "+1% 子弹抗性",
+      "group": "citadel_main",
+      "hash": "ec167e6af295"
+    },
+    "spiritresist_permanent_pickup_label_lv2": {
+      "text": "+1% 元灵抗性",
+      "group": "citadel_main",
+      "hash": "3e056ed77a1e"
+    },
+    "range_permanent_pickup_label_lv2": {
+      "text": "+0.75% 技能距离",
+      "group": "citadel_main",
+      "hash": "9ebb2de231ee"
+    },
     "movespeed_permanent_pickup_label_lv2": {
       "text": "+0.2米 移动速度",
       "group": "citadel_main",
@@ -49053,6 +49408,26 @@
       "text": "+6% 武器伤害",
       "group": "citadel_main",
       "hash": "26e1ffa5fb75"
+    },
+    "bulletresist_permanent_pickup_label_lv3": {
+      "text": "+1.5% 子弹抗性",
+      "group": "citadel_main",
+      "hash": "34e8e3f4de83"
+    },
+    "spiritresist_permanent_pickup_label_lv3": {
+      "text": "+1.5% 元灵抗性",
+      "group": "citadel_main",
+      "hash": "8a1f1956f6d3"
+    },
+    "range_permanent_pickup_label_lv3": {
+      "text": "+1% 技能距离",
+      "group": "citadel_main",
+      "hash": "5c792c45b1f4"
+    },
+    "movespeed_permanent_pickup_label_lv3": {
+      "text": "+0.4米 移动速度",
+      "group": "citadel_main",
+      "hash": "268ddca73f9c"
     },
     "breakable_pickup_missing_loc": {
       "text": "拾取物不存在",
@@ -57694,6 +58069,101 @@
       "group": "citadel_main",
       "hash": "7fe21e0cb63a"
     },
+    "HeroTesting_BotDrillSection": {
+      "text": "机器人演习",
+      "group": "citadel_main",
+      "hash": "88b82b34fb02"
+    },
+    "HeroTesting_BotDrillSelect": {
+      "text": "选择演习",
+      "group": "citadel_main",
+      "hash": "7882e530770d"
+    },
+    "HeroTesting_BotDrillNone": {
+      "text": "没有演习",
+      "group": "citadel_main",
+      "hash": "fbfbf381fb8a"
+    },
+    "HeroTesting_BotDrillDiveDanny": {
+      "text": "丹尼 - 俯冲轰炸",
+      "group": "citadel_main",
+      "hash": "f2d0f7d4fcd4"
+    },
+    "HeroTesting_BotDrillFlyVindicta": {
+      "text": "薇妲 - 空中扫射",
+      "group": "citadel_main",
+      "hash": "feb14949e8cd"
+    },
+    "HeroTesting_BotDrillAbrams": {
+      "text": "亚伯兰 - 蛮牛冲锋",
+      "group": "citadel_main",
+      "hash": "313491a9ba16"
+    },
+    "HeroTesting_BotDrillGreyTalon": {
+      "text": "灰爪 - 空袭",
+      "group": "citadel_main",
+      "hash": "f99a3723e3ce"
+    },
+    "HeroTesting_BotDrillParadox": {
+      "text": "悖论 - 卡宾枪互换",
+      "group": "citadel_main",
+      "hash": "180a8755d98b"
+    },
+    "HeroTesting_BotDrillViscousGooBall": {
+      "text": "魔液 - 粘液滚动",
+      "group": "citadel_main",
+      "hash": "181282ab9ee6"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch": {
+      "text": "魔液 - 突然一拳",
+      "group": "citadel_main",
+      "hash": "27106021027c"
+    },
+    "HeroTesting_BotDrillBebopHook": {
+      "text": "比波普 - 躲避抓钩臂",
+      "group": "citadel_main",
+      "hash": "045cb4d6705b"
+    },
+    "HeroTesting_BotDrillGravesTombstone": {
+      "text": "格瑞墓 - 招架诱饵",
+      "group": "citadel_main",
+      "hash": "36f43d0ebe27"
+    },
+    "HeroTesting_BotDrillBabaThreadsap": {
+      "text": "婆婆 - 丝液标记",
+      "group": "citadel_main",
+      "hash": "8f1522bb0681"
+    },
+    "HeroTesting_BotDrillBilly": {
+      "text": "比利 - 锁链痛殴",
+      "group": "citadel_main",
+      "hash": "5ae0f6c66821"
+    },
+    "HeroTesting_BotDrillBabaLongLegs": {
+      "text": "婆婆 - 奶奶暴走",
+      "group": "citadel_main",
+      "hash": "930448419378"
+    },
+    "HeroTesting_BotDrillLashCombo": {
+      "text": "劳什 - 天降猛击",
+      "group": "citadel_main",
+      "hash": "45a5234af02a"
+    },
+    "HeroTesting_BotDrillSilver": {
+      "text": "西尔芙 - 狼之狩猎",
+      "group": "citadel_main",
+      "hash": "85d3cdd6110f"
+    },
+    "HeroTesting_BotDrillHolliday": {
+      "text": "哈雷黛 - 酒桶坠落",
+      "group": "citadel_main",
+      "hash": "4a3e937b9c73"
+    },
+    "HeroTesting_BotDrillMcGinnis": {
+      "text": "麦金妮 - 弹幕墙",
+      "group": "citadel_main",
+      "hash": "44b6f1247271"
+    },
     "HeroTesting_BotRecording": {
       "text": "机器人录制",
       "group": "citadel_main",
@@ -58293,6 +58763,91 @@
       "text": "开启后每隔几秒就会重复施放一次。",
       "group": "citadel_main",
       "hash": "462a0e4b353c"
+    },
+    "HeroTesting_BotDrill_Desc": {
+      "text": "选择一个演习，让敌方机器人在你面前执行。选择“无演习”可停止",
+      "group": "citadel_main",
+      "hash": "7e33c0793aba"
+    },
+    "HeroTesting_BotDrillDiveDanny_Desc": {
+      "text": "一名敌方丹尼会在你面前起飞，过热后向你俯冲，然后重新开始",
+      "group": "citadel_main",
+      "hash": "7995651a6b80"
+    },
+    "HeroTesting_BotDrillFlyVindicta_Desc": {
+      "text": "敌方薇妲在你面前使用飞行并左右扫射",
+      "group": "citadel_main",
+      "hash": "e7f98d6777cc"
+    },
+    "HeroTesting_BotDrillAbrams_Desc": {
+      "text": "拥有余威久久的敌方亚伯兰对你使用冲锋陷阵，随后接续轻近战和重近战攻击，然后重新循环",
+      "group": "citadel_main",
+      "hash": "e2a492ef5cdf"
+    },
+    "HeroTesting_BotDrillGreyTalon_Desc": {
+      "text": "敌方灰爪会借助箭雨腾空而起并向你射击，有时会发射蓄力射击，然后重新开始",
+      "group": "citadel_main",
+      "hash": "aab64fddf7c4"
+    },
+    "HeroTesting_BotDrillParadox_Desc": {
+      "text": "敌方悖论会四处移动和跳跃，为动能卡宾枪充能，用它向你射击，然后每隔几秒就对你使用悖论互换",
+      "group": "citadel_main",
+      "hash": "9f97b274fa47"
+    },
+    "HeroTesting_BotDrillViscousGooBall_Desc": {
+      "text": "敌方魔液会四处移动和跳跃，然后使用浓浆滚滚向你滚来，并重新开始循环",
+      "group": "citadel_main",
+      "hash": "a20d3d7145cf"
+    },
+    "HeroTesting_BotDrillViscousPuddlePunch_Desc": {
+      "text": "敌方魔液会在场上四处移动和跳跃，并在你脚下以随机间隔使用绿水神拳",
+      "group": "citadel_main",
+      "hash": "196e6e7ed628"
+    },
+    "HeroTesting_BotDrillBebopHook_Desc": {
+      "text": "敌方比波普会四处移动和跳跃，同时每隔几秒就向你发射抓钩臂",
+      "group": "citadel_main",
+      "hash": "4ec8cb85cf32"
+    },
+    "HeroTesting_BotDrillGravesTombstone_Desc": {
+      "text": "拥有对等还击的格瑞墓通过代行敕令召唤一块墓碑，并站在其中准备招架。先骗出她的招架，然后用近战重击摧毁墓碑",
+      "group": "citadel_main",
+      "hash": "3e04f9373af4"
+    },
+    "HeroTesting_BotDrillBabaThreadsap_Desc": {
+      "text": "敌方婆婆会四处移动和跳跃，并每隔几秒对你使用丝液",
+      "group": "citadel_main",
+      "hash": "e58e4d8db694"
+    },
+    "HeroTesting_BotDrillBilly_Desc": {
+      "text": "拥有近战潜力的敌方比利会向你逼近，连续使用锁链囚徒、向下猛击和暴动之羊，随后接上近战轻击和近战重击，然后重新开始",
+      "group": "citadel_main",
+      "hash": "3daef39b6b7f"
+    },
+    "HeroTesting_BotDrillBabaLongLegs_Desc": {
+      "text": "敌方婆婆以长腿老妪的形态追击你，左右横移，并随机使用近战轻击和近战重击",
+      "group": "citadel_main",
+      "hash": "3106ba6233ff"
+    },
+    "HeroTesting_BotDrillLashCombo_Desc": {
+      "text": "拥有跑酷大师的敌方劳什使用鞭长可及和空中跳跃飞到你的空中，对你使用死亡猛击，随后接上震撼大地，然后重新开始",
+      "group": "citadel_main",
+      "hash": "fbc3d784d5ad"
+    },
+    "HeroTesting_BotDrillSilver_Desc": {
+      "text": "敌方西尔芙通过狼人咒缚变身并追击你，使用利爪、撕咬飞跃、直取咽喉和尾部猛击进行攻击",
+      "group": "citadel_main",
+      "hash": "951cf31a1a8e"
+    },
+    "HeroTesting_BotDrillHolliday_Desc": {
+      "text": "拥有强效扩张的敌方哈雷黛放置一个弹跳垫，用它腾空，在空中向你投掷火药桶，然后重新开始",
+      "group": "citadel_main",
+      "hash": "6b038193963c"
+    },
+    "HeroTesting_BotDrillMcGinnis_Desc": {
+      "text": "敌方麦金妮会发射一道部署在你身后的幻影屏障，然后对你使用重炮轰击。当你接近她10米范围内时，她会冲刺远离，然后重新开始",
+      "group": "citadel_main",
+      "hash": "d72e1e576518"
     },
     "HeroTesting_InfiniteMoney_Desc": {
       "text": "无需消耗魂魄即可购买物品",

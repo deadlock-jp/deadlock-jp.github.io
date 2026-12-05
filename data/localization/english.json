@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6895",
-  "upstreamCommit": "6895",
-  "generatedAt": "2026-12-03T02:28:15.747Z",
+  "clientVersion": "6897",
+  "upstreamCommit": "6897",
+  "generatedAt": "2026-12-05T15:35:00.104Z",
   "language": "English",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -11,7 +11,7 @@
     "citadel_heroes": 3987,
     "citadel_attributes": 2023,
     "citadel_gc": 221,
-    "citadel_main": 5363
+    "citadel_main": 5365
   },
   "tokens": {
     "hero_vampire:n": {
@@ -50694,6 +50694,11 @@
       "group": "citadel_main",
       "hash": "7b7de716a4a1"
     },
+    "citadel_hotkeys_tooltip_shop_browse_builds": {
+      "text": "Open the build browser for your current hero.",
+      "group": "citadel_main",
+      "hash": "e163d0def97a"
+    },
     "citadel_hotkeys_tooltip_shop_tab_build": {
       "text": "Switch to the Builds tab of the shop.",
       "group": "citadel_main",
@@ -62758,6 +62763,11 @@
       "text": "Buy/sell search result",
       "group": "citadel_main",
       "hash": "0e963f04140f"
+    },
+    "citadel_keybind_shop_browse_builds": {
+      "text": "Browse builds",
+      "group": "citadel_main",
+      "hash": "b7683471beb8"
     },
     "citadel_keybind_shop_tab_build": {
       "text": "Builds tab",
