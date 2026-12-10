@@ -4,6 +4,978 @@
   "upstreamRepo": "https://github.com/SteamDatabase/GameTracking-Deadlock",
   "entries": [
     {
+      "date": "2026-11-30",
+      "upstreamCommit": null,
+      "title": "マイナーアップデート - 2026年11月30日",
+      "fromVersion": "6889",
+      "toVersion": "6891",
+      "changes": [
+        "ヒーロー・アイテムの数値差分から自動生成 (バフ 0 / ナーフ 0 / 混在 0、変更項目 3)"
+      ],
+      "adjustments": [
+        {
+          "kind": "neutral",
+          "target": "system",
+          "key": "economy",
+          "note": "耐性上限（試合開始時） を削除 / 耐性上限の頭打ち を削除 / 耐性上限の増加（1分ごと） を削除",
+          "changes": [
+            {
+              "path": "riftComeback.resistMaxAtStart",
+              "from": 10,
+              "to": null,
+              "good": null
+            },
+            {
+              "path": "riftComeback.resistMaxCap",
+              "from": 40,
+              "to": null,
+              "good": null
+            },
+            {
+              "path": "riftComeback.resistMaxPerMinute",
+              "from": 1,
+              "to": null,
+              "good": null
+            }
+          ]
+        }
+      ],
+      "sourceTitle": "マイナーアップデート - 2026年11月30日",
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678034212"
+    },
+    {
+      "date": "2026-11-29",
+      "upstreamCommit": null,
+      "title": "マイナーアップデート - 2026年11月29日",
+      "fromVersion": "6883",
+      "toVersion": "6889",
+      "changes": [
+        "ヒーロー・アイテムの数値差分から自動生成 (バフ 42 / ナーフ 0 / 混在 2、変更項目 93)"
+      ],
+      "adjustments": [
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_artist",
+          "note": "弾薬ダメージ 30→31.2 / EMaxHealth 650→675",
+          "changes": [
+            {
+              "path": "citadel_weapon_artist_set.weapon.bulletDamage",
+              "from": 30,
+              "to": 31.2,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 650,
+              "to": 675,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_astro",
+          "note": "EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_atlas",
+          "note": "EMaxHealth 735→760",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 735,
+              "to": 760,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_baba",
+          "note": "近接弱攻撃 スピリットダメージ 0→26 / 近接弱攻撃 スピリットダメージ 0→0.32 / 弾薬ダメージ 8.8→9.15 ほか",
+          "changes": [
+            {
+              "path": "ability_baba_bench_run.properties.MeleeSpiritDamage",
+              "from": 0,
+              "to": 26,
+              "good": true
+            },
+            {
+              "path": "ability_baba_bench_run.properties.MeleeSpiritDamage@scale",
+              "from": 0,
+              "to": 0.32,
+              "good": true
+            },
+            {
+              "path": "citadel_weapon_baba_set.weapon.bulletDamage",
+              "from": 8.8,
+              "to": 9.15,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_bebop",
+          "note": "弾薬ダメージ 4.98→5.18 / EMaxHealth 805→830",
+          "changes": [
+            {
+              "path": "citadel_weapon_bebop_set.weapon.bulletDamage",
+              "from": 4.98,
+              "to": 5.18,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 805,
+              "to": 830,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_bookworm",
+          "note": "弾薬ダメージ 32→33.28 / EMaxHealth 625→650",
+          "changes": [
+            {
+              "path": "citadel_weapon_bookworm_set2.weapon.bulletDamage",
+              "from": 32,
+              "to": 33.28,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 625,
+              "to": 650,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_chessmaster",
+          "note": "弾薬ダメージ 25→26 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_chessmaster_shotgun.weapon.bulletDamage",
+              "from": 25,
+              "to": 26,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_chrono",
+          "note": "弾薬ダメージ 6.8→7.07 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_chrono_set.weapon.bulletDamage",
+              "from": 6.8,
+              "to": 7.07,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_deadpack",
+          "note": "弾薬ダメージ 15→15.6 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "ability_deadpack_primary_weapon_charge.weapon.bulletDamage",
+              "from": 15,
+              "to": 15.6,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_doorman",
+          "note": "弾薬ダメージ 24→24.96 / EMaxHealth 690→715",
+          "changes": [
+            {
+              "path": "citadel_weapon_doorman_set.weapon.bulletDamage",
+              "from": 24,
+              "to": 24.96,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 690,
+              "to": 715,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_drifter",
+          "note": "弾薬ダメージ 20.1→20.9 / EMaxHealth 690→715",
+          "changes": [
+            {
+              "path": "citadel_weapon_drifter_set.weapon.bulletDamage",
+              "from": 20.1,
+              "to": 20.9,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 690,
+              "to": 715,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_dynamo",
+          "note": "弾薬ダメージ 12.6→13.1 / EMaxHealth 805→830",
+          "changes": [
+            {
+              "path": "citadel_weapon_sumo_set.weapon.bulletDamage",
+              "from": 12.6,
+              "to": 13.1,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 805,
+              "to": 830,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_familiar",
+          "note": "弾薬ダメージ 16→16.64 / EMaxHealth 625→650",
+          "changes": [
+            {
+              "path": "ability_familiar_primary_weapon_bubblegun.weapon.bulletDamage",
+              "from": 16,
+              "to": 16.64,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 625,
+              "to": 650,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_fencer",
+          "note": "弾薬ダメージ 18.5→19.24 / EMaxHealth 705→730",
+          "changes": [
+            {
+              "path": "citadel_weapon_fencer_set.weapon.bulletDamage",
+              "from": 18.5,
+              "to": 19.24,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 705,
+              "to": 730,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_forge",
+          "note": "弾薬ダメージ 6.08→6.32 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_engineer_set.weapon.bulletDamage",
+              "from": 6.08,
+              "to": 6.32,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_frank",
+          "note": "弾薬ダメージ 12→12.48 / EMaxHealth 735→760",
+          "changes": [
+            {
+              "path": "citadel_weapon_frank_set2.weapon.bulletDamage",
+              "from": 12,
+              "to": 12.48,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 735,
+              "to": 760,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_ghost",
+          "note": "EMaxHealth 805→830",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 805,
+              "to": 830,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_gigawatt",
+          "note": "弾薬ダメージ 10.8→11.23 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_gigawatt_set.weapon.bulletDamage",
+              "from": 10.8,
+              "to": 11.23,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_haze",
+          "note": "EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_hornet",
+          "note": "EMaxHealth 690→715",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 690,
+              "to": 715,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_inferno",
+          "note": "弾薬ダメージ 5.5→5.72 / EMaxHealth 760→785",
+          "changes": [
+            {
+              "path": "citadel_weapon_inferno_set.weapon.bulletDamage",
+              "from": 5.5,
+              "to": 5.72,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 760,
+              "to": 785,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_kelvin",
+          "note": "MinEffectivenessPercent 25 を追加 / 最小スロウ を削除 / EMaxHealth 805→830 ほか",
+          "changes": [
+            {
+              "path": "ability_icebeam.properties.MinEffectivenessPercent",
+              "from": null,
+              "to": 25,
+              "good": true
+            },
+            {
+              "path": "ability_icebeam.properties.MinSlowPercent",
+              "from": 24,
+              "to": null,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 805,
+              "to": 830,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxMoveSpeed",
+              "from": 6.7,
+              "to": 6.5,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_krill",
+          "note": "弾薬ダメージ 2.82→2.93 / EMaxHealth 855→880",
+          "changes": [
+            {
+              "path": "citadel_weapon_digger_set.weapon.bulletDamage",
+              "from": 2.82,
+              "to": 2.93,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 855,
+              "to": 880,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_lash",
+          "note": "弾薬ダメージ 8.46→8.8 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_lash_set.weapon.bulletDamage",
+              "from": 8.46,
+              "to": 8.8,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_magician",
+          "note": "弾薬ダメージ 16.5→17.16 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_magician_set.weapon.bulletDamage",
+              "from": 16.5,
+              "to": 17.16,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_mirage",
+          "note": "弾薬ダメージ 14.8→15.39 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_mirage_set.weapon.bulletDamage",
+              "from": 14.8,
+              "to": 15.39,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_nano",
+          "note": "弾薬ダメージ 1.84→1.91 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_nano_set.weapon.bulletDamage",
+              "from": 1.84,
+              "to": 1.91,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_necro",
+          "note": "弾薬ダメージ 3.6→3.74 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_necro_set.weapon.bulletDamage",
+              "from": 3.6,
+              "to": 3.74,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_nurse",
+          "note": "弾薬ダメージ 14.442→15.02 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_nurse_set.weapon.bulletDamage",
+              "from": 14.442,
+              "to": 15.02,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_orion",
+          "note": "弾薬ダメージ 23.51→24.45 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_archer_set.weapon.bulletDamage",
+              "from": 23.51,
+              "to": 24.45,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_priest",
+          "note": "EMaxHealth 750→775",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 750,
+              "to": 775,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_punkgoat",
+          "note": "弾薬ダメージ 6.3→6.55 / EMaxHealth 750→775",
+          "changes": [
+            {
+              "path": "citadel_weapon_punkgoat_set.weapon.bulletDamage",
+              "from": 6.3,
+              "to": 6.55,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 750,
+              "to": 775,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_ratking",
+          "note": "EMaxHealth 735→760",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 735,
+              "to": 760,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_shiv",
+          "note": "弾薬ダメージ 4.8→4.99 / EMaxHealth 760→785",
+          "changes": [
+            {
+              "path": "citadel_weapon_shiv_set.weapon.bulletDamage",
+              "from": 4.8,
+              "to": 4.99,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 760,
+              "to": 785,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_synth",
+          "note": "弾薬ダメージ 4.28→4.45 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_synth_set.weapon.bulletDamage",
+              "from": 4.28,
+              "to": 4.45,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_tengu",
+          "note": "弾薬ダメージ 4.45→4.63 / EMaxHealth 690→715",
+          "changes": [
+            {
+              "path": "citadel_weapon_tengu_set.weapon.bulletDamage",
+              "from": 4.45,
+              "to": 4.63,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 690,
+              "to": 715,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_unicorn",
+          "note": "弾薬ダメージ 18→18.72 / EMaxHealth 630→655",
+          "changes": [
+            {
+              "path": "citadel_weapon_unicorn_set.weapon.bulletDamage",
+              "from": 18,
+              "to": 18.72,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 630,
+              "to": 655,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_vampirebat",
+          "note": "弾薬ダメージ 7.31→7.6 / EMaxHealth 605→630",
+          "changes": [
+            {
+              "path": "citadel_weapon_vampirebat_set.weapon.bulletDamage",
+              "from": 7.31,
+              "to": 7.6,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 605,
+              "to": 630,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_viper",
+          "note": "EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_viscous",
+          "note": "弾薬ダメージ 10.34→10.75 / EMaxHealth 715→740",
+          "changes": [
+            {
+              "path": "citadel_weapon_viscous_set.weapon.bulletDamage",
+              "from": 10.34,
+              "to": 10.75,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 715,
+              "to": 740,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "mixed",
+          "target": "hero",
+          "key": "hero_warden",
+          "note": "ヒーローライフスティール 90→70 / DPS 70→65 / 範囲 12→11 ほか",
+          "changes": [
+            {
+              "path": "ability_warden_riot_protocol.properties.HealthStealPctHero",
+              "from": 90,
+              "to": 70,
+              "good": false
+            },
+            {
+              "path": "ability_warden_riot_protocol.properties.PulseDPS",
+              "from": 70,
+              "to": 65,
+              "good": false
+            },
+            {
+              "path": "ability_warden_riot_protocol.properties.Radius",
+              "from": 12,
+              "to": 11,
+              "good": false
+            },
+            {
+              "path": "ability_warden_riot_protocol.upgrades.T2.HealthStealPctHero",
+              "from": null,
+              "to": 20,
+              "good": true
+            },
+            {
+              "path": "ability_warden_riot_protocol.upgrades.T2.PulseDPS",
+              "from": 50,
+              "to": 40,
+              "good": false
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 740,
+              "to": 765,
+              "good": true
+            },
+            {
+              "path": "stat.EStaminaRegenPerSecond",
+              "from": 0.222222,
+              "to": 0.190476,
+              "good": false
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_werewolf",
+          "note": "弾薬ダメージ 5.1→5.3 / EMaxHealth 760→785",
+          "changes": [
+            {
+              "path": "citadel_weapon_werewolf_rifle.weapon.bulletDamage",
+              "from": 5.1,
+              "to": 5.3,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 760,
+              "to": 785,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_wraith",
+          "note": "T3強化 カード生成効率 8 を追加 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_ability_card_toss.upgrades.T3.CardResourceGenPctScale",
+              "from": null,
+              "to": 8,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "buff",
+          "target": "hero",
+          "key": "hero_yamato",
+          "note": "弾薬ダメージ 5.31→5.52 / EMaxHealth 670→695",
+          "changes": [
+            {
+              "path": "citadel_weapon_yamato_set.weapon.bulletDamage",
+              "from": 5.31,
+              "to": 5.52,
+              "good": true
+            },
+            {
+              "path": "stat.EMaxHealth",
+              "from": 670,
+              "to": 695,
+              "good": true
+            }
+          ]
+        },
+        {
+          "kind": "neutral",
+          "target": "system",
+          "key": "economy",
+          "note": "破壊可能オブジェクトの再出現間隔（配置1） 3分→2.75分 / 破壊可能オブジェクトの再出現間隔（配置3） 3分→2.75分 / 破壊可能オブジェクトの再出現間隔（配置4） 3分→2.75分 ほか",
+          "changes": [
+            {
+              "path": "breakableSpawnTimes.1.respawnInterval",
+              "from": 180,
+              "to": 165,
+              "good": null
+            },
+            {
+              "path": "breakableSpawnTimes.3.respawnInterval",
+              "from": 180,
+              "to": 165,
+              "good": null
+            },
+            {
+              "path": "breakableSpawnTimes.4.respawnInterval",
+              "from": 180,
+              "to": 165,
+              "good": null
+            },
+            {
+              "path": "objectiveGoldNearPlayerSplitPct",
+              "from": 25,
+              "to": 40,
+              "good": null
+            }
+          ]
+        }
+      ],
+      "sourceTitle": "マイナーアップデート - 2026年11月29日",
+      "sourceUrl": "https://store.steampowered.com/news/app/1422450/view/680768104678033485"
+    },
+    {
       "date": "2026-11-27",
       "upstreamCommit": null,
       "title": "Minor Update - 11-27-2026",
