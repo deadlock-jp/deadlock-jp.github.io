@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6899",
-  "upstreamCommit": "6899",
-  "generatedAt": "2026-12-07T14:21:43.817Z",
+  "clientVersion": "6909",
+  "upstreamCommit": "6909",
+  "generatedAt": "2026-12-11T14:51:34.890Z",
   "language": "schinese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3976,
+    "citadel_heroes": 3979,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
     "citadel_main": 5342
@@ -17980,9 +17980,9 @@
       "hash": "c4a49ca036f2"
     },
     "drifter_shadow_mark_desc": {
-      "text": "放出一个印记，会使第一个击中的目标流失生命，造成{g:citadel_inline_attribute:'SpiritDPS'}。<br><br>敌人在流失生命时可以重新激活潜行印记，使自己立刻<span class=\"highlight\">出现在他们身后</span>。",
+      "text": "放出一个印记，会使第一个击中的目标流失生命，基于他们的<span class=\"highlight\">当前生命值</span>造成{g:citadel_inline_attribute:'SpiritDPS'}。<br><br>敌人在流失生命时可以重新激活潜行印记，使自己立刻<span class=\"highlight\">出现在他们身后</span>。",
       "group": "citadel_heroes",
-      "hash": "ebdbe5071814"
+      "hash": "0d6313dfb7f0"
     },
     "drifter_shadow_mark_t1_desc": {
       "text": "<span class=\"highlight\">{s:BulletResistReduction}%</span>子弹抗性",
@@ -17995,9 +17995,24 @@
       "hash": "7d1c5a8b5b0b"
     },
     "drifter_shadow_mark_t3_desc": {
-      "text": "<span class=\"highlight\">+{s:DotHealthPercent}%生命流失</span><br><span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%受疗量</span>",
+      "text": "<span class=\"highlight\">{s:DrifterShadowMark_CurrentHealthBleed}%生命流失</span><br><span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%受疗量</span>",
       "group": "citadel_heroes",
-      "hash": "d7721ffd474b"
+      "hash": "807f671174ca"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_label": {
+      "text": "每秒当前生命值",
+      "group": "citadel_heroes",
+      "hash": "93ac23db4dd4"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postvalue_label": {
+      "text": "每秒当前生命值",
+      "group": "citadel_heroes",
+      "hash": "93ac23db4dd4"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postfix": {
+      "text": "%",
+      "group": "citadel_heroes",
+      "hash": "4345cb1fa278"
     },
     "drifter_shadow_mark_teleport": {
       "text": "伏击",
@@ -38500,9 +38515,14 @@
       "hash": "e26f1a48df3a"
     },
     "Citadel_Hud_OpenCorruptedShop": {
-      "text": "按下{g:citadel_binding:'OpenHeroSheet'}可以异化物品",
+      "text": "按下{g:citadel_binding:'OpenHeroSheet'}可以查看经纪商的特惠",
       "group": "citadel_main",
-      "hash": "5f7cdc1ef0ad"
+      "hash": "579c6fc4e5ca"
+    },
+    "Citadel_Hud_ChristmasBrokerReturningSoon": {
+      "text": "经纪商即将在假期回归",
+      "group": "citadel_main",
+      "hash": "79e204f086bd"
     },
     "Citadel_Hud_LoadingDeathReplay": {
       "text": "正在载入击倒回放",
@@ -40525,9 +40545,9 @@
       "hash": "806b53048f05"
     },
     "Citadel_Shop_CorruptItem_Button": {
-      "text": "异化一件物品",
+      "text": "经纪商特惠",
       "group": "citadel_main",
-      "hash": "c12e3b2875c1"
+      "hash": "dee2b31dd4af"
     },
     "Citadel_Shop_PickCorruptItem_Title": {
       "text": "异化一件物品",
@@ -40558,6 +40578,11 @@
       "text": "跳过",
       "group": "citadel_main",
       "hash": "31a98593f16d"
+    },
+    "Citadel_Shop_ItemChoice_DecideLater": {
+      "text": "稍后决定",
+      "group": "citadel_main",
+      "hash": "8df5b10bc697"
     },
     "Citadel_ItemDraft_Bonus": {
       "text": "额外！",
@@ -41028,11 +41053,6 @@
       "text": "作弊功能已启用",
       "group": "citadel_main",
       "hash": "59653f2af549"
-    },
-    "Citadel_PrivateLobby_CorruptedItemShopSpawnTime": {
-      "text": "经纪商到达时间 - {d:minutes}分钟",
-      "group": "citadel_main",
-      "hash": "f412ee598d6b"
     },
     "Citadel_PrivateLobby_SwapTeams": {
       "text": "交换队伍",
@@ -42383,41 +42403,6 @@
       "text": "前往裂隙夺取力量",
       "group": "citadel_main",
       "hash": "5aea6eba81b5"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
-      "text": "我方的落后加成",
-      "group": "citadel_main",
-      "hash": "0f27136d4e33"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
-      "text": "敌方的落后加成",
-      "group": "citadel_main",
-      "hash": "92a74ff272e2"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
-      "text": "落后方的加成",
-      "group": "citadel_main",
-      "hash": "2f51f2ed10ae"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn": {
-      "text": "经纪商已开张营业……",
-      "group": "citadel_main",
-      "hash": "a0c59ef39312"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn_Desc": {
-      "text": "增强物品的威力……如果你有胆量",
-      "group": "citadel_main",
-      "hash": "f55e7b1e7552"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock": {
-      "text": "经纪商已补货……",
-      "group": "citadel_main",
-      "hash": "7c08ee12a419"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock_Desc": {
-      "text": "可以再异化一件物品",
-      "group": "citadel_main",
-      "hash": "686ecd846255"
     },
     "Citadel_HUD_DamageSummary_Title": {
       "text": "<b>受到</b>伤害",
@@ -44280,9 +44265,9 @@
       "hash": "2db5a2468cba"
     },
     "Citadel_HideoutBallJuggle_Land": {
-      "text": "{s:value}倍 :)",
+      "text": "{s:value}倍",
       "group": "citadel_main",
-      "hash": "c77423e6d519"
+      "hash": "2db5a2468cba"
     },
     "Citadel_Dashboard_ShowHeroLabHeroes": {
       "text": "显示实验英雄",
@@ -50409,6 +50394,11 @@
       "group": "citadel_main",
       "hash": "52655721f625"
     },
+    "citadel_hotkeys_tooltip_shop_browse_builds": {
+      "text": "打开当前英雄的出装浏览器",
+      "group": "citadel_main",
+      "hash": "a5b9a86589d8"
+    },
     "citadel_hotkeys_tooltip_shop_tab_build": {
       "text": "切换到商店的出装页面。",
       "group": "citadel_main",
@@ -53364,15 +53354,30 @@
       "group": "citadel_main",
       "hash": "4f4beddec732"
     },
-    "citadel_settings_area_lights": {
-      "text": "区域光",
+    "citadel_settings_shader_quality": {
+      "text": "着色器细节",
       "group": "citadel_main",
-      "hash": "5eb53f930e55"
+      "hash": "741122a51596"
     },
-    "citadel_settings_area_lights_desc": {
-      "text": "允许正确渲染大型或形状不规则的光源，例如光束效果。低端系统的性能消耗可能会更高。<br><br>性能消耗：小/稳定",
+    "citadel_settings_shader_quality_desc": {
+      "text": "着色器细节控制游戏中应用于表面的光照和着色效果的精细程度。设置越高，画面质量越好，但可能会降低图形性能。",
       "group": "citadel_main",
-      "hash": "c8e500a74e26"
+      "hash": "5c48d869e63b"
+    },
+    "citadel_settings_shader_quality_low": {
+      "text": "低",
+      "group": "citadel_main",
+      "hash": "b9ee259b7f6c"
+    },
+    "citadel_settings_shader_quality_med": {
+      "text": "中",
+      "group": "citadel_main",
+      "hash": "0869071c92c0"
+    },
+    "citadel_settings_shader_quality_high": {
+      "text": "高",
+      "group": "citadel_main",
+      "hash": "b096b3f5acd6"
     },
     "citadel_settings_depth_of_field": {
       "text": "景深",
@@ -62309,6 +62314,11 @@
       "group": "citadel_main",
       "hash": "b02d3d819afb"
     },
+    "Citadel_Hideout_Fireplace_Viewing": {
+      "text": "按下{g:citadel_binding:'Interact'}享受温暖的炉火",
+      "group": "citadel_main",
+      "hash": "37a0b7c3f39a"
+    },
     "Citadel_Hideout_ToggleFastCooldowns": {
       "text": "{g:citadel_binding:'AbilityMelee'}近战攻击来切换加快冷却和耐力恢复",
       "group": "citadel_main",
@@ -62418,6 +62428,11 @@
       "text": "购买/出售搜索结果",
       "group": "citadel_main",
       "hash": "9d83f830305c"
+    },
+    "citadel_keybind_shop_browse_builds": {
+      "text": "浏览出装",
+      "group": "citadel_main",
+      "hash": "156f58081b58"
     },
     "citadel_keybind_shop_tab_build": {
       "text": "出装页面",

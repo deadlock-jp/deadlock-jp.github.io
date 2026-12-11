@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "upstreamCommit": "6899",
-  "generatedAt": "2026-12-07T14:21:43.365Z",
+  "upstreamCommit": "6909",
+  "generatedAt": "2026-12-11T14:51:34.420Z",
   "objects": {
     "weapon_base": {
       "id": "weapon_base",
@@ -1431,9 +1431,14 @@
         "minPlayerBallTouchForce": 80,
         "playerLightMeleeChipAngle": 60,
         "fl_MaxExtraGravityScale": 0.9,
-        "minJugglesBeforeDisplay": 2
+        "explosionDamageFromJuggles": 10,
+        "explosionFullDamageRadiusFrac": 0.15,
+        "explosionEdgeDamageFrac": 0.2,
+        "jugglesRequiredToBeginJuggleRun": 3
       },
-      "flags": {},
+      "flags": {
+        "juggleMinigame": true
+      },
       "nameToken": null,
       "icon": null,
       "neutralType": null
@@ -1447,18 +1452,24 @@
         "ballTouchRadius": 40,
         "forceMult": 6,
         "forceMultPlayer": 4,
-        "forceMultBullet": 12,
+        "forceMultBullet": 2,
         "damagePositionOffset": 32,
         "inheritPlayerSpeedMultiplier": 0.25,
-        "minPlayerLightMeleeForce": 600,
+        "minPlayerLightMeleeForce": 800,
         "minPlayerHeavyMeleeForce": 2400,
-        "minPlayerBallTouchForce": 80,
-        "playerLightMeleeChipAngle": 60,
+        "minPlayerBallTouchForce": 40,
+        "playerLightMeleeChipAngle": 65,
         "fl_MaxExtraGravityScale": 0.9,
-        "minJugglesBeforeDisplay": 2,
-        "vPhysicsForceMul": 650
+        "explosionDamageFromJuggles": 10,
+        "explosionFullDamageRadiusFrac": 0.15,
+        "explosionEdgeDamageFrac": 0.2,
+        "jugglesRequiredToBeginJuggleRun": 3,
+        "vPhysicsForceMul": 650,
+        "lateralDamping": 0.5
       },
-      "flags": {},
+      "flags": {
+        "juggleMinigame": false
+      },
       "nameToken": null,
       "icon": null,
       "neutralType": null

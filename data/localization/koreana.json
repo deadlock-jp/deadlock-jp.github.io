@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6899",
-  "upstreamCommit": "6899",
-  "generatedAt": "2026-12-07T14:21:43.785Z",
+  "clientVersion": "6909",
+  "upstreamCommit": "6909",
+  "generatedAt": "2026-12-11T14:51:34.855Z",
   "language": "koreana",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3977,
+    "citadel_heroes": 3980,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5343
+    "citadel_main": 5342
   },
   "tokens": {
     "hero_vampire:n": {
@@ -17985,9 +17985,9 @@
       "hash": "318a513360b8"
     },
     "drifter_shadow_mark_desc": {
-      "text": "표식을 날려 첫 번째로 적중한 대상에게 출혈을 일으켜 {g:citadel_inline_attribute:'SpiritDPS'}를 입힙니다. <br><br>적군이 출혈 상태일 때 추격자의 표식을 다시 발동하면, 즉시 <span class=\"highlight\">대상의 뒤에서 습격</span>합니다.",
+      "text": "표식을 날려 첫 번째로 적중한 대상에게 출혈을 일으키고 <span class=\"highlight\">현재 체력</span>에 비례한 {g:citadel_inline_attribute:'SpiritDPS'}를 입힙니다. <br><br>적군이 출혈 상태일 때 추격자의 표식을 다시 발동하면, 즉시 <span class=\"highlight\">대상의 뒤에서 습격</span>합니다.",
       "group": "citadel_heroes",
-      "hash": "8a902b10459b"
+      "hash": "a80a35bb9343"
     },
     "drifter_shadow_mark_t1_desc": {
       "text": "총탄 저항 <span class=\"highlight\">{s:BulletResistReduction}%</span>",
@@ -18000,9 +18000,24 @@
       "hash": "5ce9dd15ec3a"
     },
     "drifter_shadow_mark_t3_desc": {
-      "text": "출혈 <span class=\"highlight\">+{s:DotHealthPercent}%</span> 증가 및 받는 치유량 <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}%</span>",
+      "text": "<span class=\"highlight\">출혈 +{s:DrifterShadowMark_CurrentHealthBleed}%</span> 및 <span class=\"highlight\">받는 치유량 {s:HealAmpReceivePenaltyPercent}%</span>",
       "group": "citadel_heroes",
-      "hash": "f0ea46fd727d"
+      "hash": "aaf26a3340e1"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_label": {
+      "text": "초당 현재 체력",
+      "group": "citadel_heroes",
+      "hash": "3960692ad5d2"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postvalue_label": {
+      "text": "초당 현재 체력",
+      "group": "citadel_heroes",
+      "hash": "3960692ad5d2"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postfix": {
+      "text": "%",
+      "group": "citadel_heroes",
+      "hash": "4345cb1fa278"
     },
     "drifter_shadow_mark_teleport": {
       "text": "습격",
@@ -38505,9 +38520,14 @@
       "hash": "91a5376da21f"
     },
     "Citadel_Hud_OpenCorruptedShop": {
-      "text": "{g:citadel_binding:'OpenHeroSheet'} 키를 눌러 아이템 타락",
+      "text": "{g:citadel_binding:'OpenHeroSheet'}: 브로커의 제안 보기",
       "group": "citadel_main",
-      "hash": "588b8dcd4d15"
+      "hash": "8a0fe246189f"
+    },
+    "Citadel_Hud_ChristmasBrokerReturningSoon": {
+      "text": "연말연시를 맞아 곧 브로커가 돌아옵니다",
+      "group": "citadel_main",
+      "hash": "3c1ba00207fb"
     },
     "Citadel_Hud_LoadingDeathReplay": {
       "text": "사망 리플레이 불러오는 중",
@@ -40530,9 +40550,9 @@
       "hash": "0550b9e4db25"
     },
     "Citadel_Shop_CorruptItem_Button": {
-      "text": "아이템 타락",
+      "text": "브로커의 제안",
       "group": "citadel_main",
-      "hash": "6e1cba054d74"
+      "hash": "b7f8c3bfa05e"
     },
     "Citadel_Shop_PickCorruptItem_Title": {
       "text": "아이템 타락",
@@ -40540,9 +40560,9 @@
       "hash": "6e1cba054d74"
     },
     "Citadel_Shop_PickCorruptItem_Desc": {
-      "text": "보유 중인 상위 등급 아이템 하나를 선택해 타락시키세요. 타락한 아이템은 강력하지만 주의해야 할 점이 있습니다. 모든 아이템에 <span class=\"negative_label\">무작위로 결정되는 단점</span>도 붙기 때문입니다. 매 게임마다 브로커가 각 능력치의 수치를 결정합니다.",
+      "text": "보유 중인 상위 등급 아이템 하나를 선택해 타락시키세요. 타락한 아이템은 강력하지만 주의해야 할 점이 있습니다. 모든 아이템에 <span class=\"negative_label\">무작위로 결정되는 불리한 효과</span>도 붙기 때문입니다. 매 게임마다 브로커가 각 능력치의 수치를 결정합니다.",
       "group": "citadel_main",
-      "hash": "d1c80647b062"
+      "hash": "9052ca7319af"
     },
     "Citadel_Shop_PickCorruptItem_None": {
       "text": "보유 중인 아이템 중 타락시킬 수 있는 아이템이 없습니다.",
@@ -40563,6 +40583,11 @@
       "text": "건너뛰기",
       "group": "citadel_main",
       "hash": "88130ab9ba71"
+    },
+    "Citadel_Shop_ItemChoice_DecideLater": {
+      "text": "나중에 결정",
+      "group": "citadel_main",
+      "hash": "f5627c128f55"
     },
     "Citadel_ItemDraft_Bonus": {
       "text": "보너스!",
@@ -41033,11 +41058,6 @@
       "text": "치트 - 허용",
       "group": "citadel_main",
       "hash": "bcec68b5fab7"
-    },
-    "Citadel_PrivateLobby_CorruptedItemShopSpawnTime": {
-      "text": "브로커 도착 시간 - {d:minutes}분",
-      "group": "citadel_main",
-      "hash": "dc31c4b197a9"
     },
     "Citadel_PrivateLobby_SwapTeams": {
       "text": "팀 교체",
@@ -42388,41 +42408,6 @@
       "text": "균열로 이동해 힘을 손에 넣으세요",
       "group": "citadel_main",
       "hash": "6b3145e11199"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
-      "text": "아군 열세 보너스",
-      "group": "citadel_main",
-      "hash": "7b48d71ca1ff"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
-      "text": "적군 열세 보너스",
-      "group": "citadel_main",
-      "hash": "527900e2cfa7"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
-      "text": "열세 팀 보너스",
-      "group": "citadel_main",
-      "hash": "16139b4fde09"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn": {
-      "text": "브로커가 상점을 열었습니다...",
-      "group": "citadel_main",
-      "hash": "2c380db5ee89"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn_Desc": {
-      "text": "아이템을 더 강하게 만드세요... 감당할 수 있다면 말이죠",
-      "group": "citadel_main",
-      "hash": "42a7bfd816f5"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock": {
-      "text": "브로커가 재고를 다시 채웠습니다...",
-      "group": "citadel_main",
-      "hash": "739f24cd5557"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock_Desc": {
-      "text": "아이템 하나를 추가로 타락시킬 수 있습니다",
-      "group": "citadel_main",
-      "hash": "2e46fbe43869"
     },
     "Citadel_HUD_DamageSummary_Title": {
       "text": "<i>입은</i> 피해",
@@ -44283,11 +44268,6 @@
       "text": "{s:value}회",
       "group": "citadel_main",
       "hash": "0d53306f5594"
-    },
-    "Citadel_HideoutBallJuggle_Land": {
-      "text": "{s:value}회 성공 :)",
-      "group": "citadel_main",
-      "hash": "4efeae47aea4"
     },
     "Citadel_Dashboard_ShowHeroLabHeroes": {
       "text": "실험 영웅 표시",
@@ -50414,6 +50394,11 @@
       "group": "citadel_main",
       "hash": "ce8735d9eaa4"
     },
+    "citadel_hotkeys_tooltip_shop_browse_builds": {
+      "text": "현재 영웅의 빌드 브라우저를 엽니다.",
+      "group": "citadel_main",
+      "hash": "a9883f883d13"
+    },
     "citadel_hotkeys_tooltip_shop_tab_build": {
       "text": "상점의 빌드 탭으로 전환합니다.",
       "group": "citadel_main",
@@ -53369,15 +53354,30 @@
       "group": "citadel_main",
       "hash": "f97c96805e8d"
     },
-    "citadel_settings_area_lights": {
-      "text": "영역 조명",
+    "citadel_settings_shader_quality": {
+      "text": "셰이더 품질",
       "group": "citadel_main",
-      "hash": "b7bd2d256ed3"
+      "hash": "44b875b78f59"
     },
-    "citadel_settings_area_lights_desc": {
-      "text": "광선 효과와 같이 크거나 불규칙한 형상의 광원을 올바르게 렌더링합니다. 저사양 시스템에서는 성능의 소모량이 더 많을 수 있습니다.<br><br>성능 소모량: 낮음 및 고정적",
+    "citadel_settings_shader_quality_desc": {
+      "text": "셰이더 품질은 게임 내 표면의 조명 및 음영 효과를 얼마나 정교하게 표현할지 결정합니다. 높게 설정하면 시각적 품질이 향상되지만 그래픽 성능이 저하될 수 있습니다.",
       "group": "citadel_main",
-      "hash": "6e9101915758"
+      "hash": "c9f2ab2acd95"
+    },
+    "citadel_settings_shader_quality_low": {
+      "text": "낮음",
+      "group": "citadel_main",
+      "hash": "437ac8ceeb09"
+    },
+    "citadel_settings_shader_quality_med": {
+      "text": "보통",
+      "group": "citadel_main",
+      "hash": "2179da2cffa2"
+    },
+    "citadel_settings_shader_quality_high": {
+      "text": "높음",
+      "group": "citadel_main",
+      "hash": "962636f483b3"
     },
     "citadel_settings_depth_of_field": {
       "text": "피사계 심도",
@@ -62319,6 +62319,11 @@
       "group": "citadel_main",
       "hash": "9b46e202ddb8"
     },
+    "Citadel_Hideout_Fireplace_Viewing": {
+      "text": "아늑한 벽난로 불을 감상하려면 {g:citadel_binding:'Interact'} 키를 누르세요",
+      "group": "citadel_main",
+      "hash": "dfb6258ed9ef"
+    },
     "Citadel_Hideout_ToggleFastCooldowns": {
       "text": "{g:citadel_binding:'AbilityMelee'}: 근거리 공격으로 '빠른 쿨다운과 스태미나' 전환 ",
       "group": "citadel_main",
@@ -62428,6 +62433,11 @@
       "text": "검색 결과 구매/판매",
       "group": "citadel_main",
       "hash": "0d2b792477a2"
+    },
+    "citadel_keybind_shop_browse_builds": {
+      "text": "빌드 검색",
+      "group": "citadel_main",
+      "hash": "1426c79f2e4d"
     },
     "citadel_keybind_shop_tab_build": {
       "text": "빌드 탭",

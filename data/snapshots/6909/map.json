@@ -2577,7 +2577,7 @@
       "group": 0,
       "hid": "1380425:40",
       "underground": false,
-      "x": 5564,
+      "x": 5968,
       "y": 1921,
       "z": 257
     },
@@ -4438,6 +4438,78 @@
     {
       "kind": "crate",
       "group": 3,
+      "hid": "1380426:101",
+      "underground": false,
+      "x": -3827,
+      "y": 2437,
+      "z": 791
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:102",
+      "underground": false,
+      "x": -3718,
+      "y": 2476,
+      "z": 794
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:98",
+      "underground": false,
+      "x": -3918,
+      "y": 2478,
+      "z": 795
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:97",
+      "underground": false,
+      "x": -3941,
+      "y": 2572,
+      "z": 791
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:103",
+      "underground": false,
+      "x": -3704,
+      "y": 2572,
+      "z": 791
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:99",
+      "underground": false,
+      "x": -3920,
+      "y": 2664,
+      "z": 795
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:104",
+      "underground": false,
+      "x": -3712,
+      "y": 2664,
+      "z": 793
+    },
+    {
+      "kind": "crate",
+      "group": 3,
+      "hid": "1380426:100",
+      "underground": false,
+      "x": -3822,
+      "y": 2685,
+      "z": 791
+    },
+    {
+      "kind": "crate",
+      "group": 3,
       "hid": "1380426:13",
       "underground": false,
       "x": -3344,
@@ -4798,6 +4870,15 @@
     {
       "kind": "statue",
       "group": 0,
+      "hid": "1380424:97",
+      "underground": false,
+      "x": -5140,
+      "y": -2304,
+      "z": 256
+    },
+    {
+      "kind": "statue",
+      "group": 0,
       "hid": "1380419:8",
       "underground": false,
       "x": 3072,
@@ -4811,15 +4892,6 @@
       "underground": false,
       "x": -8784,
       "y": -2256,
-      "z": 256
-    },
-    {
-      "kind": "statue",
-      "group": 0,
-      "hid": "1380424:97",
-      "underground": false,
-      "x": -5584,
-      "y": -2240,
       "z": 256
     },
     {
@@ -6123,8 +6195,8 @@
       "group": 0,
       "hid": "1380424:140",
       "underground": false,
-      "x": -5504,
-      "y": -2320,
+      "x": -5212,
+      "y": -2292,
       "z": 256
     },
     {
@@ -6821,6 +6893,24 @@
       "x": 1056,
       "y": -3108,
       "z": 464
+    },
+    {
+      "kind": "broker",
+      "lane": null,
+      "team": null,
+      "underground": false,
+      "x": -5408,
+      "y": -2272,
+      "z": 384
+    },
+    {
+      "kind": "broker",
+      "lane": null,
+      "team": null,
+      "underground": false,
+      "x": 5440,
+      "y": 1896,
+      "z": 336
     },
     {
       "kind": "broker",

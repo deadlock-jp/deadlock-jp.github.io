@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6899",
-  "upstreamCommit": "6899",
-  "generatedAt": "2026-12-07T14:21:43.744Z",
+  "clientVersion": "6909",
+  "upstreamCommit": "6909",
+  "generatedAt": "2026-12-11T14:51:34.811Z",
   "language": "English",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 622,
-    "citadel_heroes": 3987,
+    "citadel_heroes": 3990,
     "citadel_attributes": 2023,
     "citadel_gc": 221,
-    "citadel_main": 5365
+    "citadel_main": 5363
   },
   "tokens": {
     "hero_vampire:n": {
@@ -18035,9 +18035,9 @@
       "hash": "322ca9cec2e8"
     },
     "drifter_shadow_mark_desc": {
-      "text": "Send out a mark that bleeds the first target it hits, dealing {g:citadel_inline_attribute:'SpiritDPS'}.<br><br>While the enemy is bleeding you can re-activate Stalker's Mark to instantly <span class=\"highlight\">appear behind their back.</span>",
+      "text": "Send out a mark that bleeds the first target it hits, dealing {g:citadel_inline_attribute:'SpiritDPS'} based on their <span class=\"highlight\">current health</span>.<br><br>While the enemy is bleeding you can re-activate Stalker's Mark to instantly <span class=\"highlight\">appear behind their back.</span>",
       "group": "citadel_heroes",
-      "hash": "45757138e18d"
+      "hash": "bdeeefa662dd"
     },
     "drifter_shadow_mark_t1_desc": {
       "text": "<span class=\"highlight\">{s:BulletResistReduction}%</span> Bullet Resist",
@@ -18050,9 +18050,24 @@
       "hash": "e03c4d2c0ca7"
     },
     "drifter_shadow_mark_t3_desc": {
-      "text": "<span class=\"highlight\">+{s:DotHealthPercent}% Bleed</span> and <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Incoming Healing</span>",
+      "text": "<span class=\"highlight\">+{s:DrifterShadowMark_CurrentHealthBleed}% Bleed</span> and <span class=\"highlight\">{s:HealAmpReceivePenaltyPercent}% Incoming Healing</span>",
       "group": "citadel_heroes",
-      "hash": "f7ec4314fb5d"
+      "hash": "95e293ea1c9e"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_label": {
+      "text": "Current Health per second",
+      "group": "citadel_heroes",
+      "hash": "7ad8b525b5d9"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postvalue_label": {
+      "text": "Current Health per second",
+      "group": "citadel_heroes",
+      "hash": "7ad8b525b5d9"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postfix": {
+      "text": "%",
+      "group": "citadel_heroes",
+      "hash": "4345cb1fa278"
     },
     "drifter_shadow_mark_teleport": {
       "text": "Ambush",
@@ -38740,9 +38755,14 @@
       "hash": "c78f6b143b1f"
     },
     "Citadel_Hud_OpenCorruptedShop": {
-      "text": "Press {g:citadel_binding:'OpenHeroSheet'} to Corrupt Items",
+      "text": "Press {g:citadel_binding:'OpenHeroSheet'} to See the Broker's Offer",
       "group": "citadel_main",
-      "hash": "c0ed5d453cd5"
+      "hash": "c15c35d8e882"
+    },
+    "Citadel_Hud_ChristmasBrokerReturningSoon": {
+      "text": "The Broker is returning for the holidays soon",
+      "group": "citadel_main",
+      "hash": "838d9789a5f4"
     },
     "Citadel_Hud_LoadingDeathReplay": {
       "text": "Loading death replay",
@@ -40765,9 +40785,9 @@
       "hash": "e079d63a77b9"
     },
     "Citadel_Shop_CorruptItem_Button": {
-      "text": "Corrupt an Item",
+      "text": "Broker's Offer",
       "group": "citadel_main",
-      "hash": "dd3e94a57f1d"
+      "hash": "4c29d9c41633"
     },
     "Citadel_Shop_PickCorruptItem_Title": {
       "text": "Corrupt an Item",
@@ -40798,6 +40818,11 @@
       "text": "Skip",
       "group": "citadel_main",
       "hash": "3da474537ac3"
+    },
+    "Citadel_Shop_ItemChoice_DecideLater": {
+      "text": "Decide Later",
+      "group": "citadel_main",
+      "hash": "1fbebc2d2a2b"
     },
     "Citadel_ItemDraft_Bonus": {
       "text": "Bonus!",
@@ -41268,11 +41293,6 @@
       "text": "Cheats Enabled",
       "group": "citadel_main",
       "hash": "6ccb5fb45032"
-    },
-    "Citadel_PrivateLobby_CorruptedItemShopSpawnTime": {
-      "text": "Broker Arrival Time - {d:minutes}m",
-      "group": "citadel_main",
-      "hash": "fadb3add8d40"
     },
     "Citadel_PrivateLobby_SwapTeams": {
       "text": "Swap Teams",
@@ -42633,41 +42653,6 @@
       "text": "Go to the Rift to claim its power",
       "group": "citadel_main",
       "hash": "06a3abce3f59"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Friendly": {
-      "text": "Your Trailing Bonus",
-      "group": "citadel_main",
-      "hash": "75cb90bd1dab"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Enemy": {
-      "text": "Enemy Trailing Bonus",
-      "group": "citadel_main",
-      "hash": "bdbe04b4ebbc"
-    },
-    "Citadel_HUD_Koth_TrailingBonus_Spectator": {
-      "text": "Trailing Team Bonus",
-      "group": "citadel_main",
-      "hash": "f208993c1e4a"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn": {
-      "text": "The Broker has opened shop...",
-      "group": "citadel_main",
-      "hash": "3f87924211b7"
-    },
-    "Citadel_HUD_CorruptedItemShopSpawn_Desc": {
-      "text": "Increase the power of your items... if you dare",
-      "group": "citadel_main",
-      "hash": "203cd761ef82"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock": {
-      "text": "The Broker Has Restocked...",
-      "group": "citadel_main",
-      "hash": "17d2585cd742"
-    },
-    "Citadel_HUD_CorruptedItemShopRestock_Desc": {
-      "text": "You may corrupt another item",
-      "group": "citadel_main",
-      "hash": "523d8001f07c"
     },
     "Citadel_HUD_DamageSummary_Title": {
       "text": "Damage <i>Taken</i>",
@@ -44530,9 +44515,9 @@
       "hash": "840e3aef7f97"
     },
     "Citadel_HideoutBallJuggle_Land": {
-      "text": "{s:value}x :)",
+      "text": "{s:value}x",
       "group": "citadel_main",
-      "hash": "35c40c7209d9"
+      "hash": "840e3aef7f97"
     },
     "Citadel_Dashboard_ShowHeroLabHeroes": {
       "text": "Show Experimental Heroes",
@@ -53654,15 +53639,30 @@
       "group": "citadel_main",
       "hash": "fa0263845280"
     },
-    "citadel_settings_area_lights": {
-      "text": "Area lights",
+    "citadel_settings_shader_quality": {
+      "text": "Shader detail",
       "group": "citadel_main",
-      "hash": "8ea4f943fc6d"
+      "hash": "4730e0c920e6"
     },
-    "citadel_settings_area_lights_desc": {
-      "text": "Allows large or irregularly shaped light sources, such as beam effects, to be rendered correctly. Performance cost could be higher on low-end systems.<br><br>Performance cost: small/consistent",
+    "citadel_settings_shader_quality_desc": {
+      "text": "Shader detail controls the sophistication of the lighting and shading effects applied to surfaces in the game. Higher settings increase visual quality but can degrade graphics performance.",
       "group": "citadel_main",
-      "hash": "a3166647a825"
+      "hash": "92d1c2ce3971"
+    },
+    "citadel_settings_shader_quality_low": {
+      "text": "Low",
+      "group": "citadel_main",
+      "hash": "a124947cbd2d"
+    },
+    "citadel_settings_shader_quality_med": {
+      "text": "Med",
+      "group": "citadel_main",
+      "hash": "97a3b8d4d39e"
+    },
+    "citadel_settings_shader_quality_high": {
+      "text": "High",
+      "group": "citadel_main",
+      "hash": "b1a5954a483f"
     },
     "citadel_settings_depth_of_field": {
       "text": "Depth of field",
@@ -62653,6 +62653,11 @@
       "text": "Press {g:citadel_binding:'Interact'} to leave Deadlock",
       "group": "citadel_main",
       "hash": "e4793a3657fb"
+    },
+    "Citadel_Hideout_Fireplace_Viewing": {
+      "text": "Press {g:citadel_binding:'Interact'} to enjoy the cozy fire",
+      "group": "citadel_main",
+      "hash": "60a215635232"
     },
     "Citadel_Hideout_ToggleFastCooldowns": {
       "text": "{g:citadel_binding:'AbilityMelee'} Melee to toggle fast cooldowns and stamina",
