@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "sourceVersion": "6909",
-  "generatedAt": "2026-12-11T14:51:34.463Z",
+  "sourceVersion": "6913",
+  "generatedAt": "2026-12-12T13:36:23.776Z",
   "values": {
     "citadel_autobuy_refund_time": 12,
     "citadel_comeback_redirect_fraction": 0.8,

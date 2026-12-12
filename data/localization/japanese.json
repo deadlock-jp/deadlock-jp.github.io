@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6909",
-  "upstreamCommit": "6909",
-  "generatedAt": "2026-12-11T14:51:34.777Z",
+  "clientVersion": "6913",
+  "upstreamCommit": "6913",
+  "generatedAt": "2026-12-12T13:36:24.115Z",
   "language": "japanese",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
     "citadel_gc_mod_names": 236,
     "citadel_mods": 618,
-    "citadel_heroes": 3975,
+    "citadel_heroes": 3980,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5331
+    "citadel_main": 5342
   },
   "tokens": {
     "hero_vampire:n": {
@@ -17984,6 +17984,11 @@
       "group": "citadel_heroes",
       "hash": "d69a2e0d8028"
     },
+    "drifter_shadow_mark_desc": {
+      "text": "最初に命中した対象を出血させ、対象の<span class=\"highlight\">現在HP</span>に応じた{g:citadel_inline_attribute:'SpiritDPS'}を与えるマークを放つ<br><br>敵が出血している間に追跡者の刻印を再発動すると、<span class=\"highlight\">その敵の背後に瞬間移動できる</span>",
+      "group": "citadel_heroes",
+      "hash": "7d44cc3ef0c6"
+    },
     "drifter_shadow_mark_t1_desc": {
       "text": "弾薬耐性 <span class=\"highlight\">{s:BulletResistReduction}%</span>",
       "group": "citadel_heroes",
@@ -17993,6 +17998,26 @@
       "text": "クールダウン <span class=\"highlight\">{s:AbilityCooldown}秒</span>、継続時間 <span class=\"highlight\">+{s:AbilityDuration}秒</span>",
       "group": "citadel_heroes",
       "hash": "c16f92ab3941"
+    },
+    "drifter_shadow_mark_t3_desc": {
+      "text": "<span class=\"highlight\">出血ダメージ +{s:DrifterShadowMark_CurrentHealthBleed}%</span>、<span class=\"highlight\">被回復量 {s:HealAmpReceivePenaltyPercent}%</span>",
+      "group": "citadel_heroes",
+      "hash": "cbdf33eafcca"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_label": {
+      "text": "現在HP／秒",
+      "group": "citadel_heroes",
+      "hash": "4250e4a07f42"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postvalue_label": {
+      "text": "現在HP／秒",
+      "group": "citadel_heroes",
+      "hash": "4250e4a07f42"
+    },
+    "DrifterShadowMark_CurrentHealthBleed_postfix": {
+      "text": "%",
+      "group": "citadel_heroes",
+      "hash": "4345cb1fa278"
     },
     "drifter_shadow_mark_teleport": {
       "text": "奇襲",
@@ -38494,6 +38519,16 @@
       "group": "citadel_main",
       "hash": "89e39b9e82ed"
     },
+    "Citadel_Hud_OpenCorruptedShop": {
+      "text": "{g:citadel_binding:'OpenHeroSheet'}でブローカーのラインナップを表示",
+      "group": "citadel_main",
+      "hash": "a4a48e16005a"
+    },
+    "Citadel_Hud_ChristmasBrokerReturningSoon": {
+      "text": "まもなくホリデーシーズンに向けてブローカーが帰ってきます",
+      "group": "citadel_main",
+      "hash": "7f6b293f5957"
+    },
     "Citadel_Hud_LoadingDeathReplay": {
       "text": "デスリプレイを読み込み中",
       "group": "citadel_main",
@@ -40514,6 +40549,11 @@
       "group": "citadel_main",
       "hash": "e079d63a77b9"
     },
+    "Citadel_Shop_CorruptItem_Button": {
+      "text": "ブローカーのラインナップ",
+      "group": "citadel_main",
+      "hash": "ba12878bdbad"
+    },
     "Citadel_Shop_PickCorruptItem_Title": {
       "text": "アイテムのコラプト化",
       "group": "citadel_main",
@@ -40543,6 +40583,11 @@
       "text": "スキップ",
       "group": "citadel_main",
       "hash": "a91a8a6ac7ce"
+    },
+    "Citadel_Shop_ItemChoice_DecideLater": {
+      "text": "後で選ぶ",
+      "group": "citadel_main",
+      "hash": "219ae1ea04a0"
     },
     "Citadel_ItemDraft_Bonus": {
       "text": "ボーナス！",
@@ -44220,6 +44265,11 @@
       "hash": "ced2c043931a"
     },
     "Citadel_HideoutBallJuggle_Increment": {
+      "text": "{s:value}x",
+      "group": "citadel_main",
+      "hash": "840e3aef7f97"
+    },
+    "Citadel_HideoutBallJuggle_Land": {
       "text": "{s:value}x",
       "group": "citadel_main",
       "hash": "840e3aef7f97"
@@ -53309,6 +53359,31 @@
       "group": "citadel_main",
       "hash": "c92f7c9b07ad"
     },
+    "citadel_settings_shader_quality": {
+      "text": "シェーダー品質",
+      "group": "citadel_main",
+      "hash": "913ebc2dbb26"
+    },
+    "citadel_settings_shader_quality_desc": {
+      "text": "ゲーム内のサーフェスに適用されるライティングおよびシェーディングの精細さを設定します。設定を上げるとグラフィック品質が向上しますが、パフォーマンスが低下する場合があります。",
+      "group": "citadel_main",
+      "hash": "2782f34578c6"
+    },
+    "citadel_settings_shader_quality_low": {
+      "text": "低",
+      "group": "citadel_main",
+      "hash": "b9ee259b7f6c"
+    },
+    "citadel_settings_shader_quality_med": {
+      "text": "中",
+      "group": "citadel_main",
+      "hash": "0869071c92c0"
+    },
+    "citadel_settings_shader_quality_high": {
+      "text": "高",
+      "group": "citadel_main",
+      "hash": "b096b3f5acd6"
+    },
     "citadel_settings_depth_of_field": {
       "text": "被写界深度",
       "group": "citadel_main",
@@ -62243,6 +62318,11 @@
       "text": "{g:citadel_binding:'Interact'} でDeadlockをやめる",
       "group": "citadel_main",
       "hash": "4a7b74513d0e"
+    },
+    "Citadel_Hideout_Fireplace_Viewing": {
+      "text": "{g:citadel_binding:'Interact'}で暖炉の火にあたる",
+      "group": "citadel_main",
+      "hash": "3b6faefeda11"
     },
     "Citadel_Hideout_ToggleFastCooldowns": {
       "text": "{g:citadel_binding:'AbilityMelee'} 近接攻撃で高速クールダウンとスタミナを切り替え",

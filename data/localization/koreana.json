@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "clientVersion": "6909",
-  "upstreamCommit": "6909",
-  "generatedAt": "2026-12-11T14:51:34.855Z",
+  "clientVersion": "6913",
+  "upstreamCommit": "6913",
+  "generatedAt": "2026-12-12T13:36:24.206Z",
   "language": "koreana",
   "groupCounts": {
     "citadel_gc_hero_names": 298,
@@ -11,7 +11,7 @@
     "citadel_heroes": 3980,
     "citadel_attributes": 1991,
     "citadel_gc": 221,
-    "citadel_main": 5342
+    "citadel_main": 5343
   },
   "tokens": {
     "hero_vampire:n": {
@@ -44265,6 +44265,11 @@
       "hash": "291aec13a97a"
     },
     "Citadel_HideoutBallJuggle_Increment": {
+      "text": "{s:value}회",
+      "group": "citadel_main",
+      "hash": "0d53306f5594"
+    },
+    "Citadel_HideoutBallJuggle_Land": {
       "text": "{s:value}회",
       "group": "citadel_main",
       "hash": "0d53306f5594"
